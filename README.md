@@ -1,96 +1,116 @@
 # EphemeralSentience
 
+**Read it online: <https://sonoransun.github.io/ephemeralsentience/>**
+
 EphemeralSentience is an inquiry into one question:
 
 > Can kinetic and linear-only aspects engender consciousness, in a way that quantum entanglement, and entangled ensembles alone, may support?
 
-The answer is written as a website in [`docs/`](docs/index.md), ready to be served by GitHub Pages: 42 pages, about 114,000 words, citing 798 sources that were each checked against an authoritative record. This README says what the site concludes, how it was made and checked, and what is known to be unfinished.
+In plain terms: can matter that only moves, and whose effects only add up, give rise to consciousness? Or does consciousness need what quantum entanglement seems to offer and nothing else does: a state of the whole that is not built from states of the parts?
+
+The answer is written as a website, published at <https://sonoransun.github.io/ephemeralsentience/> from the [`docs/`](docs/) folder of this repository. It has 43 pages, about 118,000 words (not counting the reference list), and cites 798 sources, each matched to an authoritative record of the publication; how fully each source's claims were checked varies, as the status section below explains. This README says what the site concludes, how it was made and checked, and what is known to be unfinished, which the site itself records on [Status and future evaluation](https://sonoransun.github.io/ephemeralsentience/appendix/status.html).
 
 ## The short answer
 
 1. **Read strictly, "kinetic and linear only" means that nothing interacts, and from that nothing arises.** Parts that pass through one another cannot compute, organize themselves or become entangled. They only carry what they were given.
 2. **So the real choice is among three kinds of "more"**: classical parts that interact nonlinearly in closed loops (how neuroscience models the brain), quantum states that cannot be divided into states of parts, or something beyond physical mechanism. Of the three, classical organization has the evidence, though the evidence does not show that it is enough.
-3. **Entanglement is not where the line falls. Nonlinearity is.** Entanglement made by linear dynamics from ordinary (Gaussian) states, and measured in position and momentum, is reproduced exactly by a classical model. The entanglement in the best-known laboratory "entangled ensembles" is of this kind.
-4. **Entanglement alone is not enough, and requiring it is a claim about what a mind is made of, about what counts as the same computation, or about speed.** Anything an entangled system computes, a classical one can compute too, perhaps far more slowly. The case for requiring entanglement rests on the unity of experience, and three of its premises are contested.
-5. **Views that go beyond mechanism stand or fall by what they add.** A new force on ordinary matter is tightly bounded by precision physics. A mental bias on quantum outcomes would generically permit signaling, and the best-designed tests find no effect. A view that adds nothing to the dynamics is safe from physics and predicts little. Entanglement left by the Big Bang gives none of them a channel.
-6. **Entanglement kept within a system is mostly short-lived in warm matter, for a structural reason**: the interactions that let a system do anything are the ones that leak its entanglement away. If sentience depended on entanglement in a living brain, it would come in brief episodes that had to be remade again and again. The site names this the *ephemeral sentience hypothesis*, tests it against six requirements, and does not endorse it.
+3. **Entanglement is not where the line falls; on this site's reading, nonlinearity is.** Entanglement made by linear dynamics from ordinary (Gaussian) states, and measured in position and momentum, is reproduced exactly by a classical model. The entanglement in the founding laboratory "entangled ensembles" is of this kind.
+4. **Entanglement alone is not enough, on this site's reasoning, and requiring it is a claim about what a mind is made of, about what counts as the same computation, or about speed.** Within standard quantum mechanics, anything an entangled system computes, a classical one can compute too, perhaps far more slowly. The case for requiring entanglement rests on the unity of experience, and three of its premises are contested.
+5. **Views that go beyond mechanism stand or fall by what they add.** A new force on ordinary matter is tightly bounded by precision physics at everyday ranges, only loosely in laboratory tests at molecular ranges, and not at all if it couples to how matter is organized. A mental bias on quantum outcomes would generically permit signaling, and the best-designed tests find no effect. A view that adds nothing to the dynamics is safe from physics and predicts little. Entanglement left by the Big Bang gives none of them a channel.
+6. **Entanglement kept within a system is mostly short-lived in warm matter, for a structural reason**: the interactions that let a system do anything are the ones that leak its entanglement away. If sentience depended on entanglement in a living brain, it would, on this site's reasoning, come in brief episodes that had to be remade again and again. The site names this the *ephemeral sentience hypothesis*, tests it against six requirements, and does not endorse it.
 7. **The question is open.** No study has demonstrated entanglement, long-lived coherence or collapse dynamics in neural tissue. The hints offered are unreplicated, disputed or of mixed sign. The site says what would change its assessment.
 
-The full argument, with sources and status labels, starts at [`docs/index.md`](docs/index.md). The [verdict](docs/synthesis/verdict.md) answers the question reading by reading.
+The full argument, with sources and status labels, starts at the [home page](https://sonoransun.github.io/ephemeralsentience/). The [verdict](https://sonoransun.github.io/ephemeralsentience/synthesis/verdict.html) answers the question reading by reading.
 
 ## What is in the repository
 
 | Path | What it is |
 |:--|:--|
-| `docs/` | The site: 42 Markdown pages in six parts plus an appendix, the GitHub Pages configuration, and seven figures |
+| `docs/` | The source of the site: 43 Markdown pages in six parts plus an appendix, the GitHub Pages configuration (dark color scheme), and seven figures |
 | `models/` | Twelve short Python programs (standard library only) that make the physics claims concrete; each checks itself, 240 checks in all |
-| `tools/` | `check_docs.py` (links, anchors, citations, build-breaking syntax), `build_references.py` (rebuilds the reference list from the research record), `make_figures.py` (redraws figures from model output), `reading_order.py` (rewrites the Previous/Next lines), `preview.sh` (builds or serves the site locally) |
-| `research/` | The working record behind the site: the plan and its corrections, the 29 research dossiers with how each source was verified, the original candidate lists, and digests of the two source articles the inquiry started from |
+| `tools/` | `check_docs.py` (links, anchors, citations, build-breaking syntax), `build_references.py` (rebuilds the reference list from the research record), `make_figures.py` (redraws the figures, six from model output and one from values typed in from the dossiers; dark by default), `reading_order.py` (rewrites the Previous/Next lines), `claims_register.py` (lists every claim in the claims tables by status label), `preview.sh` (builds or serves the site locally) |
+| `research/` | The working record behind the site: the plan and its corrections, the 29 research dossiers with how each source was verified, the original candidate lists, the item-level lists of what review left open (`open-items/`), and digests of the two source articles the inquiry started from |
 
-The site's parts:
+The site's parts, each linked to its page on the published site:
 
 | Part | Covers |
 |:--|:--|
-| The question | Three readings of "kinetic", four of "linear", a ladder of seven dynamical regimes, four families of answer |
-| Physics | What kinetic and linear dynamics can do, what entanglement is, when it has a classical model, why it is short-lived in warm matter |
-| Consciousness | What each scientific theory requires, the unity argument for entanglement, function against substrate, quantum theories of mind |
-| Beyond mechanism | Levin's "Platonic space" hypothesis, a fundamental force of consciousness, consciousness as fundamental without a force, self-organization to realization, entanglement from the Big Bang, how self-aware entities arise |
-| Evidence | Quantum biology, anesthesia (molecular and brain-wide), microtubule coherence, MRI and PET and nuclear spins, isotope and spin effects, the experiments that could decide |
-| Synthesis | The verdict, the ephemeral sentience hypothesis, implications for machines and ethics, open questions |
-| Appendix | Methodology, toy models, objections and replies, glossary, references |
+| [The question](https://sonoransun.github.io/ephemeralsentience/question/) | Three readings of "kinetic", four of "linear", a ladder of seven dynamical regimes, four families of answer |
+| [Physics](https://sonoransun.github.io/ephemeralsentience/physics/) | What kinetic and linear dynamics can do, what entanglement is, when it has a classical model, why it is short-lived in warm matter |
+| [Consciousness](https://sonoransun.github.io/ephemeralsentience/consciousness/) | What each scientific theory requires, the unity argument for entanglement, function against substrate, quantum theories of mind |
+| [Beyond mechanism](https://sonoransun.github.io/ephemeralsentience/beyond/) | Levin's "Platonic space" hypothesis, a fundamental force of consciousness, consciousness as fundamental without a force, self-organization to realization, entanglement from the Big Bang, how self-aware entities arise |
+| [Evidence](https://sonoransun.github.io/ephemeralsentience/evidence/) | Quantum biology, anesthesia (molecular and brain-wide), microtubule coherence, MRI and PET and nuclear spins, isotope and spin effects, the experiments that could decide |
+| [Synthesis](https://sonoransun.github.io/ephemeralsentience/synthesis/) | The verdict, the ephemeral sentience hypothesis, implications for machines and ethics, open questions |
+| [Appendix](https://sonoransun.github.io/ephemeralsentience/appendix/) | Methodology, toy models, objections and replies, status and future evaluation, glossary, references |
 
 ## Methodology and approach
 
-The site was produced on 30 November 2026 in one working session with an AI coding agent (Claude Code), at the direction of the repository's owner. An orchestrating model wrote the plan and tooling and coordinated subagents that did the research, model building, drafting and review in parallel. The full account, including what went wrong, is in [`docs/appendix/methodology.md`](docs/appendix/methodology.md). In outline:
+The site was produced on 30 November 2026 in one working session with an AI coding agent (Claude Code), at the direction of the repository's owner. An orchestrating model (Claude Fable 5.2) wrote the plan and the checking tools and coordinated subagents that did the research, model building, drafting and review in parallel. Part-way through, at the owner's request, the subagents were switched to Claude Opus 5.5, and for the final wrap-up (step 10) the whole session was switched to Claude Sonnet 5.5. The full account, including what went wrong, is on the [Methodology page](https://sonoransun.github.io/ephemeralsentience/appendix/methodology.html). In outline:
 
 1. **Read the question.** The seed sentence was taken apart word by word and each ambiguous word given several precise readings.
 2. **Write a shared plan.** One document fixed the vocabulary, a ladder of regimes, a table of 22 physics results, five status labels, a page map and the writing rules, so that pages written in parallel would read as one work (`research/plan/SPINE.md`).
-3. **List candidate sources from memory, then verify every one.** About 780 candidate references in 29 topic clusters were written from the model's memory and labeled unverified. A research agent per cluster checked each bibliographic field against an authoritative record (Crossref, arXiv, Europe PMC, PubMed, publishers, library catalogues), checked each attributed claim against the abstract or full text, and added critiques, replications and recent work. The record now holds 1,853 sources, of which 1,810 are usable.
+3. **List candidate sources from memory, then verify every one.** About 730 candidate references in 28 topic clusters were written from the model's memory and labeled unverified; a further cluster searched for recent work. A research agent per cluster checked each bibliographic field against an authoritative record (Crossref, arXiv, Europe PMC, PubMed, publishers, library catalogs), checked each attributed claim against the abstract or full text where one could be read, and added critiques, replications and recent work. The record now holds 1,853 sources, of which 1,810 are usable.
 4. **Correct the plan.** Verification found the bibliographic details mostly right and the attributed claims often wrong or too strong. About 76 corrections were made to the plan before any page was drafted (`research/plan/SPINE_ADDENDUM.md`).
-5. **Audit independently.** A second agent audited each dossier by a different route. 28 of 29 dossiers were audited, and every audit changed entries (`research/plan/AUDIT_CHANGES.md`).
+5. **Audit independently.** Each dossier was given to a second agent, who audited it by a different route. One audit was stopped (see Status below), so 28 of 29 dossiers were audited, and every audit changed entries (`research/plan/AUDIT_CHANGES.md`). The audits ran alongside the first drafting of the pages, and their changes reached the pages through the review in step 7.
 6. **Build and review toy models.** Each of the twelve models was written by one agent to a specification and reviewed by another, which re-derived the physics, mutation-tested the self-checks and cross-checked the headline numbers.
-7. **Draft, then review each page independently.** Each page was drafted from the plan and the dossiers, citing only verified sources, then reviewed by a different agent against the audited dossiers. Reviewers changed between a fifth and two thirds of the citations on the pages they reviewed.
-8. **Reconcile and review across pages.** Reviewers' notes on inconsistencies between pages were applied page by page (111 edits). The synthesis pages were then written and reviewed. Six read-only reviewers then read across the site by subject and reported 91 findings. Per-page editors weighed each against the record, applied most in whole or in part, and declined the rest with reasons.
-9. **Check mechanically.** Every link, anchor and citation key is checked by script, and the site was test-built with the versions of Jekyll (3.10.0) and kramdown (2.4.0) that GitHub Pages uses and the pinned version of the Just the Docs theme (0.12.0). Every link, anchor and image in the built pages resolved.
+7. **Draft, then review each content page independently.** Each content page was drafted from the plan and the dossiers, citing only verified sources, then reviewed by a different agent against the audited dossiers, with two exceptions (step 10). Reviewers changed between a fifth and two thirds of the citations on the pages they reviewed.
+8. **Reconcile and review across pages.** Reviewers' notes on inconsistencies between pages were applied page by page. The synthesis pages were then written and reviewed. Six read-only reviewers then read across the site by subject and reported 91 findings. Per-page editors weighed each against the record, applied most in whole or in part, and declined the rest with reasons.
+9. **Check mechanically.** Every link, anchor and citation key is checked by script, and the site was test-built with the versions of Jekyll (3.10.0) and kramdown (2.4.0) that GitHub Pages uses and the pinned version of the Just the Docs theme (0.12.0). These checks catch broken structure, not wrong claims.
+10. **Wrap up.** The notes that review had left open (134 from the page reviewers and 87 from the final editing stages) were triaged, the last matching edits were checked by a further reader, and the page *Status and future evaluation* was written and independently reviewed. Two pages that earlier stages could not finish or review carry notices.
 
-Every principal claim on the site carries one of five labels: **Established**, **Supported**, **Contested**, **Speculative** or **Project inference**. The last marks the site's own reasoning, which readers should check before relying on it.
+Every principal claim on a content page carries one of five labels, and each content page ends with a table of its main claims (the incomplete anesthesia page has no such table): **Established**, **Supported**, **Contested**, **Speculative** or **Project inference**. The last marks the site's own reasoning, which readers should check before relying on it.
 
-## Known gaps
+## Status and future evaluation
 
-- **One page is incomplete.** `docs/evidence/anesthesia.md` (the molecular action of anesthetics) stops part-way and says so. A safety filter on the model that was drafting it stopped the task, and the work was not redone by other means. The brain-wide evidence from anesthesia is complete on its own page, `docs/evidence/anesthesia-brain.md`.
-- **One page was not independently reviewed.** `docs/evidence/isotopes-and-spins.md` was drafted in full, but the same filter stopped the session before review. Reviewers of neighboring pages left notes for it, listed under "Held back" in `research/plan/CROSS_PAGE.md`; they have not been applied.
-- **One dossier was not audited**: `research/dossiers/C25.md`, on anesthetic mechanisms, for the same reason. Of the 798 cited sources, 29 come only from it. They were verified once and not re-checked; 27 of the 29 are cited on the two pages above.
+[Status and future evaluation](https://sonoransun.github.io/ephemeralsentience/appendix/status.html) records what is provisional, what review left open, what the record cannot establish, and what is left for future evaluation; the item-level lists are in `research/open-items/`. In short:
+
+- **Two pages are provisional**, and both open with a notice. [What anesthesia shows](https://sonoransun.github.io/ephemeralsentience/evidence/anesthesia.html) (the molecular action of anesthetics) stops part-way. [Isotopes, spins and radical pairs](https://sonoransun.github.io/ephemeralsentience/evidence/isotopes-and-spins.html) was drafted in full but not independently reviewed, and reviewers of neighboring pages left notes for it that have not been applied (see "Held back" in `research/plan/CROSS_PAGE.md`). The model's safety filter for biology-related content stopped the work on both, and it was not redone by other means. The brain-wide evidence from anesthesia is complete on its own page, [The brain under anesthesia](https://sonoransun.github.io/ephemeralsentience/evidence/anesthesia-brain.html).
+- **One dossier was not audited**: `research/dossiers/C25.md`, on anesthetic mechanisms, for the same reason. Of the 798 cited sources, 29 come only from it and were verified once; 27 of the 29 are cited on the two provisional pages.
+- **Review left about 120 items open**, mostly source checks that need a reader with library access (quotations compared with the typeset text, abstract-level sources read in full), page lengths above plan, eleven places where pages or dossiers still disagree, and a few labels and conventions that await an owner's decision.
+- **Where to look first.** 53 of the 213 rows in the claims tables are labeled Project inference, the site's own reasoning. `python3 tools/claims_register.py --status "Project inference"` lists them for an outside reviewer.
 - **Web search ran out part-way through the research.** After that, the search for critiques and recent work relied on citation databases, so it is incomplete in places. Each dossier says where.
-- **Many sources were read at abstract level only**, because full texts were paywalled or blocked. Each dossier records which.
+- **Many sources were read at abstract level only**, because full texts were paywalled or blocked. Each dossier records which, and 82 claims attributed to 72 cited sources were left unchecked because too little of the source could be read.
 - **No new experiments and no peer review.** The site organizes published work and its own reasoning. Nobody outside this process has reviewed it.
-- **No license has been chosen.** Add one before inviting reuse.
+- **Left for the owner.** No license has been chosen; add one before inviting reuse. The site tells readers to report errors by opening an issue on the repository but gives no link to it.
 
 ## Publishing with GitHub Pages
 
-1. Create a GitHub repository and push this directory to it.
-2. In the repository's **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/docs`.
-3. The site appears at `https://<owner>.github.io/<repository>/`. Nothing in `docs/_config.yml` needs editing: GitHub fills in the site address.
+The site is published at <https://sonoransun.github.io/ephemeralsentience/> from the `/docs` folder of the repository. To publish your own copy:
 
-To preview locally, with Ruby and Bundler installed:
+1. Push this repository to GitHub.
+2. In the repository's **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/docs`.
+3. In `docs/_config.yml`, change `url` and `baseurl` to your own address (`https://<owner>.github.io` and `/<repository>`).
+
+Each page's address is its path under `docs/` with `.md` replaced by `.html`, for example `docs/synthesis/verdict.md` is `synthesis/verdict.html`; each part's index page is the folder, for example `synthesis/`.
+
+### Color scheme
+
+The site opens in the dark color scheme of the Just the Docs theme: `color_scheme: dark` in `docs/_config.yml`, a matching `color-scheme` meta tag in `docs/_includes/head_custom.html`, and figures drawn on a dark surface. To switch to the light scheme, set `color_scheme: light`, change the meta tag to `content="light"`, and redraw the figures with `python3 tools/make_figures.py --theme light`.
+
+### Preview locally
+
+With Ruby and Bundler installed:
 
 ```
 tools/preview.sh          # serve at http://localhost:4000
 tools/preview.sh build    # build once into docs/_site
 ```
 
-The script installs the gems into `docs/vendor/` on first run (not tracked by git) and needs a network connection to fetch the theme. `docs/Gemfile` pins the component versions GitHub Pages uses one by one, because the `github-pages` gem itself does not install on Ruby 4.
+The script installs the gems into `docs/vendor/` on first run (not tracked by git) and needs a network connection to fetch the theme. `docs/Gemfile` pins the component versions GitHub Pages uses one by one, because the `github-pages` gem itself does not install on Ruby 4. `docs/_config.local.yml` overrides `url` and `baseurl` for the preview only.
 
 ## Checking and rebuilding
 
 ```
 python3 tools/check_docs.py           # links, anchors, citations, build-breaking syntax
 python3 models/run_all.py             # run all twelve models and their 240 checks
-python3 tools/make_figures.py         # redraw the figures from the models' output
+python3 tools/make_figures.py         # redraw the figures: six from the models' output, one from typed-in values (dark; --theme light for light)
+python3 tools/build_references.py audit   # report cited sources missing from the dossiers or not verified, and the second-check counts (changes nothing)
 python3 tools/build_references.py build   # rebuild docs/appendix/references.md from research/dossiers
 python3 tools/reading_order.py        # rewrite the Previous/Next line on every page
+python3 tools/claims_register.py      # counts of claims by page and status label (--status, --page, --json)
 ```
 
-All of these need only Python 3 and its standard library (they were run with Python 3.15). Run the checker after any edit: it currently reports no errors and one expected warning, for the incomplete page.
+All of these need only Python 3 and its standard library (they were run with Python 3.15). Run the checker after any edit: it currently reports no errors and two expected warnings, one for each provisional page.
 
 ## A note on authorship
 

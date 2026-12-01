@@ -1,0 +1,162 @@
+---
+title: Status and future evaluation
+parent: Appendix
+nav_order: 4
+description: "What is provisional, what review left open, what the record cannot establish, and what is left for future evaluation."
+---
+
+# Status and future evaluation
+{: .no_toc }
+
+Every cited source was matched to an authoritative record of the publication, every page but two was independently reviewed, and a final read covered the whole site. This page records what that work left unsettled, in three kinds: provisional pages and sources, findings that review left open, and limits that no amount of editing removes. It serves readers judging how far to trust a page, and maintainers or reviewers choosing what to do next.
+
+## Contents
+{: .no_toc .text-delta }
+
+- TOC
+{:toc}
+
+## At a glance
+
+Figures are as of 30 November 2026. The wrap-up is the last working stage, after the page reviews: the notes that review had left open were collected, this page was written, and the edits that followed were checked (see the [methodology](methodology.md)).
+
+| Area | State | Where to read more |
+|:--|:--|:--|
+| Pages | 42, not counting this page: 40 independently reviewed, then read once across the whole site (91 findings, most applied, the rest declined); two provisional. | [What is provisional](#what-is-provisional) |
+| Research record | 1,853 keys, of which 43 could not be fully verified or found and are not cited; 802 keys are cited (798 printed entries, because four works carry two keys). 773 of the 802 were checked a second time by an auditor (616 left unchanged, 157 changed); 29 were checked once. | [References](references.md) |
+| Checks | Twelve [toy models](toy-models.md) run 240 self-checks, all passing, and a second agent reviewed each. Scripts test links, anchors, citation keys, required sections and build-breaking syntax, and warn only about the two provisional pages, which must link to this page. They test structure, not truth. | [Methodology](methodology.md#the-mechanical-checks-and-how-to-rerun-them) |
+| Late matching edits | Ten edits made after the final read, to match pages to one another, were not independently reviewed when made. The wrap-up checked each once against the page that owns the claim and the record: seven matched, one overstated phrase on the [verdict](../synthesis/verdict.md) was corrected, and two were accurate but needed rewording elsewhere (the [methodology](methodology.md) account of them and a British spelling in the [reference list](references.md) introduction), and both were reworded. The wrap-up's own edits were then read once by two further readers, one against the pages and the record and one as a newcomer; the fixes those readers made were not read again. | [What review left open](#what-review-left-open) |
+
+## What is provisional
+
+Two pages are unfinished or unreviewed, and 29 sources were checked once, because the AI model's safety filters for biology-related content stopped three tasks (see [what went wrong](methodology.md#what-went-wrong-and-what-was-limited)): the completeness pass and audit of the dossier (research file) on the molecular and cellular mechanisms of general anesthetics, the drafting of the [anesthesia page](../evidence/anesthesia.md) part-way through, and the session that had just drafted the [isotopes page](../evidence/isotopes-and-spins.md). The work has not been redone and is left for a later pass.
+
+### What anesthesia shows
+
+- **On the page.** [What anesthesia shows](../evidence/anesthesia.md) is marked incomplete, with a notice at its top. Its sections cover why anesthesia is the best handle, the molecular level, and the anomalies and replies.
+- **Missing.** The row-by-row discussion of its table, the report of electron-spin changes in anesthetized flies, and its conclusions and claims table. It is therefore outside the [claims register](#where-the-sites-own-reasoning-is-concentrated).
+- **How to read it.** As a partial draft that no second reader has checked, resting on the unaudited dossier (22 of the 29 sources checked once). For effects across the whole brain, use [The brain under anesthesia](../evidence/anesthesia-brain.md), which is complete and reviewed.
+- **To finish it.** Write the missing parts, audit the dossier, review the page, apply the held-back notes and add the claims table.
+
+### Isotopes, spins and radical pairs
+
+- **On the page.** [Isotopes, spins and radical pairs](../evidence/isotopes-and-spins.md) was drafted in full, with a claims table of 7 rows (1 Established, 2 Supported, 2 Contested, 2 [Project inference](methodology.md#the-status-labels-and-what-project-inference-means)).
+- **Missing.** Independent review. The page opens with a notice and carries `status: unreviewed` in its front matter.
+- **How to read it.** As a complete draft whose statements and labels no second reader has checked. Where it overlaps a reviewed page, prefer that page; for the xenon result, see [Experiments that could decide](../evidence/experiments.md). Five of its sources were checked once.
+- **To finish it.** Review it against the audited record, apply the held-back notes and audit the five sources, then remove the notice and `status: unreviewed`. While the marker is present the checker warns and requires a link to this page.
+
+### Held-back reviewer notes
+
+Reviewers of neighboring pages wrote five sets of notes for the two pages, listed under "Held back" in `research/plan/CROSS_PAGE.md`. Most ask for consistency with the reviewed neighbors; others flag places where a page may misdescribe or overstate a source. None has been applied. The site-wide decisions in that file, notably 14 (microtubule-drug results), 15 (the MRI claim and PET) and 22 (the bird compass), apply when the pages are finished and reviewed.
+
+### Sources checked once
+
+Twenty-nine cited sources exist only in the dossier `research/dossiers/C25.md`, the one research file no second agent audited. Twenty-five are cited only on the two provisional pages. Two are cited only on reviewed pages: [Pan et al. 2007](references.md#pan2007) and [Weiser et al. 2014](references.md#weiser2014), both on [Coherence in neuronal microtubules](../evidence/microtubules.md). Two are cited on both kinds of page: [Nury et al. 2011](references.md#nury2011), on [Objections and replies](objections.md) and the anesthesia page, and [Dickinson et al. 2007](references.md#dickinson2007), on [The brain under anesthesia](../evidence/anesthesia-brain.md) and the isotopes page. So 27 are cited on the provisional pages (22 on the anesthesia page, 5 on the isotopes page) and 4 on reviewed pages. Treat each as checked once, not twice: the 28 audits that were done changed entries in every dossier.
+
+## What review left open
+
+Review left 121 open or held items, grouped below into ten themes; the largest are length above plan (28) and sources read only at abstract level, second hand or not at all (24). The items come from two rounds of notes, each triaged against the pages as they stood on 30 November 2026.
+
+| Round | Notes or items | Closed | Open | Held |
+|:--|--:|--:|--:|--:|
+| 1. Unresolved notes left by page reviewers | 134 notes (45 + 51 + 38) | 42 | 92 | 0 |
+| 2. Notes from the final editing stages | 69 items from 87 notes | 40 | 24 | 5 |
+| Total | 203 | 82 | 116 | 5 |
+
+In round two, 12 notes of checker output or counts were set aside and 12 length notes merged into 6 (87 - 12 - 12 + 6 = 69). Open and held together make 121 (116 + 5). Closed means the page now agrees with the record, or a later edit or decision settled the note.
+
+| Theme | Items | What is open | Pages | What would close it |
+|:--|--:|:--|:--|:--|
+| 1. Quotations unchecked against print | 16 | Wording and values from preprints, accepted manuscripts, archived copies or machine-written digests. | 12 pages, among them [Ephemerality](../physics/ephemerality.md), [Quantum biology](../evidence/quantum-biology.md), [Selves](../beyond/selves.md) | Compare with the typeset text; keep, correct or hedge. |
+| 2. Abstract-level, second-hand or unread sources | 24 | Pages claim no more than an abstract or summary supports; replies, letters and older works were never read in full. | 14 pages, among them [Implications](../synthesis/implications.md), [Force](../beyond/consciousness-as-force.md), [Imaging](../evidence/imaging.md) | Read each text; lift the hedge or keep it. |
+| 3. Absence claims | 6 | Six statements rest on a search note or an audit note, not a tagged claim: four absence claims (for example "no replication" and "no published reply") and two about how the [Orch OR](glossary.md#orch-or) laboratory cites a study whose result differs from its own. | [Unity argument](../consciousness/unity-argument.md), [Experiments](../evidence/experiments.md), [Imaging](../evidence/imaging.md), [Microtubules](../evidence/microtubules.md) | Run and date a search, or tag the claim after reading its source; cite it or hedge. |
+| 4. Missing critics, replies and views | 16 | Views, critics and replies the plan asked for are absent or unsourced, mostly because texts were unread; a few sources in the record were left out. | 7 pages, among them [Fundamental](../beyond/consciousness-as-fundamental.md), [Self-organization](../beyond/self-organization.md), [Selves](../beyond/selves.md) | Read the abstracts, add verified entries, then cite them. |
+| 5. Reasoning awaiting a specialist | 5 | Steps no source states, and one reference value, that no specialist has judged. | [Readings](../question/readings.md), [Create, carry, dilute](../physics/create-carry-dilute.md), [Entanglement](../physics/entanglement.md), [Microtubules](../evidence/microtubules.md), [Cosmic entanglement](../beyond/cosmic-entanglement.md) | A specialist checks each; unlabeled steps get the Project inference label. |
+| 6. Pages and records that disagree | 11 | Wording or numbers changed on one page and not its neighbors; two sources tagged differently in two dossiers. | 15 pages, among them [Home](../index.md), [Verdict](../synthesis/verdict.md), [Imaging](../evidence/imaging.md) | One matching edit per line, then rerun the checker. |
+| 7. Labels and conventions | 7 | Five status labels are judgment calls, missing or at odds with the page's text; one reply is left out; one author-year label prints for different works (11 groups). | 11 pages, among them [Kinetic and linear](../physics/kinetic-and-linear.md), [Unity argument](../consciousness/unity-argument.md), [Implications](../synthesis/implications.md) | An owner decides each label and whether to add a and b suffixes. |
+| 8. Length above plan | 28 | Pages exceed their planned length plus 20% on some count; the largest is 74% over plan. Writers kept what briefs and fairness rules require. | 28 pages in every part, from [The question](../question/index.md) to the [appendix](index.md) | An owner decides per page: cut, or restate the target. |
+| 9. Process facts | 3 | Three facts were missing or in dispute: whether the audit preceded drafting, a further change of model for the wrap-up, and an address for reporting errors. The first two are recorded on the [methodology](methodology.md) page; no address is given. | [Methodology](methodology.md), `README.md`, `research/plan/PROCESS_FACTS.md` | The owner supplies an address for error reports. |
+| 10. Held with the provisional work | 5 | Notes on pages that link to the provisional pages or rest a claim on a source checked once. | [Implications](../synthesis/implications.md), [Methodology](methodology.md), [Objections and replies](objections.md) | Finishing and reviewing the two pages and auditing the dossier. |
+
+The item-level lists, page by page, are kept in `research/open-items/` in the repository; they are not published on the site. The counts above are as triaged on 30 November 2026 and were not reduced for what the wrap-up then settled: the order of the audits and the drafting (the audits ran alongside the first drafting, as the methodology page says), the further change of model (also recorded there) and one item in row 6, the matching of the three ways out of requiring entanglement (below).
+
+Outside the count, the wrap-up found one inconsistency that no earlier note recorded, and fixed it. The [imaging page](../evidence/imaging.md) had said in four places, once in a Supported claims row, that entangled nuclear spins last "minutes to hours" in solution or as long as the singlet order does, while its own account of the 2004 report of that entanglement and four other pages ([Home](../index.md), [Verdict](../synthesis/verdict.md), [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md), [Decoherence and ephemerality](../physics/ephemerality.md)) say that the report's abstract gives no lifetime. The imaging page now matches them: the order of dissolved parahydrogen lasts 10 to 300 minutes in the solvents and blood mixtures tested, and the abstract of the 2004 report gives no lifetime for the entanglement. Within the count, the wrap-up also fixed one item in row 6: the three ways out of requiring entanglement (a claim about substrate, about what counts as the same computation, or about speed) were matched on [Four families of answer](../question/answers.md), [Open questions](../synthesis/open-questions.md), the opening paragraph of the [Verdict](../synthesis/verdict.md) and [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md).
+
+## Limits of the record
+
+On the reviewed pages, every status label and every "unreplicated" statement is as of 30 November 2026, and "unreplicated" means none found: web search ran out part-way through the research, so searches for replications are incomplete. How the record was built is on the [methodology page](methodology.md#how-sources-were-verified-and-audited).
+
+- **Abstract-level reading.** Many full texts were paywalled or blocked. A rough keyword count finds about 300 of the 802 cited keys whose dossier notes cite an abstract and nothing longer; it is a heuristic, not a measurement, and needs a manual pass.
+- **Claims not fully confirmed.** Of 2,688 tags on the claims attributed to cited sources (2,435 + 43 + 115 + 82 + 13), 2,435 are CONFIRMED (91%) and 43 CORRECTED; 115 are PARTLY (supporting only a narrower statement than first attributed; 93 entries), 82 UNCHECKED (too little of the source could be read to check the claim; 72 entries) and 13 NOT_SUPPORTED, which no page relies on.
+- **A second reading is not total.** A keyword scan of the audit notes finds 43 of the 773 audited keys where a quotation, abstract or claim was "not re-verified", "not re-read" or "not re-fetched", many a single quotation (`python3 tools/build_references.py audit` prints the count). The [methodology](methodology.md) page says that the second check is not total.
+- **Preprints and recent sources.** Of the 802 cited keys, 49 are preprints or posted manuscripts and 156 date from 2024 to 2026 (49 from 2024, 51 from 2025, 56 from 2026).
+- **What no edit removes.** No experiments were run, nobody outside the process has reviewed the site, status labels are judgments, and checks cannot tell whether a sentence is true (see [what the process can and cannot guarantee](methodology.md#what-the-process-can-and-cannot-guarantee)).
+
+## Where the site's own reasoning is concentrated
+
+Project inference marks the site's own reasoning, which no published author stands behind in this form; it is the label to check first. Of the 42 pages before this one, 27 end with a claims table of 213 rows, labeled 75 Established, 56 Supported, 28 Contested, 4 Speculative and 53 Project inference. The labels add to 216 (75 + 56 + 28 + 4 + 53), three more than the rows, because three rows with compound status cells are counted under both labels. The other 15 pages (indexes, appendix pages, [Open questions](../synthesis/open-questions.md) and the incomplete [anesthesia page](../evidence/anesthesia.md)) have none.
+
+| Part | Pages with a table | Rows | Project inference rows | Project inference share |
+|:--|--:|--:|--:|--:|
+| [The question](../question/index.md) | 3 | 23 | 7 | 30% |
+| [Physics](../physics/index.md) | 5 | 41 | 7 | 17% |
+| [Consciousness](../consciousness/index.md) | 4 | 34 | 8 | 24% |
+| [Beyond mechanism](../beyond/index.md) | 6 | 44 | 12 | 27% |
+| [Evidence](../evidence/index.md) | 6 | 47 | 10 | 21% |
+| [Synthesis](../synthesis/index.md) | 3 | 24 | 9 | 38% |
+| Total | 27 | 213 | 53 | 25% |
+
+The share is Project inference rows divided by rows. The parts add up to the register's totals: 3 + 5 + 4 + 6 + 6 + 3 = 27 pages, 23 + 41 + 34 + 44 + 47 + 24 = 213 rows and 7 + 7 + 8 + 12 + 10 + 9 = 53. The evidence row includes the unreviewed [isotopes page](../evidence/isotopes-and-spins.md) (7 rows, 2 Project inference). Three commands, run from the repository root, list counts by page and label, the 53 Project inference claims, and every claim on one page (a path under `docs/`).
+
+```
+python3 tools/claims_register.py
+python3 tools/claims_register.py --status "Project inference"
+python3 tools/claims_register.py --page physics/entanglement.md
+```
+
+## Agenda for future evaluation
+
+This agenda concerns the site itself. For the scientific questions and the tests that could decide them, see [Open questions](../synthesis/open-questions.md) and [Experiments that could decide](../evidence/experiments.md).
+
+### Finish and verify
+
+1. **The provisional pages and sources.** Do the work listed under [What is provisional](#what-is-provisional). Audit `research/dossiers/C25.md` as the other 28 dossiers were audited, starting with its 29 cited sources and, first among them, the four that reviewed pages rely on. The five items held with the provisional work (theme 10) close with this work.
+2. **The open source checks.** Work through rows 1 to 4 of the review table. Start with checks that serve several pages, such as the radical-pair compass quotations (three pages); any reviewer with library access can take up the 82 UNCHECKED and 115 PARTLY claim tags.
+
+### Outside review
+
+| Reviewer | Where to look | Check first |
+|:--|:--|:--|
+| Any reviewer, first | [Verdict](../synthesis/verdict.md) and its three Project inference rows | The rows, and the Necessity paragraph and substrate row, both late edits read once |
+| Philosophy of mind | [Theories](../consciousness/theories.md), [Unity argument](../consciousness/unity-argument.md), [Function or substrate](../consciousness/function-or-substrate.md), [Fundamental](../beyond/consciousness-as-fundamental.md), [Selves](../beyond/selves.md), [Platonic ingression](../beyond/platonic-ingression.md) (with a philosopher of mathematics) and [Self-organization](../beyond/self-organization.md) | That computation, integrated information and entanglement each depend on a division into parts the physical state does not fix |
+| Quantum information, nonlinear dynamics | [Kinetic and linear](../physics/kinetic-and-linear.md), [Entanglement](../physics/entanglement.md), [Create, carry, dilute](../physics/create-carry-dilute.md), [Linear equivalence](../physics/linear-equivalence.md), [Ephemerality](../physics/ephemerality.md), [Regimes](../question/regimes.md) and [Toy models](toy-models.md) | That what entanglement adds beyond a classical ensemble needs a non-Gaussian state, measurement or interaction |
+| Cosmology and quantum foundations (with a statistician for the mind-matter tests) | [Cosmic entanglement](../beyond/cosmic-entanglement.md), [Force](../beyond/consciousness-as-force.md), [Quantum theories of mind](../consciousness/quantum-mind.md) and the subsystem question in [Selves](../beyond/selves.md) | That, apart from the vacuum, a warm object's entanglement reflects recent local interactions, not the Big Bang |
+| Anesthesiology and neuroscience | [Brain under anesthesia](../evidence/anesthesia-brain.md), [Imaging](../evidence/imaging.md), [Experiments](../evidence/experiments.md) | The grade for "unresponsiveness is not unconsciousness" (Supported) |
+| Biophysics, spin chemistry, pharmacology | [Microtubules](../evidence/microtubules.md), [Quantum biology](../evidence/quantum-biology.md) and the nuclear-spin physics in [Imaging](../evidence/imaging.md) | That the proponents' calculated microtubule decoherence times are 250 to 2,500 times shorter than a 25 ms Orch OR event |
+| Ethics of AI | [Implications](../synthesis/implications.md) and the last question of [Open questions](../synthesis/open-questions.md) | That on views requiring entanglement a conventional computer is excluded and a quantum computer is the open case |
+
+### Watch list
+
+Nine selected findings the site calls unreplicated, disputed or of mixed sign; labels are from the claims tables. `python3 tools/claims_register.py --status Contested` lists all 28 Contested rows.
+
+| Finding | News that would change it |
+|:--|:--|
+| [MRI bursts read as entanglement](../evidence/imaging.md) (Contested): disputed, unreplicated | Blinded multi-site replication or failure; a classical simulation in tissue |
+| [Microtubule decoherence time](../physics/ephemerality.md) (Contested): calculated 10⁻¹³ to 10⁻⁴ s, none measured | The first measurement; a value near neural timescales would move the verdict |
+| [Xenon isotopes and anesthetic potency](../evidence/experiments.md) (Contested): one 80-mouse study, no replication | Blinded replication that measures brain xenon and adds xenon-128 and xenon-130 |
+| [Gravity-related collapse searches](../evidence/experiments.md) (Established): the parameter-free version is excluded, the criterion itself is not; meaning for [Orch OR](../consciousness/quantum-mind.md) disputed | Refereed publication or rebuttal of the unreviewed 2026 preprint behind the scope reading |
+| [Microtubule-active drugs and anesthetic sensitivity](../evidence/experiments.md) (Supported): one laboratory's delays, an independent study that differs | Blinded multi-laboratory replication that measures microtubule stability |
+| [The Platonic-space hypothesis](../beyond/platonic-ingression.md) (Contested): disputed by named scientists and philosophers | A competency predicted in writing from a map of the space that a physical model missed |
+| [Mind acting on matter](../evidence/experiments.md) (Supported): the strongest designs are null | A replicated, pre-registered effect of intention on physical randomness |
+| [Neural signatures of consciousness under anesthesia](../evidence/anesthesia-brain.md) (Contested): none specific to consciousness | A marker that tracks later report across drugs, ketamine included |
+| [Radical-pair bird compass](../evidence/quantum-biology.md) (Contested): disputed; theory does not need entanglement | Replication or failure of the radio-noise effect |
+
+### Keeping the record current
+
+1. **Newest sources and links.** The preprints and 2026 sources counted above are the likeliest to change, and the checker tests internal links only. Search each preprint for a published version, test the web pages the site quotes, fix dossier entries, then run `python3 tools/build_references.py build` and `python3 tools/build_references.py audit` (expect 0 missing and 0 not verified).
+2. **The date behind "no replication".** Thirty-four lines on 14 reviewed pages say a finding is unreplicated. For each watch-list paper, look for newer work citing it; if one reports a replication, change the sentence, the label and [Open questions](../synthesis/open-questions.md), then rerun `python3 tools/claims_register.py --status Contested`.
+3. **Numbers typed by hand.** Model figures and counts typed on several pages go stale when a model is rerun, a source is added or the unaudited dossier is audited. `README.md` and the methodology page quote 798 entries, 1,853 sources and 29 sources checked once; `README.md` also quotes the page and word counts, 27 of the 29 sources on the provisional pages, 53 of 213 Project inference rows, the 134 and 87 triaged notes, about 120 open items, 91 findings, 12 models and 240 checks, and about 730 candidates. The timescales figure is drawn from values typed into `tools/make_figures.py`, not from a model's output, and the script leaves alt text and captions alone. Rerun the models and the checker, then search for each old number.
+
+---
+
+Previous: [Objections and replies](objections.md) · Next: [Glossary](glossary.md)

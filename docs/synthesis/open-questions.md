@@ -36,7 +36,7 @@ The [verdict](verdict.md) leaves twelve questions open, listed here in order of 
 
 ## Could any evidence decide between function and substrate?
 
-- **Why it matters.** This site takes no position on it, and much depends on it. Within standard quantum mechanics, entanglement can be necessary only if a substrate view is true or speed is what matters, and whether a conventional computer could be conscious turns on the same choice.
+- **Why it matters.** This site takes no position on it, and much depends on it. Within standard quantum mechanics, entanglement can be necessary only if a substrate view is true, a classical simulation counts as a different computation, or speed is what matters, and whether a conventional computer could be conscious turns on the same choice.
 - **What would settle it.** Behavior cannot: by the [unfolding argument](../appendix/glossary.md#unfolding-argument), a recurrent network of discrete units and a feedforward one can behave identically over a bounded number of steps ([Doerig et al. 2019](../appendix/references.md#doerig2019)), though critics reject its premises ([Kleiner 2020](../appendix/references.md#kleiner2020)). The decisive design would change physical constitution while holding classical function fixed, in a system that can report. Isotope substitution attempts this for spin, with mass as the remaining confound. If speed is what matters, the test is a cognitive task on which brains beat a bound that every classical process of the same resources obeys.
 - **Where the site discusses it.** [Function or substrate](../consciousness/function-or-substrate.md), [Implications for machines, transient observers and ethics](implications.md).
 

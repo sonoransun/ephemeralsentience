@@ -2,12 +2,12 @@
 """Parse the research dossiers and build the site's reference list.
 
 Usage:
-  build_references.py index                 -> writes briefs/KEYS.md (every key, short citation, cluster, status) and research/refs.json
+  build_references.py index                 -> writes research/_generated/KEYS.md (every key, short citation, cluster, status) and research/_generated/refs.json
   build_references.py build --all           -> writes docs/appendix/references.md with every usable entry
   build_references.py build                 -> writes docs/appendix/references.md with only the entries the pages cite
-  build_references.py audit                 -> reports cited keys that are missing or unusable, and duplicate-key conflicts
-  build_references.py digest                -> writes research/digests/Cxx.digest.md, a compact version of each dossier for writers
-  build_references.py notes                 -> writes research/notes/Cxx.notes.md (summary and notes only)
+  build_references.py audit                 -> reports cited keys that are missing or unusable, duplicate-key conflicts, and the second-check counts (changes nothing)
+  build_references.py digest                -> writes research/_generated/digests/Cxx.digest.md, a compact version of each dossier
+  build_references.py notes                 -> writes research/_generated/notes/Cxx.notes.md (summary and notes only)
   build_references.py collisions            -> lists keys that different dossiers use for different works
 
 Standard library only. Run from the repository root, for example: python3 tools/build_references.py build
@@ -394,10 +394,10 @@ def command_build(include_all):
                   "mechanisms of anesthetics, for which the second check was not carried out. " % (once, once))
     else:
         second = "Each was then checked a second time, independently. "
-    out = ["---", "title: References", "parent: Appendix", "nav_order: 5",
+    out = ["---", "title: References", "parent: Appendix", "nav_order: 6",
            "description: \"Every source cited on this site, each checked against an authoritative record of the publication.\"",
            "---", "", "# References", "{: .no_toc }", "",
-           "Every entry below was checked against an authoritative record (publisher, Crossref, arXiv, PubMed or a library catalogue). "
+           "Every entry below was checked against an authoritative record (publisher, Crossref, arXiv, PubMed or a library catalog). "
            + second +
            "See the [methodology](methodology.md) for how, and for what that checking does and does not guarantee.", "",
            "%d sources." % len(chosen), ""]
@@ -427,6 +427,13 @@ def command_audit():
     for key in unusable:
         print("  UNUSABLE  %s (%s) <- %s" % (key, by_key[key]["status_norm"], ", ".join(sorted(cited[key]))))
     print("duplicate keys with differing records: %d" % len(conflicts))
+    audited = [by_key[k] for k in cited if k in by_key and (by_key[k].get("audit") or "").strip()]
+    not_reverified = re.compile(r"not re-(verified|read|fetched|checked|found)|could not be re-(verified|read|fetched|checked)"
+                                r"|not independently re-(verified|read|fetched|checked)", re.IGNORECASE)
+    print("audited cited keys: %d   audit notes recording a passage not re-verified: %d"
+          % (len(audited), sum(1 for e in audited if not_reverified.search(e["audit"]))))
+    unchecked = [e for k in cited if k in by_key for e in [by_key[k]] if any(c["tag"] == "UNCHECKED" for c in e["claims"])]
+    print("cited keys with a claim tagged UNCHECKED (too little of the source could be read): %d" % len(unchecked))
     return 1 if (missing or unusable) else 0
 
 

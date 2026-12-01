@@ -20,7 +20,7 @@ This site was produced by AI agents in a single working session on 30 November 2
 
 The work was done with an AI coding agent, Claude Code, made by Anthropic. One orchestrating model, Claude Fable 5.2, read the question, wrote the shared plan, the checking tools, the first figures and the landing pages, and coordinated everything else. Research, model building, drafting and review were done by separate agents working in parallel, each with a written brief and, beyond the shared plan, only the materials that brief named.
 
-Part-way through, at the owner's request, all of these agents were switched from Claude Fable 5.2 to Claude Opus 5.5. The research for 23 of the 29 literature clusters and the first nine toy models were produced under the first model. Everything after that was produced under the second: six research clusters, three toy models, all model reviews, all audits, all page drafting and all page reviews.
+Part-way through, at the owner's request, all of these agents were switched from Claude Fable 5.2 to Claude Opus 5.5. The research for 23 of the 29 literature clusters and the first nine toy models were produced under the first model. Everything after that, up to the wrap-up, was produced under the second: six research clusters, three toy models, all model reviews, all audits, all page drafting and all page reviews. At the owner's request the model was switched once more for the wrap-up, to Claude Sonnet 5.5, and the wrap-up agents ran on it. The wrap-up covered the review of what earlier stages had left open, the page [Status and future evaluation](status.md), the claims-register tool, and the edits that followed from them.
 
 ## How the question was read
 
@@ -40,7 +40,7 @@ The plan was a starting point, not an authority: where verification contradicted
 
 ## How sources were verified and audited
 
-**Candidates from memory.** About 780 candidate references in 29 topic clusters were first written from the orchestrating model's memory, each with the specific claim the site wanted to attribute to it. They were labeled as unverified and likely to contain errors.
+**Candidates from memory.** About 730 candidate references in 28 topic clusters (a 29th, on recent work, began without a list) were first written from the orchestrating model's memory, each with the specific claim the site wanted to attribute to it. They were labeled as unverified and likely to contain errors.
 
 **Verification.** One research agent per cluster then checked every bibliographic field against an authoritative record: Crossref, arXiv, Europe PMC, PubMed, OpenAlex, publisher pages, library catalogs and the Stanford Encyclopedia of Philosophy. It checked each claim against the abstract or the full text, searched for critiques, replications and failed replications, and added sources the list lacked, including work published from 2023 to November 2026. Each agent wrote a dossier, a record for its cluster stating, for every source, how it was verified and exactly what it supports.
 
@@ -52,9 +52,9 @@ The plan was a starting point, not an authority: where verification contradicted
 
 Other corrections included a number that belonged to a preprint and not to the published paper, and a result described as measured that had been calculated. The plan was corrected in about 76 numbered items before any page was drafted.
 
-**Independent audit.** Each dossier was then given to a second agent that had not written it, for audit. The auditor rebuilt the bibliographic records by a second route, located the supporting passage for each claim again, downgraded claims where the source said less, and added missing critiques. 28 of the 29 dossiers were audited, and the audits changed entries in every dossier they covered.
+**Independent audit.** Each dossier was then given to a second agent that had not written it, for audit. The auditor rebuilt the bibliographic records by a second route, located the supporting passage for each claim again, downgraded claims where the source said less, and added missing critiques. 28 of the 29 dossiers were audited, and the audits changed entries in every dossier they covered. The audits ran at the same time as the first drafting of the pages and finished shortly after it, so the audit changes reached the pages through the page review described below. Audits begun under the first model were stopped before any returned a result, and all 28 were run under the second.
 
-**The size of the record.** The dossiers hold 1,853 distinct sources: 1,766 verified, 44 corrected, 42 that could not be fully verified and are not cited, and 1 not found. Only verified or corrected sources may be cited. The pages cite 798 of them, and the [References](references.md) lists exactly those. Of the 798, 29 come only from the one dossier that was not audited (see below). The dossiers, the plan and the list of corrections are kept in the repository's `research/` directory, and `tools/build_references.py` rebuilds the reference list from them.
+**The size of the record.** The dossiers hold 1,853 distinct sources: 1,766 verified, 44 corrected, 42 that could not be fully verified and are not cited, and 1 not found. Only verified or corrected sources may be cited. The pages cite 802 of the keys, which print as 798 entries in the [References](references.md) because four works carry two keys. Of the 802 keys, 29 come only from the one dossier that was not audited (see below). The dossiers, the plan and the list of corrections are kept in the repository's `research/` directory, and `tools/build_references.py` rebuilds the reference list from them.
 
 ## The toy models and how they were reviewed
 
@@ -66,9 +66,9 @@ The models run 240 self-checks between them. Reviewers found and fixed checks th
 
 **Drafting.** Each content page was drafted by a separate agent from the plan, the corrections and the dossiers. The instructions were to cite only verified sources, to say no more than the record supports, to state each view as its proponents would, and to label the site's own reasoning.
 
-**Independent review.** Each drafted page, with one exception noted below, was then reviewed by another agent against the audited dossiers. The reviewer looked up every citation again, traced numbers and quotations to their sources, re-derived the physics and the logic, and checked fairness, scope and readability. Reviewers edited the pages directly. They changed between a fifth and two thirds of the citations on the pages they reviewed, and corrected errors of substance.
+**Independent review.** Each drafted page, with two exceptions noted below, was then reviewed by another agent against the audited dossiers. The reviewer looked up every citation again, traced numbers and quotations to their sources, re-derived the physics and the logic, and checked fairness, scope and readability. Reviewers edited the pages directly. They changed between a fifth and two thirds of the citations on the pages they reviewed, and corrected errors of substance.
 
-**Reconciliation and global review.** Reviewers' notes on inconsistencies between pages were collected and applied page by page. The synthesis pages were then written from the reviewed pages and reviewed in turn. A final read-only review looked across the whole site by subject: physics, philosophy and consciousness science, the beyond-mechanism pages, the evidence pages, the synthesis and landing pages, and a cold read by a newcomer. Its findings were weighed page by page against the record: most were applied, in whole or in part, and the rest were declined with reasons. Where a fix on one page had to be matched on the pages that summarize it, the orchestrating model made the matching edits last, and those few edits were not separately reviewed.
+**Reconciliation and global review.** Reviewers' notes on inconsistencies between pages were collected and applied page by page. The synthesis pages were then written from the reviewed pages and reviewed in turn. A final read-only review looked across the whole site by subject: physics, philosophy and consciousness science, the beyond-mechanism pages, the evidence pages, the synthesis and landing pages, and a cold read by a newcomer. Its findings were weighed page by page against the record: most were applied, in whole or in part, and the rest were declined with reasons. Where a fix on one page had to be matched on the pages that summarize it, the orchestrating model made ten matching edits last. In the wrap-up one further reader checked them against the pages and the record: seven were right, one overstated phrase was corrected, and two were accurate but needed rewording elsewhere, which was then done. What the wrap-up and its own edits left open is on [Status and future evaluation](status.md).
 
 ## The status labels and what "Project inference" means
 
@@ -101,7 +101,7 @@ python3 tools/make_figures.py
 
 The first checks the pages: front matter, every internal link and anchor, every citation key against the reference list, the required sections of each content page, and syntax that breaks the site build, such as a stray vertical bar outside a table or math written with single dollar signs. Adding `--strict` treats its warnings as errors.
 
-The second runs all twelve toy models, each with its own self-checks, and reports pass or fail for each. The third redraws the figures from the output the models print with `--json`.
+The second runs all twelve toy models, each with its own self-checks, and reports pass or fail for each. The third redraws the figures: six from the output the models print with `--json`, and the seventh, on timescales, from values typed into the script from the research record.
 
 The site was also test-built with the versions of Jekyll (3.10.0) and kramdown (2.4.0) that GitHub Pages uses, and with the version of the Just the Docs theme (0.12.0) that the site's configuration pins. None of these checks can tell whether a sentence on a page is true; they catch broken structure, not wrong claims.
 
@@ -117,7 +117,7 @@ The site was also test-built with the versions of Jekyll (3.10.0) and kramdown (
 
 ## What the process can and cannot guarantee
 
-It can guarantee that every cited source exists as described in an authoritative record, and that each claim attributed to a source was checked against at least the abstract by one agent and re-checked by another. The exceptions are those named above, chiefly the unaudited dossier on the molecular mechanisms of anesthetics, and the page on isotopes, spins and radical pairs, which was not independently reviewed.
+It can guarantee that every cited source exists as described in an authoritative record, and that each claim attributed to a source was checked against at least the abstract by one agent and re-checked by another. There are three kinds of exception: the 29 cited sources that come only from the unaudited dossier on the molecular mechanisms of anesthetics; the audited sources whose audit notes record a quotation or passage that was not re-verified (43 of 773); and the 72 cited sources with at least one claim that the dossiers tag unchecked because too little of the source could be read (82 claims in all). `python3 tools/build_references.py audit` prints the last two counts. Two pages were also not independently reviewed: the incomplete page on anesthesia and the page on isotopes, spins and radical pairs. [Status and future evaluation](status.md) lists each.
 
 It cannot guarantee that the sources themselves are right, that nothing relevant was missed, or that the site's own inferences are sound. The inferences are labeled **Project inference** so that readers can check them, and the [Objections and replies](objections.md) page sets out the strongest challenges to the site's conclusions, including challenges to its method.
 

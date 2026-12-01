@@ -1,14 +1,14 @@
 ---
 title: References
 parent: Appendix
-nav_order: 5
+nav_order: 6
 description: "Every source cited on this site, each checked against an authoritative record of the publication."
 ---
 
 # References
 {: .no_toc }
 
-Every entry below was checked against an authoritative record (publisher, Crossref, arXiv, PubMed or a library catalogue). All but 29 were then checked a second time, independently; the 29 exceptions are sources on the molecular mechanisms of anesthetics, for which the second check was not carried out. See the [methodology](methodology.md) for how, and for what that checking does and does not guarantee.
+Every entry below was checked against an authoritative record (publisher, Crossref, arXiv, PubMed or a library catalog). All but 29 were then checked a second time, independently; the 29 exceptions are sources on the molecular mechanisms of anesthetics, for which the second check was not carried out. See the [methodology](methodology.md) for how, and for what that checking does and does not guarantee.
 
 798 sources.
 

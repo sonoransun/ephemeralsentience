@@ -1,6 +1,6 @@
 # What the independent audits changed
 
-Each dossier was audited after the pages were drafted. The items below alter what a page may say. The dossiers themselves are corrected; check every page against them.
+Each dossier was audited while the pages were first being drafted; the audits finished shortly after the drafting did. The items below alter what a page may say. The dossiers themselves are corrected; check every page against them.
 
 ## C01 (verdict: usable-with-caveats; 88 of 94 entries re-checked, 16 changed)
 - johansen1997 / martin2019 / bell1986: the dossier presented Johansen's 1997 critique of Bell 1986 as standing and cited martin2019 only as a review of it. Martin 2019 (Sec. 4.5) actually rejects it ('This clearly invalidates the whole reasoning of Ref. [30]'). The critique is now reported as disputed, and the writer note is rewritten.

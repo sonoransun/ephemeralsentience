@@ -1,55 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title id="fig-title">Cold hydrogen is entangled; warm equilibrium hydrogen is not</title>
 <desc id="fig-desc">Line chart of the equilibrium para fraction of hydrogen against temperature from 10 to 400 K. It falls from almost 1 at low temperature through the entanglement threshold of one half at 80.0 K to 0.25 at high temperature. Marked: 0.999 at 20 K, 0.521 at 77 K, 0.251 at 300 K.</desc>
-<rect x="0.5" y="0.5" width="759" height="359" rx="8" fill="#fcfcfb" stroke="#e4e3dd"/>
-<text x="24" y="32" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="600">Cold hydrogen is entangled; warm equilibrium hydrogen is not</text>
-<text x="24" y="52" font-size="12" fill="#52514e" text-anchor="start" font-weight="400">Equilibrium para (nuclear singlet) fraction of H₂ against temperature, rigid-rotor levels.</text>
-<line x1="64" y1="300" x2="504" y2="300" stroke="#c3c2b7" stroke-width="1"/>
-<text x="56" y="304" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.2</text>
-<line x1="64" y1="246" x2="504" y2="246" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="250" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.4</text>
-<line x1="64" y1="192" x2="504" y2="192" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="196" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.6</text>
-<line x1="64" y1="138" x2="504" y2="138" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="142" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.8</text>
-<line x1="64" y1="84" x2="504" y2="84" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="88" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">1</text>
-<line x1="64" y1="300" x2="504" y2="300" stroke="#c3c2b7" stroke-width="1"/>
-<line x1="64" y1="300" x2="64" y2="304" stroke="#c3c2b7" stroke-width="1"/>
-<text x="64" y="318" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0</text>
-<line x1="119" y1="300" x2="119" y2="304" stroke="#c3c2b7" stroke-width="1"/>
-<text x="119" y="318" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">50</text>
-<line x1="174" y1="300" x2="174" y2="304" stroke="#c3c2b7" stroke-width="1"/>
-<text x="174" y="318" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">100</text>
-<line x1="229" y1="300" x2="229" y2="304" stroke="#c3c2b7" stroke-width="1"/>
-<text x="229" y="318" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">150</text>
-<line x1="284" y1="300" x2="284" y2="304" stroke="#c3c2b7" stroke-width="1"/>
-<text x="284" y="318" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">200</text>
-<line x1="339" y1="300" x2="339" y2="304" stroke="#c3c2b7" stroke-width="1"/>
-<text x="339" y="318" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">250</text>
-<line x1="394" y1="300" x2="394" y2="304" stroke="#c3c2b7" stroke-width="1"/>
-<text x="394" y="318" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">300</text>
-<line x1="449" y1="300" x2="449" y2="304" stroke="#c3c2b7" stroke-width="1"/>
-<text x="449" y="318" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">350</text>
-<line x1="504" y1="300" x2="504" y2="304" stroke="#c3c2b7" stroke-width="1"/>
-<text x="504" y="318" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">400</text>
-<text x="284" y="338" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400">temperature at which the hydrogen was equilibrated (K)</text>
+<rect x="0.5" y="0.5" width="759" height="359" rx="8" fill="#1a1a19" stroke="#313130"/>
+<text x="24" y="32" font-size="15" fill="#f0efec" text-anchor="start" font-weight="600">Cold hydrogen is entangled; warm equilibrium hydrogen is not</text>
+<text x="24" y="52" font-size="12" fill="#c3c2b7" text-anchor="start" font-weight="400">Equilibrium para (nuclear singlet) fraction of H₂ against temperature, rigid-rotor levels.</text>
+<line x1="64" y1="300" x2="504" y2="300" stroke="#383835" stroke-width="1"/>
+<text x="56" y="304" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="64" y1="246" x2="504" y2="246" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="250" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.4</text>
+<line x1="64" y1="192" x2="504" y2="192" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="196" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.6</text>
+<line x1="64" y1="138" x2="504" y2="138" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="142" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.8</text>
+<line x1="64" y1="84" x2="504" y2="84" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="88" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">1</text>
+<line x1="64" y1="300" x2="504" y2="300" stroke="#383835" stroke-width="1"/>
+<line x1="64" y1="300" x2="64" y2="304" stroke="#383835" stroke-width="1"/>
+<text x="64" y="318" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="119" y1="300" x2="119" y2="304" stroke="#383835" stroke-width="1"/>
+<text x="119" y="318" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">50</text>
+<line x1="174" y1="300" x2="174" y2="304" stroke="#383835" stroke-width="1"/>
+<text x="174" y="318" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">100</text>
+<line x1="229" y1="300" x2="229" y2="304" stroke="#383835" stroke-width="1"/>
+<text x="229" y="318" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">150</text>
+<line x1="284" y1="300" x2="284" y2="304" stroke="#383835" stroke-width="1"/>
+<text x="284" y="318" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">200</text>
+<line x1="339" y1="300" x2="339" y2="304" stroke="#383835" stroke-width="1"/>
+<text x="339" y="318" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">250</text>
+<line x1="394" y1="300" x2="394" y2="304" stroke="#383835" stroke-width="1"/>
+<text x="394" y="318" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">300</text>
+<line x1="449" y1="300" x2="449" y2="304" stroke="#383835" stroke-width="1"/>
+<text x="449" y="318" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">350</text>
+<line x1="504" y1="300" x2="504" y2="304" stroke="#383835" stroke-width="1"/>
+<text x="504" y="318" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">400</text>
+<text x="284" y="338" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">temperature at which the hydrogen was equilibrated (K)</text>
 <line x1="64" y1="219" x2="504" y2="219" stroke="#898781" stroke-width="1"/>
-<text x="500" y="214" font-size="11" fill="#52514e" text-anchor="end" font-weight="400">1/2: entangled above this line</text>
-<polyline points="75,84 80.5,84.02 86,84.38 91.5,86.18 97,90.89 102.5,99.35 108,111.35 113.5,125.84 119,141.51 124.5,157.22 130,172.18 135.5,185.96 141,198.35 146.5,209.35 152,219.02 157.5,227.48 163,234.87 168.5,241.32 174,246.93 179.5,251.83 185,256.1 190.5,259.83 196,263.09 201.5,265.95 207,268.45 212.5,270.64 218,272.56 223.5,274.24 229,275.72 234.5,277.03 240,278.17 245.5,279.17 251,280.06 256.5,280.84 262,281.52 267.5,282.12 273,282.65 278.5,283.12 284,283.53 289.5,283.89 295,284.2 300.5,284.48 306,284.73 311.5,284.94 317,285.13 322.5,285.3 328,285.45 333.5,285.58 339,285.69 344.5,285.79 350,285.88 355.5,285.95 361,286.02 366.5,286.08 372,286.13 377.5,286.18 383,286.22 388.5,286.25 394,286.28 399.5,286.31 405,286.33 410.5,286.35 416,286.37 421.5,286.39 427,286.4 432.5,286.41 438,286.42 443.5,286.43 449,286.44 454.5,286.45 460,286.46 465.5,286.46 471,286.47 476.5,286.47 482,286.47 487.5,286.48 493,286.48 498.5,286.48 504,286.48" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>Equilibrium para fraction of hydrogen</title></polyline>
-<circle cx="86" cy="84.38" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>20 K: para fraction 0.9986</title></circle>
-<circle cx="148.7" cy="213.37" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>77 K: para fraction 0.5209</title></circle>
-<circle cx="394" cy="286.28" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>300 K: para fraction 0.2508</title></circle>
-<text x="96" y="75.38" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">20 K: 0.999</text>
-<text x="158.7" y="205.37" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">77 K: 0.521</text>
-<text x="394" y="274.28" font-size="11.5" fill="#52514e" text-anchor="middle" font-weight="400">300 K: 0.251</text>
-<text x="536" y="112" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">The two proton spins of H₂ are a</text>
-<text x="536" y="128" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">singlet-plus-noise mixture. They are</text>
-<text x="536" y="144" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">entangled when the para (singlet)</text>
-<text x="536" y="160" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">fraction is above 1/2, which</text>
-<text x="536" y="176" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">equilibrium reaches below 80 K.</text>
-<text x="536" y="200" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">Without a catalyst the fraction</text>
-<text x="536" y="216" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">changes over days or longer, so</text>
-<text x="536" y="232" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">hydrogen made cold stays</text>
-<text x="536" y="248" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">entangled after warming.</text>
+<text x="500" y="214" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">1/2: entangled above this line</text>
+<polyline points="75,84 80.5,84.02 86,84.38 91.5,86.18 97,90.89 102.5,99.35 108,111.35 113.5,125.84 119,141.51 124.5,157.22 130,172.18 135.5,185.96 141,198.35 146.5,209.35 152,219.02 157.5,227.48 163,234.87 168.5,241.32 174,246.93 179.5,251.83 185,256.1 190.5,259.83 196,263.09 201.5,265.95 207,268.45 212.5,270.64 218,272.56 223.5,274.24 229,275.72 234.5,277.03 240,278.17 245.5,279.17 251,280.06 256.5,280.84 262,281.52 267.5,282.12 273,282.65 278.5,283.12 284,283.53 289.5,283.89 295,284.2 300.5,284.48 306,284.73 311.5,284.94 317,285.13 322.5,285.3 328,285.45 333.5,285.58 339,285.69 344.5,285.79 350,285.88 355.5,285.95 361,286.02 366.5,286.08 372,286.13 377.5,286.18 383,286.22 388.5,286.25 394,286.28 399.5,286.31 405,286.33 410.5,286.35 416,286.37 421.5,286.39 427,286.4 432.5,286.41 438,286.42 443.5,286.43 449,286.44 454.5,286.45 460,286.46 465.5,286.46 471,286.47 476.5,286.47 482,286.47 487.5,286.48 493,286.48 498.5,286.48 504,286.48" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>Equilibrium para fraction of hydrogen</title></polyline>
+<circle cx="86" cy="84.38" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>20 K: para fraction 0.9986</title></circle>
+<circle cx="148.7" cy="213.37" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>77 K: para fraction 0.5209</title></circle>
+<circle cx="394" cy="286.28" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>300 K: para fraction 0.2508</title></circle>
+<text x="96" y="75.38" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">20 K: 0.999</text>
+<text x="158.7" y="205.37" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">77 K: 0.521</text>
+<text x="394" y="274.28" font-size="11.5" fill="#c3c2b7" text-anchor="middle" font-weight="400">300 K: 0.251</text>
+<text x="536" y="112" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">The two proton spins of H₂ are a</text>
+<text x="536" y="128" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">singlet-plus-noise mixture. They are</text>
+<text x="536" y="144" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">entangled when the para (singlet)</text>
+<text x="536" y="160" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">fraction is above 1/2, which</text>
+<text x="536" y="176" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">equilibrium reaches below 80 K.</text>
+<text x="536" y="200" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">Without a catalyst the fraction</text>
+<text x="536" y="216" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">changes over days or longer, so</text>
+<text x="536" y="232" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">hydrogen made cold stays</text>
+<text x="536" y="248" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">entangled after warming.</text>
 </svg>

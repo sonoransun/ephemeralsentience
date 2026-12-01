@@ -42,6 +42,7 @@ NON_CONTENT_PATHS = {
     "appendix/toy-models.md",
     "appendix/methodology.md",
     "appendix/objections.md",
+    "appendix/status.md",
     "synthesis/open-questions.md",
 }
 REQUIRED_SECTIONS = ["In brief", "Contents", "Where this leaves the question", "Claims and their status"]
@@ -220,8 +221,10 @@ def check_front_matter(page, pages_by_rel, report):
     if not meta:
         report.error(page.rel, 1, "missing front matter")
         return
-    if meta.get("status") == "incomplete":
-        report.warn(page.rel, 1, "page is marked status: incomplete")
+    if meta.get("status") in ("incomplete", "unreviewed"):
+        report.warn(page.rel, 1, "page is marked status: %s" % meta.get("status"))
+        if "status.md" not in page.text:
+            report.error(page.rel, 1, "a page marked status: %s must link to appendix/status.md" % meta.get("status"))
     for name in meta.get("_unsafe", []):
         report.error(page.rel, 1, "front matter value for %r must be wrapped in double quotes (it contains a colon, "
                      "a hash or a leading special character, which breaks the YAML)" % name)
@@ -415,7 +418,7 @@ def check_style(page, report):
                 if word in lowered and '"' not in masked and "“" not in masked and "*" not in masked:
                     report.warn(page.rel, number, "possible British spelling: %r" % word.strip())
                     break
-        if page.rel not in ("appendix/methodology.md",) and process_words.search(masked):
+        if page.rel not in ("appendix/methodology.md", "appendix/status.md") and process_words.search(masked):
             report.warn(page.rel, number, "mentions the drafting process")
         if re.search(r"(?<![\w'’])I(?![\w'’.])", masked) and page.rel != "appendix/references.md":
             if not re.search(r'[\"“]', masked):

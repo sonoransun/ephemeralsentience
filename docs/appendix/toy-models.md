@@ -22,7 +22,7 @@ python3 models/m05_ephemeral_entanglement.py --json
 python3 tools/make_figures.py
 ```
 
-The first command runs all twelve models and reports pass or fail for each. A model passes only if every one of its self-checks passes; all twelve do, 240 checks in total. The second prints one model's report, and adding `--json` gives the same results in machine-readable form. The last redraws the site's figures from the models' output. Random choices use fixed seeds, so every run gives the same numbers.
+The first command runs all twelve models and reports pass or fail for each. A model passes only if every one of its self-checks passes; all twelve do, 240 checks in total. The second prints one model's report, and adding `--json` gives the same results in machine-readable form. The last redraws the site's figures from the models' output (all but the timescales figure, which is drawn from values typed into the script from the research record). Random choices use fixed seeds, so every run gives the same numbers.
 
 Each table names, in a column or a note beneath it, the key under which a model's `--json` output reports the number, inside `results` unless the key begins with `series`. The reduced Planck constant ħ and most other constants are set to 1, so times are in each model's own units; m12 alone works in SI units. Entropies are in nats, the natural-logarithm unit of information (one bit is ln 2 = 0.6931 nats). Numbers are given to three or four significant figures, except where m08 needs more to show an agreement. A computer rounds at about one part in 10¹⁶, so a result such as 10⁻¹⁴ where theory says zero is zero to rounding.
 
@@ -396,7 +396,7 @@ At body temperature and 3 T, the nuclear spins that MRI detects are aligned with
 Two uncoupled spins in equilibrium never have a singlet fraction above 1/4, at any field or temperature.
 
 ![Line chart of the equilibrium para fraction of hydrogen against temperature from 10 to 400 kelvin. It falls from almost 1 at low temperature through the entanglement threshold of one half near 80 K to 0.25 at high temperature. Marked: 0.999 at 20 K, 0.521 at 77 K, 0.251 at 300 K.](../assets/figures/parahydrogen.svg)
-*The two proton spins of a hydrogen molecule are entangled only when the singlet (para) fraction exceeds one half, if the three triplet (ortho) states are equally populated. Equilibrium reaches that only below about 80 K, but hydrogen made cold keeps its para fraction for days or longer without a catalyst, so it stays entangled when warmed (toy model m12, rigid-rotor levels).*
+*The two proton spins of a hydrogen molecule are entangled only when the singlet (para) fraction exceeds one half, if the three triplet (ortho) states are equally populated. Equilibrium reaches that only below about 80 K, but hydrogen made cold keeps its para fraction for days or longer without a catalyst, so, on this site's reading, it stays entangled when warmed (toy model m12, rigid-rotor levels).*
 
 | Temperature (K) | Equilibrium para fraction | Entangled |
 |--:|--:|:--|

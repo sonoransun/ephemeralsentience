@@ -1,73 +1,73 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title id="fig-title">Interaction makes pairwise entanglement, then dilutes it into the whole</title>
 <desc id="fig-desc">Two line charts against circuit layer, 1 to 12. Left: the number of qubit pairs that are entangled with each other rises to 7 of 28 after layer 2, then falls, and is zero from layer 7 on. Right: the mean entanglement entropy of one qubit with the rest rises from 0.488 to 0.681 nats, close to the maximum ln 2 = 0.693; the random-state average is 0.687.</desc>
-<rect x="0.5" y="0.5" width="759" height="371" rx="8" fill="#fcfcfb" stroke="#e4e3dd"/>
-<text x="24" y="32" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="600">Interaction makes pairwise entanglement, then dilutes it into the whole</text>
-<text x="24" y="52" font-size="12" fill="#52514e" text-anchor="start" font-weight="400">8 qubits, random two-qubit gates in a brick-wall pattern, starting from a product state.</text>
-<text x="64" y="86" font-size="12.5" fill="#0b0b0b" text-anchor="start" font-weight="600">Pairs entangled with each other (of 28)</text>
-<line x1="64" y1="304" x2="344" y2="304" stroke="#c3c2b7" stroke-width="1"/>
-<text x="56" y="308" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0</text>
-<line x1="64" y1="254" x2="344" y2="254" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="258" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">2</text>
-<line x1="64" y1="204" x2="344" y2="204" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="208" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">4</text>
-<line x1="64" y1="154" x2="344" y2="154" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="158" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">6</text>
-<line x1="64" y1="104" x2="344" y2="104" stroke="#e1e0d9" stroke-width="1"/>
-<text x="56" y="108" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">8</text>
-<line x1="64" y1="304" x2="344" y2="304" stroke="#c3c2b7" stroke-width="1"/>
-<line x1="64" y1="304" x2="64" y2="308" stroke="#c3c2b7" stroke-width="1"/>
-<text x="64" y="322" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0</text>
-<line x1="110.67" y1="304" x2="110.67" y2="308" stroke="#c3c2b7" stroke-width="1"/>
-<text x="110.67" y="322" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">2</text>
-<line x1="157.33" y1="304" x2="157.33" y2="308" stroke="#c3c2b7" stroke-width="1"/>
-<text x="157.33" y="322" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">4</text>
-<line x1="204" y1="304" x2="204" y2="308" stroke="#c3c2b7" stroke-width="1"/>
-<text x="204" y="322" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">6</text>
-<line x1="250.67" y1="304" x2="250.67" y2="308" stroke="#c3c2b7" stroke-width="1"/>
-<text x="250.67" y="322" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">8</text>
-<line x1="297.33" y1="304" x2="297.33" y2="308" stroke="#c3c2b7" stroke-width="1"/>
-<text x="297.33" y="322" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10</text>
-<line x1="344" y1="304" x2="344" y2="308" stroke="#c3c2b7" stroke-width="1"/>
-<text x="344" y="322" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">12</text>
-<text x="204" y="342" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400">circuit layer</text>
-<polyline points="87.33,204 110.67,129 134,179 157.33,229 180.67,279 204,279 227.33,304 250.67,304 274,304 297.33,304 320.67,304 344,304" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>Number of qubit pairs with a negative partial transpose</title></polyline>
-<circle cx="344" cy="304" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>Number of qubit pairs with a negative partial transpose</title></circle>
-<circle cx="110.67" cy="129" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>Most entangled pairs</title></circle>
-<text x="120.67" y="123" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">7 pairs after layer 2</text>
-<text x="340" y="292" font-size="11.5" fill="#52514e" text-anchor="end" font-weight="400">none after layer 6</text>
-<text x="432" y="86" font-size="12.5" fill="#0b0b0b" text-anchor="start" font-weight="600">Entanglement of one qubit with the rest (nats)</text>
-<line x1="432" y1="304" x2="712" y2="304" stroke="#c3c2b7" stroke-width="1"/>
-<text x="424" y="308" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0</text>
-<line x1="432" y1="254" x2="712" y2="254" stroke="#e1e0d9" stroke-width="1"/>
-<text x="424" y="258" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.2</text>
-<line x1="432" y1="204" x2="712" y2="204" stroke="#e1e0d9" stroke-width="1"/>
-<text x="424" y="208" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.4</text>
-<line x1="432" y1="154" x2="712" y2="154" stroke="#e1e0d9" stroke-width="1"/>
-<text x="424" y="158" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.6</text>
-<line x1="432" y1="104" x2="712" y2="104" stroke="#e1e0d9" stroke-width="1"/>
-<text x="424" y="108" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.8</text>
-<line x1="432" y1="304" x2="712" y2="304" stroke="#c3c2b7" stroke-width="1"/>
-<line x1="432" y1="304" x2="432" y2="308" stroke="#c3c2b7" stroke-width="1"/>
-<text x="432" y="322" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0</text>
-<line x1="478.67" y1="304" x2="478.67" y2="308" stroke="#c3c2b7" stroke-width="1"/>
-<text x="478.67" y="322" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">2</text>
-<line x1="525.33" y1="304" x2="525.33" y2="308" stroke="#c3c2b7" stroke-width="1"/>
-<text x="525.33" y="322" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">4</text>
-<line x1="572" y1="304" x2="572" y2="308" stroke="#c3c2b7" stroke-width="1"/>
-<text x="572" y="322" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">6</text>
-<line x1="618.67" y1="304" x2="618.67" y2="308" stroke="#c3c2b7" stroke-width="1"/>
-<text x="618.67" y="322" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">8</text>
-<line x1="665.33" y1="304" x2="665.33" y2="308" stroke="#c3c2b7" stroke-width="1"/>
-<text x="665.33" y="322" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10</text>
-<line x1="712" y1="304" x2="712" y2="308" stroke="#c3c2b7" stroke-width="1"/>
-<text x="712" y="322" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">12</text>
-<text x="572" y="342" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400">circuit layer</text>
+<rect x="0.5" y="0.5" width="759" height="371" rx="8" fill="#1a1a19" stroke="#313130"/>
+<text x="24" y="32" font-size="15" fill="#f0efec" text-anchor="start" font-weight="600">Interaction makes pairwise entanglement, then dilutes it into the whole</text>
+<text x="24" y="52" font-size="12" fill="#c3c2b7" text-anchor="start" font-weight="400">8 qubits, random two-qubit gates in a brick-wall pattern, starting from a product state.</text>
+<text x="64" y="86" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Pairs entangled with each other (of 28)</text>
+<line x1="64" y1="304" x2="344" y2="304" stroke="#383835" stroke-width="1"/>
+<text x="56" y="308" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="64" y1="254" x2="344" y2="254" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="258" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">2</text>
+<line x1="64" y1="204" x2="344" y2="204" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="208" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">4</text>
+<line x1="64" y1="154" x2="344" y2="154" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="158" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">6</text>
+<line x1="64" y1="104" x2="344" y2="104" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="108" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">8</text>
+<line x1="64" y1="304" x2="344" y2="304" stroke="#383835" stroke-width="1"/>
+<line x1="64" y1="304" x2="64" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="64" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="110.67" y1="304" x2="110.67" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="110.67" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">2</text>
+<line x1="157.33" y1="304" x2="157.33" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="157.33" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">4</text>
+<line x1="204" y1="304" x2="204" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="204" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">6</text>
+<line x1="250.67" y1="304" x2="250.67" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="250.67" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">8</text>
+<line x1="297.33" y1="304" x2="297.33" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="297.33" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10</text>
+<line x1="344" y1="304" x2="344" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="344" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">12</text>
+<text x="204" y="342" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">circuit layer</text>
+<polyline points="87.33,204 110.67,129 134,179 157.33,229 180.67,279 204,279 227.33,304 250.67,304 274,304 297.33,304 320.67,304 344,304" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>Number of qubit pairs with a negative partial transpose</title></polyline>
+<circle cx="344" cy="304" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Number of qubit pairs with a negative partial transpose</title></circle>
+<circle cx="110.67" cy="129" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Most entangled pairs</title></circle>
+<text x="120.67" y="123" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">7 pairs after layer 2</text>
+<text x="340" y="292" font-size="11.5" fill="#c3c2b7" text-anchor="end" font-weight="400">none after layer 6</text>
+<text x="432" y="86" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Entanglement of one qubit with the rest (nats)</text>
+<line x1="432" y1="304" x2="712" y2="304" stroke="#383835" stroke-width="1"/>
+<text x="424" y="308" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="432" y1="254" x2="712" y2="254" stroke="#2c2c2a" stroke-width="1"/>
+<text x="424" y="258" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="432" y1="204" x2="712" y2="204" stroke="#2c2c2a" stroke-width="1"/>
+<text x="424" y="208" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.4</text>
+<line x1="432" y1="154" x2="712" y2="154" stroke="#2c2c2a" stroke-width="1"/>
+<text x="424" y="158" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.6</text>
+<line x1="432" y1="104" x2="712" y2="104" stroke="#2c2c2a" stroke-width="1"/>
+<text x="424" y="108" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.8</text>
+<line x1="432" y1="304" x2="712" y2="304" stroke="#383835" stroke-width="1"/>
+<line x1="432" y1="304" x2="432" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="432" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="478.67" y1="304" x2="478.67" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="478.67" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">2</text>
+<line x1="525.33" y1="304" x2="525.33" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="525.33" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">4</text>
+<line x1="572" y1="304" x2="572" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="572" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">6</text>
+<line x1="618.67" y1="304" x2="618.67" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="618.67" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">8</text>
+<line x1="665.33" y1="304" x2="665.33" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="665.33" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10</text>
+<line x1="712" y1="304" x2="712" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="712" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">12</text>
+<text x="572" y="342" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">circuit layer</text>
 <line x1="432" y1="130.71" x2="712" y2="130.71" stroke="#898781" stroke-width="1"/>
-<text x="436" y="125.71" font-size="11" fill="#52514e" text-anchor="start" font-weight="400">ln 2 = 0.693, the most one qubit can share</text>
-<polyline points="455.33,182.02 478.67,161.15 502,156.07 525.33,142.06 548.67,140.09 572,141.84 595.33,141.05 618.67,138.65 642,138.21 665.33,136.54 688.67,134.53 712,133.84" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>Mean entanglement entropy of one qubit with the other seven</title></polyline>
-<circle cx="712" cy="133.84" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>Mean entanglement entropy of one qubit with the other seven</title></circle>
-<text x="710" y="150.84" font-size="11.5" fill="#52514e" text-anchor="end" font-weight="400">0.681</text>
-<text x="461.33" y="198.02" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">0.488</text>
-<circle cx="455.33" cy="182.02" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>Mean entanglement entropy after layer 1</title></circle>
+<text x="436" y="125.71" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">ln 2 = 0.693, the most one qubit can share</text>
+<polyline points="455.33,182.02 478.67,161.15 502,156.07 525.33,142.06 548.67,140.09 572,141.84 595.33,141.05 618.67,138.65 642,138.21 665.33,136.54 688.67,134.53 712,133.84" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>Mean entanglement entropy of one qubit with the other seven</title></polyline>
+<circle cx="712" cy="133.84" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Mean entanglement entropy of one qubit with the other seven</title></circle>
+<text x="710" y="150.84" font-size="11.5" fill="#c3c2b7" text-anchor="end" font-weight="400">0.681</text>
+<text x="461.33" y="198.02" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">0.488</text>
+<circle cx="455.33" cy="182.02" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Mean entanglement entropy after layer 1</title></circle>
 </svg>

@@ -1,7 +1,7 @@
 ---
 title: Glossary
 parent: Appendix
-nav_order: 4
+nav_order: 5
 description: "Plain-language definitions of the technical terms used on this site, from anesthesia to the Wigner function, each linked to the page that treats it."
 ---
 
@@ -260,4 +260,4 @@ A way of writing a quantum state as a spread over positions and momenta, like a 
 
 ---
 
-Previous: [Objections and replies](objections.md) · Next: [References](references.md)
+Previous: [Status and future evaluation](status.md) · Next: [References](references.md)

@@ -3,16 +3,19 @@
 
 Run from the repository root:
 
-    python3 tools/make_figures.py            # all figures
-    python3 tools/make_figures.py dilution   # only figures whose name contains "dilution"
+    python3 tools/make_figures.py                  # all figures, dark (the site's default color scheme)
+    python3 tools/make_figures.py dilution         # only figures whose name contains "dilution"
+    python3 tools/make_figures.py --theme light    # the same figures on a light surface
 
-Each figure is drawn from the JSON a model prints with --json, so the pictures
-cannot drift from the numbers. Standard library only; the output is static SVG.
+Each figure except the timescales figure is drawn from the JSON a model prints with --json, so
+those pictures cannot drift from the numbers. The timescales figure is drawn from values typed in
+below (TIMESCALES), taken from the research record. Standard library only; the output is static SVG.
 
-Style: one light surface, thin 2px lines, hairline grid, a legend whenever there
-are two or more series, a few direct labels, and text in ink colours (never in
-the series colour). Series colours are the first slots of a palette checked for
-colour-vision-deficiency separation; ordered families use a single-hue ramp.
+Style: one surface (dark by default, to match the site's dark color scheme; light on request),
+thin 2px lines, hairline grid, a legend whenever there are two or more series, a few direct labels,
+and text in ink colours (never in the series colour). Series colours are the first slots of a
+palette checked for colour-vision-deficiency separation, with a separate step of the same hues for
+each surface; ordered families use a single-hue ramp.
 Every figure has a data table beside it on the site, because a static image
 cannot offer hover read-outs.
 """
@@ -27,16 +30,35 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 MODELS = ROOT / "models"
 OUT = ROOT / "docs" / "assets" / "figures"
 
-SURFACE = "#fcfcfb"
-INK = "#0b0b0b"
-INK_SECONDARY = "#52514e"
-INK_MUTED = "#6f6d68"
-GRID = "#e1e0d9"
-AXIS = "#c3c2b7"
-BORDER = "#e4e3dd"
-SERIES = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100"]  # categorical slots 1 to 4, fixed order
-RAMP = ["#86b6ef", "#3987e5", "#1c5cab", "#0d366b"]    # one hue, light to dark, for ordered families
-REFERENCE = "#898781"                                   # reference lines (bounds, thresholds)
+# Each theme is a complete set of colors. SERIES are categorical slots 1 to 4 in fixed order; RAMP is one hue
+# in four steps for ordered families, running from the step that recedes into the surface (the lowest value)
+# to the step that stands out most. REFERENCE draws reference lines (bounds, thresholds).
+# Both themes were checked with the data-viz palette validator against their own surface.
+THEMES = {
+    "dark": {
+        "SURFACE": "#1a1a19", "INK": "#f0efec", "INK_SECONDARY": "#c3c2b7", "INK_MUTED": "#898781",
+        "GRID": "#2c2c2a", "AXIS": "#383835", "BORDER": "#313130",
+        "SERIES": ["#3987e5", "#d95926", "#199e70", "#c98500"],
+        "RAMP": ["#184f95", "#2a78d6", "#6da7ec", "#b7d3f6"],
+        "REFERENCE": "#898781",
+    },
+    "light": {
+        "SURFACE": "#fcfcfb", "INK": "#0b0b0b", "INK_SECONDARY": "#52514e", "INK_MUTED": "#6f6d68",
+        "GRID": "#e1e0d9", "AXIS": "#c3c2b7", "BORDER": "#e4e3dd",
+        "SERIES": ["#2a78d6", "#eb6834", "#1baf7a", "#eda100"],
+        "RAMP": ["#86b6ef", "#3987e5", "#1c5cab", "#0d366b"],
+        "REFERENCE": "#898781",
+    },
+}
+DEFAULT_THEME = "dark"
+
+
+def use_theme(name):
+    """Point the color constants at one theme. Figures read them when drawn, so call this before drawing."""
+    globals().update(THEMES[name])
+
+
+use_theme(DEFAULT_THEME)
 FONT = "system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
 
 
@@ -59,7 +81,8 @@ def text_width(text, size):
     return 0.56 * size * len(str(text))
 
 
-def text(x, y, content, size=12, fill=INK_SECONDARY, anchor="start", weight="400", extra=""):
+def text(x, y, content, size=12, fill=None, anchor="start", weight="400", extra=""):
+    fill = fill or INK_SECONDARY
     return ('<text x="%s" y="%s" font-size="%s" fill="%s" text-anchor="%s" font-weight="%s"%s>%s</text>'
             % (fmt(x), fmt(y), size, fill, anchor, weight, (" " + extra) if extra else "", esc(content)))
 
@@ -524,7 +547,7 @@ TIMESCALES = [
     # stevanato2015 (C04, C27): 13C singlet order, 4250 s at 0.4 T, room-temperature solution
     (1, "Nuclear singlet: spin order, not entanglement", 4250, 4250, "71 min", "measured"),
     # schmidt2019 (C27): para-ortho conversion of dissolved H2 at 300 K, 10 to 300 minutes
-    (1, "Parahydrogen dissolved in water, 300 K", 600, 18000, "10 to 300 min", "measured"),
+    (1, "Parahydrogen in solution, 300 K", 600, 18000, "10 to 300 min", "measured"),
     # hameroff2014 (C06) tau = 25 ms; hameroff1996b (C06) tau = 500 ms
     (2, "Orch OR conscious event (collapse time)", 0.025, 0.5, "25 to 500 ms", "proposed"),
     # fisher2015 (C07): 31P coherence in a Posner molecule, about 10^5 s, about one day
@@ -614,7 +637,17 @@ FIGURES = {
 
 
 def main(argv):
-    wanted = argv[1:]
+    args = argv[1:]
+    theme = DEFAULT_THEME
+    if "--theme" in args:
+        at = args.index("--theme")
+        if at + 1 >= len(args) or args[at + 1] not in THEMES:
+            print("--theme needs one of: %s" % ", ".join(THEMES))
+            return 2
+        theme = args[at + 1]
+        del args[at:at + 2]
+    use_theme(theme)
+    wanted = args
     OUT.mkdir(parents=True, exist_ok=True)
     made = 0
     for name, build in FIGURES.items():

@@ -8,7 +8,7 @@ They need Python 3.9 or later and nothing else.
 python3 models/run_all.py                         # run everything, one line per model
 python3 models/m05_ephemeral_entanglement.py      # one model's full report
 python3 models/m05_ephemeral_entanglement.py --json   # the same results as JSON
-python3 tools/make_figures.py                     # redraw the site's figures from the models
+python3 tools/make_figures.py                     # redraw the site's figures from the models (all but the timescales figure)
 ```
 
 A model exits with status 0 only if every one of its checks passes.

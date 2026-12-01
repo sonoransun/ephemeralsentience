@@ -9,9 +9,10 @@ This directory is the working record behind the site in `docs/`. It is kept so t
 | `plan/SPINE.md` | The shared plan that every page was written to |
 | `plan/SPINE_ADDENDUM.md`, `plan/SPINE_ADDENDUM_MODELS.md` | The corrections that the verified literature and the toy models made to the plan |
 | `plan/AUDIT_CHANGES.md` | What the independent audits changed, dossier by dossier |
-| `plan/CROSS_PAGE.md` | Decisions that keep the pages consistent with each other, and the notes held back for the two pages listed under "Known gaps" in the top-level README |
+| `plan/CROSS_PAGE.md` | Decisions that keep the pages consistent with each other, and the notes held back for the two provisional pages named under "Status and future evaluation" in the top-level README |
 | `plan/PROCESS_FACTS.md` | The factual record of how the site was made, from which the methodology page was written |
 | `plan/RESEARCH_BRIEF.md`, `plan/MODELS_SPEC.md`, `plan/SPINE_WAVE2.md` | The instructions given to the research, modeling and synthesis agents |
+| `open-items/` | The item-level lists behind the page "Status and future evaluation" on the site: what review left open, page by page; the future-evaluation agenda; the check of the last hand edits; and the computed figures. Working lists as of 30 November 2026 |
 | `sources/` | Model-written digests of the two articles the inquiry started from |
 
 ## Reading a dossier entry
@@ -29,4 +30,5 @@ Each claim checked against the source carries a tag: `CONFIRMED`, `CORRECTED`, `
 - The plan files are working documents. Where a plan file and a page disagree, the page is later.
 - `dossiers/C25.md` was not independently audited.
 - Many sources were read at abstract level only. Each entry says how it was verified.
+- The files under `plan/` and `open-items/` mention working files (`KEYS.md`, per-dossier digests, raw note files) that were scratch files and are not kept. `python3 tools/build_references.py index` and `digest` regenerate the key index and the digests under `research/_generated/`, which git ignores.
 - `python3 tools/build_references.py build` regenerates `docs/appendix/references.md` from the dossiers. `python3 tools/build_references.py index` writes a key index to `research/_generated/`, which git ignores.

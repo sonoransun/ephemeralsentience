@@ -25,37 +25,45 @@ ORDER = [
  ("synthesis/index.md", "Synthesis"), ("synthesis/verdict.md", "Verdict"), ("synthesis/ephemeral-sentience.md", "The ephemeral sentience hypothesis"),
  ("synthesis/implications.md", "Implications for machines, transient observers and ethics"), ("synthesis/open-questions.md", "Open questions"),
  ("appendix/index.md", "Appendix"), ("appendix/methodology.md", "Methodology"), ("appendix/toy-models.md", "Toy models"),
- ("appendix/objections.md", "Objections and replies"), ("appendix/glossary.md", "Glossary"), ("appendix/references.md", "References"),
+ ("appendix/objections.md", "Objections and replies"), ("appendix/status.md", "Status and future evaluation"),
+ ("appendix/glossary.md", "Glossary"), ("appendix/references.md", "References"),
 ]
 NAV = {"evidence/quantum-biology.md": 1, "evidence/anesthesia.md": 2, "evidence/anesthesia-brain.md": 3, "evidence/microtubules.md": 4,
-       "evidence/imaging.md": 5, "evidence/isotopes-and-spins.md": 6, "evidence/experiments.md": 7}
+       "evidence/imaging.md": 5, "evidence/isotopes-and-spins.md": 6, "evidence/experiments.md": 7,
+       "appendix/methodology.md": 1, "appendix/toy-models.md": 2, "appendix/objections.md": 3, "appendix/status.md": 4,
+       "appendix/glossary.md": 5, "appendix/references.md": 6}
 import os
 def relpath(src, dst):
     return os.path.relpath(DOCS / dst, (DOCS / src).parent).replace(os.sep, "/")
-changed = 0
-for i, (path, title) in enumerate(ORDER):
-    f = DOCS / path
-    if not f.exists():
-        continue
-    parts = []
-    if i > 0:
-        parts.append("Previous: [%s](%s)" % (ORDER[i-1][1], relpath(path, ORDER[i-1][0])))
-    if i + 1 < len(ORDER):
-        parts.append("Next: [%s](%s)" % (ORDER[i+1][1], relpath(path, ORDER[i+1][0])))
-    line = " · ".join(parts)
-    text = f.read_text(encoding="utf-8")
-    lines = text.rstrip("\n").split("\n")
-    idx = None
-    for k in range(len(lines) - 1, -1, -1):
-        if lines[k].startswith("Previous:") or lines[k].startswith("Next:"):
-            idx = k; break
-    if idx is None:
-        lines += ["", "---", "", line]
-    else:
-        lines[idx] = line
-    new = "\n".join(lines) + "\n"
-    if path in NAV:
-        new = re.sub(r"(?m)^nav_order:\s*\d+\s*$", "nav_order: %d" % NAV[path], new, count=1)
-    if new != text:
-        f.write_text(new, encoding="utf-8"); changed += 1
-print("reading order applied; files changed:", changed)
+def main():
+    changed = 0
+    for i, (path, title) in enumerate(ORDER):
+        f = DOCS / path
+        if not f.exists():
+            continue
+        parts = []
+        if i > 0:
+            parts.append("Previous: [%s](%s)" % (ORDER[i-1][1], relpath(path, ORDER[i-1][0])))
+        if i + 1 < len(ORDER):
+            parts.append("Next: [%s](%s)" % (ORDER[i+1][1], relpath(path, ORDER[i+1][0])))
+        line = " · ".join(parts)
+        text = f.read_text(encoding="utf-8")
+        lines = text.rstrip("\n").split("\n")
+        idx = None
+        for k in range(len(lines) - 1, -1, -1):
+            if lines[k].startswith("Previous:") or lines[k].startswith("Next:"):
+                idx = k; break
+        if idx is None:
+            lines += ["", "---", "", line]
+        else:
+            lines[idx] = line
+        new = "\n".join(lines) + "\n"
+        if path in NAV:
+            new = re.sub(r"(?m)^nav_order:\s*\d+\s*$", "nav_order: %d" % NAV[path], new, count=1)
+        if new != text:
+            f.write_text(new, encoding="utf-8"); changed += 1
+    print("reading order applied; files changed:", changed)
+
+
+if __name__ == "__main__":
+    main()

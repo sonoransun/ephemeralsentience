@@ -1,5 +1,10 @@
 # Site configuration for GitHub Pages (Settings > Pages > Deploy from a branch > /docs).
-# GitHub Pages fills in `url` and `baseurl` automatically for a project site, so they are left unset.
+
+# The address the site is published at: `url` is the host and `baseurl` the repository path.
+# If you publish a copy under another owner or repository name, change both.
+# tools/preview.sh overrides them (see _config.local.yml) so a local preview works at localhost.
+url: "https://sonoransun.github.io"
+baseurl: "/ephemeralsentience"
 
 title: EphemeralSentience
 description: >-
@@ -49,7 +54,10 @@ enable_copy_code_button: true
 nav_sort: case_insensitive
 back_to_top: true
 back_to_top_text: "Back to top"
-color_scheme: nil
+# The site opens in the theme's dark color scheme. Set this to light (or nil) for the light one, and redraw the
+# figures to match with: python3 tools/make_figures.py --theme light  (and change the color-scheme meta tag
+# in _includes/head_custom.html to match).
+color_scheme: dark
 
 # Diagrams written as ```mermaid code blocks
 mermaid:

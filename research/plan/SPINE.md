@@ -179,7 +179,7 @@ The tension between E2 and E4 is the heart of it: isolation protects entanglemen
 
 All paths are relative to `docs/`. "Prev" and "Next" give the reading order for the navigation line at the foot of each page. Word targets are for the body, excluding the claims table.
 
-Research dossiers are in `scratchpad/research/` as `C01.md` to `C29.md`, plus `_source_levin2026_full.md` and `_source_wolchover2026_quanta.md`. Model outputs are summarized in `scratchpad/briefs/SPINE_ADDENDUM.md`, which also lists the figures available. Read the addendum before writing.
+Research dossiers are in `research/dossiers/` as `C01.md` to `C29.md`, plus the digests of the two source articles in `research/sources/`. Model outputs are summarized in `research/plan/SPINE_ADDENDUM_MODELS.md` and the corrections in `research/plan/SPINE_ADDENDUM.md`, which also list the figures available. Read the addendum before writing.
 
 ### Part I: The question
 

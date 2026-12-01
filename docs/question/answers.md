@@ -14,7 +14,7 @@ Answers to the seed question sort into four families by what they say must be ad
 {: .no_toc }
 
 - Read strictly, the first family describes systems where nothing interacts; read loosely, it merges into the second, because collisions are already nonlinear.
-- Entanglement necessity conflicts with computational functionalism, since a classical computer can compute whatever a quantum computer computes; it becomes a claim about substrate or about speed.
+- Entanglement necessity conflicts with computational functionalism, since a classical computer can compute whatever a quantum computer computes; it becomes a claim about substrate, about what counts as the same computation, or about speed.
 - Entanglement sufficiency implies experience wherever there is entanglement, which is almost everywhere and depends on how a system is divided into parts.
 - Views beyond mechanism divide by what they add to the dynamics, which fixes the objections they face.
 - If a baseline already explains what a system does, an added ingredient must predict something new or explain experience itself (the idle-wheel test).
@@ -59,7 +59,7 @@ The case starts from the unity of experience. A classical system's state is a li
 
 A quantum computer's special properties "do not include the computation of non-recursive functions" [Deutsch 1985](../appendix/references.md#deutsch1985). With rational or algebraic amplitudes (the standard restriction), whatever it solves efficiently an ordinary computer can also solve, given enough time; only an idealized machine with arbitrary complex amplitudes escapes that bound [Adleman et al. 1997](../appendix/references.md#adleman1997). For such amplitudes this is **Established**.
 
-So if the right computation sufficed for consciousness, a classical computer running it would be conscious too, and entanglement would not be necessary. Necessity must therefore reject computational functionalism (or define the right algorithm so only quantum hardware can run it), becoming a claim about substrate, or retreat to a claim about speed. That retreat is insecure: no quantum speed-up over classical probabilistic computers has been proved outside idealized "oracle" settings [Bernstein and Vazirani 1997](../appendix/references.md#bernstein1997). This consequence is **Project inference**, developed on [Function or substrate](../consciousness/function-or-substrate.md).
+So if the right computation sufficed for consciousness, a classical computer running it would be conscious too, and entanglement would not be necessary. Necessity must therefore reject computational functionalism, becoming a claim about substrate; define the right algorithm so only quantum hardware can run it; or retreat to a claim about speed. That retreat is insecure: no quantum speed-up over classical probabilistic computers has been proved outside idealized "oracle" settings [Bernstein and Vazirani 1997](../appendix/references.md#bernstein1997). This consequence is **Project inference**, developed on [Function or substrate](../consciousness/function-or-substrate.md).
 
 Orch OR, Penrose and Hameroff's theory, rejects computational functionalism outright, holding that understanding is "beyond the scope of any computational system", on Gödelian grounds widely judged to fail [Raatikainen 2013](../appendix/references.md#raatikainen2013). What it requires is collapse rather than entanglement as such: consciousness "consists of a sequence of discrete events, each being a moment of 'objective reduction' (OR) of a quantum state", and entanglement binds many tubulins into one event [Hameroff and Penrose 2014](../appendix/references.md#hameroff2014) ([Quantum theories of mind](../consciousness/quantum-mind.md)).
 
@@ -116,7 +116,7 @@ The entries are this site's reading (**Project inference**). For the third famil
 
 Strictly kinetic, linear dynamics engender nothing, so the seed question's contrast gives way to a contest among three kinds of "more": classical nonlinear organization, quantum non-separability and something beyond physical mechanism, each of which must pass the idle-wheel test against the one below it.
 
-Entanglement is two theses. Necessity becomes a claim about substrate or speed; sufficiency must say which entanglement counts or attribute experience to every chemical bond. [Physics](../physics/index.md) asks next what each kind of dynamics can do.
+Entanglement is two theses. Necessity becomes a claim about substrate, about what counts as the same computation, or about speed; sufficiency must say which entanglement counts or attribute experience to every chemical bond. [Physics](../physics/index.md) asks next what each kind of dynamics can do.
 
 ## Claims and their status
 
@@ -125,7 +125,7 @@ Entanglement is two theses. Necessity becomes a claim about substrate or speed; 
 | Strictly kinetic, linear dynamics create no correlation, computation or entanglement between the parts of a system | **Established** | [What kinetic, linear dynamics can and cannot do](../physics/kinetic-and-linear.md); [toy model m09](../appendix/toy-models.md#m09) |
 | Billiard-ball mechanism is already nonlinear and, as an idealization, computationally universal | **Established** | [Fredkin and Toffoli 1982](../appendix/references.md#fredkin1982) |
 | With rational or algebraic amplitudes (the standard restriction), a quantum computer computes nothing a classical computer cannot, though possibly faster | **Established** | [Deutsch 1985](../appendix/references.md#deutsch1985); [Adleman et al. 1997](../appendix/references.md#adleman1997) |
-| Entanglement necessity requires rejecting substrate-neutral computational functionalism or retreating to a claim about speed | **Project inference** | [Deutsch 1985](../appendix/references.md#deutsch1985); [Bernstein and Vazirani 1997](../appendix/references.md#bernstein1997) |
+| Entanglement necessity requires rejecting substrate-neutral computational functionalism, counting a classical simulation as a different algorithm, or retreating to a claim about speed | **Project inference** | [Deutsch 1985](../appendix/references.md#deutsch1985); [Bernstein and Vazirani 1997](../appendix/references.md#bernstein1997) |
 | Entanglement sufficiency implies experience wherever there is entanglement, relative to a choice of parts | **Project inference** | [Ding et al. 2023](../appendix/references.md#ding2023); [Zanardi et al. 2004](../appendix/references.md#zanardi2004) |
 | Whether behavior can test causal-structure theories is disputed | **Contested** | [Doerig et al. 2019](../appendix/references.md#doerig2019); [Kleiner 2020](../appendix/references.md#kleiner2020); [Usher 2021](../appendix/references.md#usher2021) |
 | Views beyond mechanism that add no local dynamics are consistent with physics and predict little | **Supported** | [Chalmers 1995](../appendix/references.md#chalmers1995); [Carroll 2021](../appendix/references.md#carroll2021) |
