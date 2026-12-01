@@ -1,0 +1,14 @@
+# Local preview only: stands in for what GitHub Pages sets automatically.
+# Used by tools/preview.sh; GitHub Pages never reads this file.
+url: "http://localhost:4000"
+baseurl: ""
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-include-cache
+  - jekyll-relative-links
+  - jekyll-default-layout
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+  - jekyll-readme-index
+  - jekyll-github-metadata

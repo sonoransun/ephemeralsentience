@@ -1,0 +1,32 @@
+# For local preview only. GitHub Pages ignores this file and builds with its own environment.
+#
+# These are the component versions GitHub Pages used when the site was built (github-pages 232),
+# listed one by one instead of through the "github-pages" gem, because that gem does not install
+# on Ruby 4. Run the preview with:  tools/preview.sh   (from the repository root)
+
+source "https://rubygems.org"
+
+gem "jekyll", "3.10.0"
+gem "kramdown", "2.4.0"
+gem "kramdown-parser-gfm", "1.1.0"
+gem "liquid", "4.0.4"
+gem "rouge", "3.30.0"
+gem "jekyll-sass-converter", "1.5.2"
+
+# Plugins GitHub Pages enables by default, plus those named in _config.yml
+gem "jekyll-remote-theme", "0.4.3"
+gem "jekyll-seo-tag", "2.8.0"
+gem "jekyll-include-cache", "0.2.1"
+gem "jekyll-relative-links", "0.6.1"
+gem "jekyll-default-layout", "0.1.5"
+gem "jekyll-optional-front-matter", "0.3.2"
+gem "jekyll-titles-from-headings", "0.5.3"
+gem "jekyll-readme-index", "0.3.0"
+gem "jekyll-github-metadata", "2.16.1"
+
+# Needed by the preview server and the remote theme
+gem "webrick"
+gem "rake"
+
+# Standard-library parts that newer Rubies no longer bundle
+%w[csv base64 bigdecimal logger ostruct mutex_m observer drb racc benchmark cgi tsort nkf abbrev getoptlong pstore].each { |name| gem name }

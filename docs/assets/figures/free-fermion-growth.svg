@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 392" width="760" height="392" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="fig-title">Hopping alone carries entanglement between regions</title>
+<desc id="fig-desc">Line chart. The Renyi-2 entanglement entropy of a 16-site block rises from 0 almost linearly, at about 1.76 nats per unit time, then bends over and reaches 9.75 at time 12. The prediction from freely moving entangled pairs tracks it closely and reaches 9.90. The maximum possible is 11.09.</desc>
+<rect x="0.5" y="0.5" width="759" height="391" rx="8" fill="#fcfcfb" stroke="#e4e3dd"/>
+<text x="24" y="32" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="600">Hopping alone carries entanglement between regions</text>
+<text x="24" y="52" font-size="12" fill="#52514e" text-anchor="start" font-weight="400">Free fermions on a ring of 96 sites, started with every other site occupied. Entanglement of a 16-site block, in nats.</text>
+<line x1="64" y1="328" x2="584" y2="328" stroke="#c3c2b7" stroke-width="1"/>
+<text x="56" y="332" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="64" y1="274" x2="584" y2="274" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="278" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">3</text>
+<line x1="64" y1="220" x2="584" y2="220" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="224" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">6</text>
+<line x1="64" y1="166" x2="584" y2="166" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="170" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">9</text>
+<line x1="64" y1="112" x2="584" y2="112" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="116" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">12</text>
+<line x1="64" y1="328" x2="584" y2="328" stroke="#c3c2b7" stroke-width="1"/>
+<line x1="64" y1="328" x2="64" y2="332" stroke="#c3c2b7" stroke-width="1"/>
+<text x="64" y="346" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="150.67" y1="328" x2="150.67" y2="332" stroke="#c3c2b7" stroke-width="1"/>
+<text x="150.67" y="346" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">2</text>
+<line x1="237.33" y1="328" x2="237.33" y2="332" stroke="#c3c2b7" stroke-width="1"/>
+<text x="237.33" y="346" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">4</text>
+<line x1="324" y1="328" x2="324" y2="332" stroke="#c3c2b7" stroke-width="1"/>
+<text x="324" y="346" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">6</text>
+<line x1="410.67" y1="328" x2="410.67" y2="332" stroke="#c3c2b7" stroke-width="1"/>
+<text x="410.67" y="346" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">8</text>
+<line x1="497.33" y1="328" x2="497.33" y2="332" stroke="#c3c2b7" stroke-width="1"/>
+<text x="497.33" y="346" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10</text>
+<line x1="584" y1="328" x2="584" y2="332" stroke="#c3c2b7" stroke-width="1"/>
+<text x="584" y="346" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">12</text>
+<text x="324" y="366" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400">time after the quench, in units of 1/J</text>
+<line x1="64" y1="128.37" x2="584" y2="128.37" stroke="#898781" stroke-width="1"/>
+<text x="68" y="123.37" font-size="11" fill="#52514e" text-anchor="start" font-weight="400">largest possible for 16 sites: 11.09</text>
+<polyline points="64,328 85.67,312.11 107.33,296.23 129,280.34 150.67,264.46 172.33,248.57 194,232.69 215.67,216.8 237.33,200.91 259,190.05 280.67,182.68 302.33,177.06 324,172.57 345.67,168.88 367.33,165.79 389,163.15 410.67,160.86 432.33,158.87 454,157.11 475.67,155.55 497.33,154.15 519,152.89 540.67,151.75 562.33,150.71 584,149.76" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>Quasi-particle prediction</title></polyline>
+<circle cx="584" cy="149.76" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>Quasi-particle prediction</title></circle>
+<polyline points="64,328 85.67,314.27 107.33,298.74 129,282.25 150.67,266.95 172.33,251 194,235.01 215.67,219.51 237.33,204.19 259,192.56 280.67,186.19 302.33,180.29 324,175.8 345.67,172.23 367.33,168.94 389,166.35 410.67,164.08 432.33,161.87 454,160.28 475.67,158.5 497.33,157.14 519,155.84 540.67,154.61 562.33,153.58 584,152.57" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>Exact numerics</title></polyline>
+<circle cx="584" cy="152.57" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>Exact numerics</title></circle>
+<line x1="64" y1="94" x2="82" y2="94" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="73" cy="94" r="3.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="88" y="98" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">exact calculation</text>
+<line x1="219.48" y1="94" x2="237.48" y2="94" stroke="#eb6834" stroke-width="2" stroke-linecap="round"/>
+<circle cx="228.48" cy="94" r="3.5" fill="#eb6834" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="243.48" y="98" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">freely moving pairs (prediction)</text>
+<text x="594" y="164.57" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">9.75</text>
+<text x="594" y="145.76" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">9.90</text>
+</svg>

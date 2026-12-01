@@ -1,0 +1,130 @@
+---
+title: Methodology
+parent: Appendix
+nav_order: 1
+description: "How this site was made and checked with AI agents, what went wrong, what the process guarantees and what it does not, and how to report an error."
+---
+
+# Methodology
+{: .no_toc }
+
+This site was produced by AI agents in a single working session on 30 November 2026, at the direction of the repository's owner. This page says how it was made and checked, what went wrong, and what the process does and does not guarantee, so that a skeptical reader can decide how far to trust it.
+
+## Contents
+{: .no_toc .text-delta }
+
+- TOC
+{:toc}
+
+## Who made the site
+
+The work was done with an AI coding agent, Claude Code, made by Anthropic. One orchestrating model, Claude Fable 5.2, read the question, wrote the shared plan, the checking tools, the first figures and the landing pages, and coordinated everything else. Research, model building, drafting and review were done by separate agents working in parallel, each with a written brief and, beyond the shared plan, only the materials that brief named.
+
+Part-way through, at the owner's request, all of these agents were switched from Claude Fable 5.2 to Claude Opus 5.5. The research for 23 of the 29 literature clusters and the first nine toy models were produced under the first model. Everything after that was produced under the second: six research clusters, three toy models, all model reviews, all audits, all page drafting and all page reviews.
+
+## How the question was read
+
+The owner supplied the seed question:
+
+> EphemeralSentience considers whether kinetic and linear only aspects can engender consciousness, in a way that quantum entanglement, and entangled ensembles alone may support.
+
+The owner also supplied two "see also" sources (a Quanta Magazine column and the journal article by the biologist Michael Levin that it discusses; see [Patterns from beyond the physical](../beyond/platonic-ingression.md)) and three requests to widen the scope: non-physicalist views, including a force of consciousness and self-organization; entanglement from the early universe; and imaging, microtubule and anesthesia evidence.
+
+The seed sentence was taken apart word by word, and each ambiguous word was given several precise readings: three for "kinetic", four for "linear" and two for "alone". The readings are set out on [Reading the seed question](../question/readings.md), arranged as a ladder on [A ladder of dynamical regimes](../question/regimes.md), and turned into competing positions on [Four families of answer](../question/answers.md).
+
+## The shared plan
+
+A written plan then fixed what every agent would share. It set the vocabulary, a ladder of seven dynamical regimes, a table of 22 physics results the argument relies on, five status labels, a taxonomy of six kinds of "beyond mechanism" view, and a statement of the hypothesis the site is named for, with six requirements any concrete version must meet (see [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md)). It also gave a page map with a brief for every page, and rules for writing and formatting.
+
+The plan was a starting point, not an authority: where verification contradicted it, the plan was corrected (next section).
+
+## How sources were verified and audited
+
+**Candidates from memory.** About 780 candidate references in 29 topic clusters were first written from the orchestrating model's memory, each with the specific claim the site wanted to attribute to it. They were labeled as unverified and likely to contain errors.
+
+**Verification.** One research agent per cluster then checked every bibliographic field against an authoritative record: Crossref, arXiv, Europe PMC, PubMed, OpenAlex, publisher pages, library catalogs and the Stanford Encyclopedia of Philosophy. It checked each claim against the abstract or the full text, searched for critiques, replications and failed replications, and added sources the list lacked, including work published from 2023 to November 2026. Each agent wrote a dossier, a record for its cluster stating, for every source, how it was verified and exactly what it supports.
+
+**What verification found.** The bibliographic details of the candidates were mostly right. The claims attached to them were often wrong or too strong. Three examples:
+
+- The plan cited [Kim et al. 2002](references.md#kim2002) for the theorem that a beam splitter cannot entangle classical light. That paper proves it only for pure and for Gaussian inputs and conjectures the general case; the general proof is [Wang 2002](references.md#wang2002). The corrected statement is used on [Interactions create, kinetics carries, environments dilute](../physics/create-carry-dilute.md).
+- A 2022 paper on the Gran Sasso radiation search had been listed as a response by the authors of Orch OR. Its authors are Derakhshani, Diósi, Laubenstein, Piscicchia and Curceanu, and it is a critique that calls Orch OR, on the simplest gravity-related collapse model, "highly implausible in all the cases analyzed" ([Derakhshani et al. 2022](references.md#derakhshani2022)). The replies to it, including Hameroff's, are on [Quantum theories of mind](../consciousness/quantum-mind.md).
+- The plan stated that chemically prepared singlet states of nuclear spins can be entangled and can live for minutes to hours in warm liquids, citing the papers that measured hour-long lifetimes. Those lifetimes are for singlet order prepared from thermal polarization, which is not entangled, and the papers claim no entanglement. An entangled pair of nuclear spins in a room-temperature liquid has been made from parahydrogen, hydrogen enriched in its singlet form by cooling. See [Decoherence and ephemerality](../physics/ephemerality.md) and [MRI, PET and nuclear spins](../evidence/imaging.md).
+
+Other corrections included a number that belonged to a preprint and not to the published paper, and a result described as measured that had been calculated. The plan was corrected in about 76 numbered items before any page was drafted.
+
+**Independent audit.** Each dossier was then given to a second agent that had not written it, for audit. The auditor rebuilt the bibliographic records by a second route, located the supporting passage for each claim again, downgraded claims where the source said less, and added missing critiques. 28 of the 29 dossiers were audited, and the audits changed entries in every dossier they covered.
+
+**The size of the record.** The dossiers hold 1,853 distinct sources: 1,766 verified, 44 corrected, 42 that could not be fully verified and are not cited, and 1 not found. Only verified or corrected sources may be cited. The pages cite 798 of them, and the [References](references.md) lists exactly those. Of the 798, 29 come only from the one dossier that was not audited (see below). The dossiers, the plan and the list of corrections are kept in the repository's `research/` directory, and `tools/build_references.py` rebuilds the reference list from them.
+
+## The toy models and how they were reviewed
+
+Twelve short Python programs, described on [Toy models](toy-models.md), make the physics claims concrete. Each was written by one agent to a specification that included expected values derived by hand. Each was then reviewed by another agent, which re-derived the physics, ran mutation tests (deliberately breaking the code to confirm that the self-checks can fail), and cross-checked the headline numbers by an independent route.
+
+The models run 240 self-checks between them. Reviewers found and fixed checks that were too weak to catch an error, and found errors in the specifications themselves, for example a truncation limit that could not meet its own tolerance.
+
+## How pages were drafted and reviewed
+
+**Drafting.** Each content page was drafted by a separate agent from the plan, the corrections and the dossiers. The instructions were to cite only verified sources, to say no more than the record supports, to state each view as its proponents would, and to label the site's own reasoning.
+
+**Independent review.** Each drafted page, with one exception noted below, was then reviewed by another agent against the audited dossiers. The reviewer looked up every citation again, traced numbers and quotations to their sources, re-derived the physics and the logic, and checked fairness, scope and readability. Reviewers edited the pages directly. They changed between a fifth and two thirds of the citations on the pages they reviewed, and corrected errors of substance.
+
+**Reconciliation and global review.** Reviewers' notes on inconsistencies between pages were collected and applied page by page. The synthesis pages were then written from the reviewed pages and reviewed in turn. A final read-only review looked across the whole site by subject: physics, philosophy and consciousness science, the beyond-mechanism pages, the evidence pages, the synthesis and landing pages, and a cold read by a newcomer. Its findings were weighed page by page against the record: most were applied, in whole or in part, and the rest were declined with reasons. Where a fix on one page had to be matched on the pages that summarize it, the orchestrating model made the matching edits last, and those few edits were not separately reviewed.
+
+## The status labels and what "Project inference" means
+
+Every principal claim on a content page carries one of five labels, in bold, and each content page ends with a table of its main claims and their labels.
+
+- **Established**: a textbook result or replicated finding with no serious dispute.
+- **Supported**: good evidence or argument, with open issues that do not threaten the main point.
+- **Contested**: credible experts disagree, or the evidence is mixed or unreplicated.
+- **Speculative**: a proposal without direct evidence.
+- **Project inference**: this project's own reasoning from the above, not found in the literature in this form.
+
+The last label matters most for a skeptical reader. It marks where the site goes beyond its sources, with an argument, a comparison or arithmetic of its own. No published author stands behind such reasoning, so check it before relying on it. Two rows from the claims table of [What kinetic, linear dynamics can and cannot do](../physics/kinetic-and-linear.md) show the difference:
+
+| Claim | Status | Basis |
+|:--|:--|:--|
+| Idealized elastic collisions of hard balls suffice for universal computation, with errors roughly doubling at each collision | **Established** | [Fredkin and Toffoli 1982](references.md#fredkin1982), [Bennett 1982](references.md#bennett1982), [Zurek 1984](references.md#zurek1984) |
+| The billiard-ball computer's logic comes from a nonlinear event, the collision of two balls, which is also where its errors grow | **Project inference** | Gate table in [Fredkin and Toffoli 1982](references.md#fredkin1982) read with [Bennett 1982](references.md#bennett1982) |
+
+The first row reports what the sources say; the second is the site's reading of them. In running text the label appears in bold beside the sentence or paragraph it covers.
+
+## The mechanical checks and how to rerun them
+
+Three commands, run from the root of the repository, repeat the mechanical checks. Each needs only Python 3 and its standard library.
+
+```
+python3 tools/check_docs.py
+python3 models/run_all.py
+python3 tools/make_figures.py
+```
+
+The first checks the pages: front matter, every internal link and anchor, every citation key against the reference list, the required sections of each content page, and syntax that breaks the site build, such as a stray vertical bar outside a table or math written with single dollar signs. Adding `--strict` treats its warnings as errors.
+
+The second runs all twelve toy models, each with its own self-checks, and reports pass or fail for each. The third redraws the figures from the output the models print with `--json`.
+
+The site was also test-built with the versions of Jekyll (3.10.0) and kramdown (2.4.0) that GitHub Pages uses, and with the version of the Just the Docs theme (0.12.0) that the site's configuration pins. None of these checks can tell whether a sentence on a page is true; they catch broken structure, not wrong claims.
+
+## What went wrong and what was limited
+
+- **Web search ran out.** The session's allowance for web search was used up part-way through the research. After that, finding critiques and recent work relied on citation databases and publisher records. Searches for replies and failed replications are therefore incomplete, and each dossier says where.
+- **Many sources were read at abstract level only**, because their full texts were paywalled or blocked to automated access. Each dossier records which. Page numbers for some books and older papers could not be checked against a physical copy.
+- **A safety filter stopped three tasks.** After the switch of model, the second model's safeguards for biology-related content stopped the completeness pass and the audit of the dossier on the molecular mechanisms of anesthetics, so that dossier is the one not audited. They stopped the drafting of the page on those mechanisms part-way through, so [What anesthesia shows](../evidence/anesthesia.md) is incomplete and says so. They stopped the session that drafted [Isotopes, spins and radical pairs](../evidence/isotopes-and-spins.md) just after the page was written, so that page was not independently reviewed. The work was not redone by other means. The brain-wide evidence from anesthesia was written as its own page, [The brain under anesthesia](../evidence/anesthesia-brain.md), from a different dossier that was audited.
+- **Two digests of the owner's "see also" sources were made by an automated page reader**, which limited the length of direct quotations. Quotations from Levin's paper on this site come from that digest and from the dossier that re-checked it.
+- **The status labels are judgments.** Drafting agents assigned them under written definitions, and reviewers checked them, but another careful reader could place some claims one step higher or lower.
+- **No new experiments, and no peer review.** The site reports and organizes published work and its own reasoning. Nobody outside this process has reviewed it.
+- **The system that produced the site is an AI system running on classical hardware**, one of the kinds of system the question is about. Nothing on the site is testimony about that system's experience. What the theories say about such systems is on [Implications for machines, transient observers and ethics](../synthesis/implications.md).
+
+## What the process can and cannot guarantee
+
+It can guarantee that every cited source exists as described in an authoritative record, and that each claim attributed to a source was checked against at least the abstract by one agent and re-checked by another. The exceptions are those named above, chiefly the unaudited dossier on the molecular mechanisms of anesthetics, and the page on isotopes, spins and radical pairs, which was not independently reviewed.
+
+It cannot guarantee that the sources themselves are right, that nothing relevant was missed, or that the site's own inferences are sound. The inferences are labeled **Project inference** so that readers can check them, and the [Objections and replies](objections.md) page sets out the strongest challenges to the site's conclusions, including challenges to its method.
+
+## How to report an error
+
+To report a mistake, such as a source that does not say what a page attributes to it, a wrong number or a view stated unfairly, open an issue on the repository that hosts this site. Name the page, quote the sentence, and if you can, say which source or argument shows it to be wrong.
+
+---
+
+Previous: [Appendix](index.md) · Next: [Toy models](toy-models.md)

@@ -1,0 +1,22 @@
+---
+title: Appendix
+nav_order: 8
+has_toc: false
+description: "Methodology, toy models, objections and replies, glossary and references."
+---
+
+# Appendix
+
+Supporting material for the rest of the site.
+
+## Pages in this part
+
+1. [Methodology](methodology.md). How the question was broken down, how sources were checked, how pages were drafted and reviewed, what went wrong, and what the process does and does not guarantee.
+2. [Toy models](toy-models.md). Twelve short programs that make the physics claims concrete. Each prints its result and checks itself.
+3. [Objections and replies](objections.md). The strongest objections to the site's conclusions, from four directions, each answered after conceding what it gets right.
+4. [Glossary](glossary.md). Plain-language definitions of the technical terms.
+5. [References](references.md). Every source cited, with a link to its record.
+
+---
+
+Previous: [Open questions](../synthesis/open-questions.md) · Next: [Methodology](methodology.md)

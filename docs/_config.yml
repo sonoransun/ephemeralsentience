@@ -1,0 +1,66 @@
+# Site configuration for GitHub Pages (Settings > Pages > Deploy from a branch > /docs).
+# GitHub Pages fills in `url` and `baseurl` automatically for a project site, so they are left unset.
+
+title: EphemeralSentience
+description: >-
+  An inquiry into whether kinetic, linear-only dynamics can engender consciousness
+  in the way that quantum entanglement and entangled ensembles alone might.
+lang: en
+
+# Theme. Pinned to a release so the site does not change when the theme does.
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-include-cache
+  - jekyll-relative-links
+
+# Relative links between Markdown files (for example ../physics/entanglement.md)
+# are rewritten to the built pages, so the same links work on github.com and on the site.
+relative_links:
+  enabled: true
+  collections: false
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  syntax_highlighter_opts:
+    block:
+      line_numbers: false
+
+# Every page uses the theme's default layout unless it says otherwise.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Theme options
+search_enabled: true
+search:
+  heading_level: 2
+  previews: 3
+  preview_words_before: 5
+  preview_words_after: 10
+heading_anchors: true
+enable_copy_code_button: true
+nav_sort: case_insensitive
+back_to_top: true
+back_to_top_text: "Back to top"
+color_scheme: nil
+
+# Diagrams written as ```mermaid code blocks
+mermaid:
+  version: "10.9.3"
+
+# The footer text lives in _includes/footer_custom.html so its link works from every page.
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .jekyll-cache
+  - node_modules

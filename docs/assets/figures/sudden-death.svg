@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="fig-title">Entanglement can die at a finite time</title>
+<desc id="fig-desc">Line chart of concurrence against time for four initial states labelled by a parameter a. For a = 0 and a = 1/3 the concurrence decays smoothly and never reaches zero. For a = 0.5 it reaches exactly zero at time 1.04, and for a = 1 at time 0.53, while each qubit's own coherence is still decaying smoothly.</desc>
+<rect x="0.5" y="0.5" width="759" height="371" rx="8" fill="#fcfcfb" stroke="#e4e3dd"/>
+<text x="24" y="32" font-size="15" fill="#0b0b0b" text-anchor="start" font-weight="600">Entanglement can die at a finite time</text>
+<text x="24" y="52" font-size="12" fill="#52514e" text-anchor="start" font-weight="400">Two qubits, each losing energy to its own surroundings. Concurrence (0 = no entanglement) for four starting states.</text>
+<line x1="64" y1="308" x2="464" y2="308" stroke="#c3c2b7" stroke-width="1"/>
+<text x="56" y="312" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="64" y1="246.29" x2="464" y2="246.29" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="250.29" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="64" y1="184.57" x2="464" y2="184.57" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="188.57" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.4</text>
+<line x1="64" y1="122.86" x2="464" y2="122.86" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="126.86" font-size="11" fill="#6f6d68" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.6</text>
+<line x1="64" y1="308" x2="464" y2="308" stroke="#c3c2b7" stroke-width="1"/>
+<line x1="64" y1="308" x2="64" y2="312" stroke="#c3c2b7" stroke-width="1"/>
+<text x="64" y="326" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="130.67" y1="308" x2="130.67" y2="312" stroke="#c3c2b7" stroke-width="1"/>
+<text x="130.67" y="326" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="197.33" y1="308" x2="197.33" y2="312" stroke="#c3c2b7" stroke-width="1"/>
+<text x="197.33" y="326" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">1</text>
+<line x1="264" y1="308" x2="264" y2="312" stroke="#c3c2b7" stroke-width="1"/>
+<text x="264" y="326" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">1.5</text>
+<line x1="330.67" y1="308" x2="330.67" y2="312" stroke="#c3c2b7" stroke-width="1"/>
+<text x="330.67" y="326" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">2</text>
+<line x1="397.33" y1="308" x2="397.33" y2="312" stroke="#c3c2b7" stroke-width="1"/>
+<text x="397.33" y="326" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">2.5</text>
+<line x1="464" y1="308" x2="464" y2="312" stroke="#c3c2b7" stroke-width="1"/>
+<text x="464" y="326" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">3</text>
+<text x="264" y="346" font-size="11" fill="#6f6d68" text-anchor="middle" font-weight="400">time, in units of the decay time of one qubit</text>
+<polyline points="64,102.29 70.67,112.32 77.33,121.86 84,130.94 90.67,139.58 97.33,147.79 104,155.6 110.67,163.04 117.33,170.11 124,176.83 130.67,183.23 137.33,189.31 144,195.1 150.67,200.61 157.33,205.85 164,210.83 170.67,215.57 177.33,220.07 184,224.36 190.67,228.44 197.33,232.32 204,236.01 210.67,239.52 217.33,242.86 224,246.04 230.67,249.06 237.33,251.94 244,254.67 250.67,257.27 257.33,259.75 264,262.1 270.67,264.34 277.33,266.47 284,268.49 290.67,270.42 297.33,272.25 304,274 310.67,275.65 317.33,277.23 324,278.73 330.67,280.16 337.33,281.52 344,282.81 350.67,284.04 357.33,285.21 364,286.32 370.67,287.38 377.33,288.38 384,289.34 390.67,290.25 397.33,291.11 404,291.94 410.67,292.72 417.33,293.47 424,294.17 430.67,294.85 437.33,295.49 444,296.1 450.67,296.68 457.33,297.23 464,297.76" fill="none" stroke="#86b6ef" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>a = 0: never reaches zero</title></polyline>
+<polyline points="64,199.26 70.67,211.13 77.33,221.52 84,230.67 90.67,238.75 97.33,245.91 104,252.28 110.67,257.96 117.33,263.03 124,267.56 130.67,271.61 137.33,275.24 144,278.5 150.67,281.42 157.33,284.04 164,286.4 170.67,288.53 177.33,290.44 184,292.15 190.67,293.7 197.33,295.1 204,296.35 210.67,297.48 217.33,298.5 224,299.42 230.67,300.25 237.33,301 244,301.68 250.67,302.29 257.33,302.84 264,303.34 270.67,303.79 277.33,304.19 284,304.56 290.67,304.89 297.33,305.19 304,305.46 310.67,305.7 317.33,305.92 324,306.12 330.67,306.3 337.33,306.46 344,306.61 350.67,306.74 357.33,306.86 364,306.97 370.67,307.07 377.33,307.16 384,307.24 390.67,307.31 397.33,307.38 404,307.44 410.67,307.49 417.33,307.54 424,307.58 430.67,307.62 437.33,307.66 444,307.69 450.67,307.72 457.33,307.75 464,307.77" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>a = 1/3: never reaches zero</title></polyline>
+<polyline points="64,205.14 70.67,219.38 77.33,231.58 84,242.1 90.67,251.23 97.33,259.18 104,266.13 110.67,272.2 117.33,277.53 124,282.19 130.67,286.28 137.33,289.87 144,293.01 150.67,295.76 157.33,298.17 164,300.27 170.67,302.1 177.33,303.7 184,305.08 190.67,306.28 197.33,307.32 204,308 210.67,308 217.33,308 224,308 230.67,308 237.33,308 244,308 250.67,308 257.33,308 264,308 270.67,308 277.33,308 284,308 290.67,308 297.33,308 304,308 310.67,308 317.33,308 324,308 330.67,308 337.33,308 344,308 350.67,308 357.33,308 364,308 370.67,308 377.33,308 384,308 390.67,308 397.33,308 404,308 410.67,308 417.33,308 424,308 430.67,308 437.33,308 444,308 450.67,308 457.33,308 464,308" fill="none" stroke="#1c5cab" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>a = 0.5: dies at 1.04</title></polyline>
+<polyline points="64,102.29 70.67,174.17 77.33,204.98 84,227.59 90.67,245.48 97.33,260.09 104,272.22 110.67,282.39 117.33,290.95 124,298.19 130.67,304.31 137.33,308 144,308 150.67,308 157.33,308 164,308 170.67,308 177.33,308 184,308 190.67,308 197.33,308 204,308 210.67,308 217.33,308 224,308 230.67,308 237.33,308 244,308 250.67,308 257.33,308 264,308 270.67,308 277.33,308 284,308 290.67,308 297.33,308 304,308 310.67,308 317.33,308 324,308 330.67,308 337.33,308 344,308 350.67,308 357.33,308 364,308 370.67,308 377.33,308 384,308 390.67,308 397.33,308 404,308 410.67,308 417.33,308 424,308 430.67,308 437.33,308 444,308 450.67,308 457.33,308 464,308" fill="none" stroke="#0d366b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>a = 1: dies at 0.53</title></polyline>
+<circle cx="202.37" cy="308" r="4" fill="#1c5cab" stroke="#fcfcfb" stroke-width="2"><title>entanglement reaches exactly zero here</title></circle>
+<circle cx="135.31" cy="308" r="4" fill="#0d366b" stroke="#fcfcfb" stroke-width="2"><title>entanglement reaches exactly zero here</title></circle>
+<line x1="500" y1="114" x2="518" y2="114" stroke="#86b6ef" stroke-width="2" stroke-linecap="round"/>
+<circle cx="509" cy="114" r="3.5" fill="#86b6ef" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="524" y="118" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">a = 0: never reaches zero</text>
+<line x1="500" y1="136" x2="518" y2="136" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="509" cy="136" r="3.5" fill="#3987e5" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="524" y="140" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">a = 1/3: never reaches zero</text>
+<line x1="500" y1="158" x2="518" y2="158" stroke="#1c5cab" stroke-width="2" stroke-linecap="round"/>
+<circle cx="509" cy="158" r="3.5" fill="#1c5cab" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="524" y="162" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">a = 0.5: dies at 1.04</text>
+<line x1="500" y1="180" x2="518" y2="180" stroke="#0d366b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="509" cy="180" r="3.5" fill="#0d366b" stroke="#fcfcfb" stroke-width="1.5"/>
+<text x="524" y="184" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">a = 1: dies at 0.53</text>
+<text x="500" y="226" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">Dots mark where entanglement</text>
+<text x="500" y="242" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">reaches exactly zero. Each qubit's</text>
+<text x="500" y="258" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">own coherence is then still 77%</text>
+<text x="500" y="274" font-size="11.5" fill="#52514e" text-anchor="start" font-weight="400">(a = 1) of its starting value.</text>
+</svg>
