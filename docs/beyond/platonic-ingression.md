@@ -10,6 +10,9 @@ description: "Michael Levin's Platonic space hypothesis in its own words, the ex
 
 The biologist Michael Levin proposes that the forms and behaviors of organisms, machines and minds are patterns from a non-physical "Platonic space" that enter, or "ingress" into, physical bodies. The mathematical example Levin leans on, Feigenbaum's constant, exists only in nonlinear systems.
 
+> The parts so far weighed physical answers: classical organization and quantum entanglement. [Beyond mechanism](index.md) sorts the views that find neither enough by what each adds to physics. This page takes the first, patterns from outside physics, and asks what work they do.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -48,6 +51,19 @@ The observations are real and published, almost all by Levin's group, and each s
 | Two-headed planaria | Worm fragments soaked three days in octanol, a gap-junction blocker ([Durant et al. 2017](../appendix/references.md#durant2017)) | 25% regrew two heads (N = 593); recut in plain water, 100% did so again (N = 100) | The authors' account: a body plan stored in a resettable bioelectric pattern |
 
 The sorting study carries the most argumentative weight ([Zhang et al. 2025](../appendix/references.md#zhang2025)). It rewrote three textbook sorting algorithms so that each of 100 numbers runs as its own thread acting on a local view of the list, and added "frozen" cells that would not move when told to. "Delayed gratification" is a score computed from temporary dips in how sorted the list is. It appears in every algorithm tested, the traditional ones included, even with no frozen cells: 0.24 for the rewritten bubble sort, rising to 0.29, 0.32 and 0.37 with one, two and three frozen cells. The authors' argument rests on that rise; Levin calls the backtracking "a Platonic behavioral pattern" ([Levin 2026](../appendix/references.md#levin2026)). Cells running the same algorithm also clustered in mixed arrays, peaking 0.04 to 0.12 above a control in which identical algorithms carried two labels; the authors suggest an efficiency difference explains this, and write: "There is no magic here, of course". The code is deterministic, though thread scheduling can make runs differ ([Levin 2024](../appendix/references.md#levin2024b), blog comments on the sorting study). Nathan Sweet, in an unreviewed analysis, argues that such dips arise in ordinary sorting with no frozen cells: in Joel Dietz's example 2, 4, 1, 3, swapping 4 and 1 cuts the out-of-order pairs from 3 to 2 but raises the out-of-order neighbors from 1 to 2 ([Sweet 2026](../appendix/references.md#sweet2026)). To an earlier comment of Sweet's, Levin replied "That's a reductionist argument against the reality of other causal levels" ([Levin 2025](../appendix/references.md#levin2025c), comments on the symposium post); Sweet says this misstates his argument. This site found no peer-reviewed replication or critique.
+
+> **Counting a dip by hand.** Take the example above, the numbers 2, 4, 1, 3 in that order, and count their disorder in two ways.
+>
+> - Pairs out of order, wherever they stand: 2 before 1, 4 before 1 and 4 before 3. Three pairs.
+> - Neighbors out of order: only 4 next to 1. One.
+>
+> Now swap the 4 and the 1, which gives 2, 1, 4, 3.
+>
+> - Pairs out of order: 2 before 1 and 4 before 3. Two pairs, one fewer than before.
+> - Neighbors out of order: 2 next to 1, and 4 next to 3. Two, one more than before.
+>
+> A single ordinary swap has left the list better sorted by the first count and worse sorted by the second, with no frozen cell anywhere. That is all the arithmetic behind Sweet's objection. What it shows about the sorting study is disputed, as the paragraph above reports; the counts are checked here, and the analysis they come from is unreviewed.
+{: .example }
 
 ## The critics
 
@@ -91,6 +107,17 @@ As the parameter r rises, the long-run behavior repeats every 1, then 2, 4, 8 st
 
 In [toy model m08](../appendix/toy-models.md#m08) the logistic map gives δ = 4.669201 at the tenth doubling and a sine map 4.669199, agreeing to 1.8 × 10⁻⁶ although their cascades end at quite different parameter values. The linear map x → r x, scanned over 601 values of r, has no attracting cycle longer than period 1: no cascade, so no δ. Batterman argues, by analogy, that multiple realizability, one function in many substrates, "is best understood as a kind of universality" ([Batterman 2000](../appendix/references.md#batterman2000)); Franklin holds that only one of the two standard physical explanations of universality succeeds ([Franklin 2018](../appendix/references.md#franklin2018)).
 
+![Two charts. Left: the long-run values of the logistic map against its parameter r from 2.8 to 3.7. One value below r = 3, then two, four and eight, the doublings crowding together until the cascade ends at r = 3.570, beyond which the values fill bands. Right: the ratio of successive gaps between doublings, for doubling numbers 2 to 10, in the logistic map and in a sine map. Both converge on Feigenbaum's constant, 4.6692.](../assets/figures/period-doubling.svg)
+*The example Levin cites, computed. The left panel is the logistic map; the right panel shows a second map, with a different formula, closing on the same ratio (toy model m08). The numbers behind both panels are tabulated on [What kinetic, linear dynamics can and cannot do](../physics/kinetic-and-linear.md#a-pattern-only-nonlinear-systems-show).*
+
+> **Where the number comes from: three gaps, two ratios.** The model marks each doubling by the value of r at which the cycle of that length is most stable. For the logistic map the values for cycles of 1, 2, 4 and 8 steps are 2, 3.236068, 3.498562 and 3.554641.
+>
+> - The gaps between them are 1.236068, 0.262494 and 0.056079.
+> - Each gap divided by the next gives 1.236068 ÷ 0.262494 = 4.709 and 0.262494 ÷ 0.056079 = 4.681.
+>
+> The sine map doubles at quite different values, 0.5, 0.777734, 0.846382 and 0.861450. Its gaps are 0.277734, 0.068648 and 0.015068, and its ratios 4.046 and 4.556. Followed further, both sequences of ratios settle on one number, reaching 4.669201 and 4.669199 at the tenth doubling. The parameter values belong to each formula; the limit of the ratios belongs to the class. Feigenbaum's result is **Established**, and the numbers are those of [toy model m08](../appendix/toy-models.md#m08).
+{: .example }
+
 **Project inference:** the same number in a fluid and in a formula needs no ingression, because systems in one class are carried toward the same universal function. And the class is defined by the shape of a maximum, which only a nonlinear map has, so Levin's example of a pattern independent of physics is one that only nonlinear physics displays. A Platonist can reply that the universal function is itself a mathematical object. That is a question about the ontology of mathematics, which this page does not settle; what universality removes is any need for the pattern to act.
 
 ## The idle-wheel test
@@ -124,6 +151,40 @@ What would move this assessment is the evidence Levin himself asks for: an advan
 | Feigenbaum universality holds within classes of nonlinear maps, with constants set by the order of the maximum, and linear maps have no period-doubling cascade | **Established** | [Feigenbaum 1978](../appendix/references.md#feigenbaum1978), [toy model m08](../appendix/toy-models.md#m08) |
 | Universality removes the need for Levin's mathematical example to act on matter, and the systems he leans on are nonlinear | **Project inference** | [Batterman 2000](../appendix/references.md#batterman2000), [Levin 2026](../appendix/references.md#levin2026), [toy model m08](../appendix/toy-models.md#m08) |
 | By the paper's own criterion the hypothesis is supported only if it reveals input that conventional accounts miss, and no such result has been reported yet | **Project inference** | [Levin 2026](../appendix/references.md#levin2026), [Zhang et al. 2025](../appendix/references.md#zhang2025) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m08_feigenbaum.py` and read its three parts in order. Tables (a) and (b) follow the logistic map and a sine map through ten doublings; part (c) scans the linear map x → r x over 601 values of r and finds no cycle longer than one step that attracts. Then read the headline numbers: two formulas, one ratio, and a linear map with no cascade to measure.
+- In that script, change `N_MAX = 10` to `N_MAX = 12` and run it again. Two more doublings are computed, and the report names the last row that can be trusted for each map: in the computer, rounding error now grows faster than the ratios converge.
+- Run `python3 models/m06_linear_limits.py` and read part (a). Twelve linear layers reduce to a single matrix, and one nonlinear unit breaks the reduction. This is the calculation behind the remark on linear algebra in [Where it touches the seed question](#where-it-touches-the-seed-question).
+
+### Questions to take further
+{: .no_toc }
+
+- Levin's own criterion asks for input from the Platonic space "that isn't captured by conventional accounting frameworks". What would a physical baseline have to state in advance for a later surprise to count against it, and who should write it down?
+- The triangle's third angle and the cicadas' prime cycles explain without pushing. Is there any case in which a mathematical fact does more than constrain what can happen, and changes how matter moves?
+- A Platonist can reply that the universal function behind δ is itself a mathematical object. Does universality then explain the shared pattern, or only move the question to what that function is?
+- Every system the paper leans on is nonlinear, yet nothing quoted from it limits pointers to nonlinear systems. Would the hypothesis lose anything if it did?
+
+### Sources to start with
+{: .no_toc }
+
+- [Levin 2026](../appendix/references.md#levin2026): the paper itself, "Ingressing Minds", in which the hypothesis, its three claims and its own criterion of success are stated.
+- [Wolchover 2026](../appendix/references.md#wolchover2026): the Quanta column that reports Sara Walker's objections and closes with the argument from hindsight.
+- [Zhang et al. 2025](../appendix/references.md#zhang2025): the sorting study, which carries the most argumentative weight on this page, and whose authors write "There is no magic here, of course".
+- [Lange 2013](../appendix/references.md#lange2013): one of the leading accounts of how mathematics can explain a physical fact without causing it; the strawberries are its lead example.
+- [Feigenbaum 1978](../appendix/references.md#feigenbaum1978) with [Batterman 2000](../appendix/references.md#batterman2000): the paper that found the constant, and the argument that one function in many substrates is best understood as a kind of universality.
+
+### Where this continues
+{: .no_toc }
+
+- Universality as the physics behind one function in many substrates: [Function or substrate](../consciousness/function-or-substrate.md).
+- Tests of the proposal by its own criteria: [Experiments that could decide](../evidence/experiments.md).
+- Whether the program can predict what physical modeling could not, as an open question: [Open questions](../synthesis/open-questions.md#can-the-platonic-space-program-predict-what-physical-modeling-could-not).
+- More to run on period doubling and on what linear systems cannot do: [Experiments with the toy models](../explore/lab.md).
 
 ---
 

@@ -44,6 +44,9 @@ NON_CONTENT_PATHS = {
     "appendix/objections.md",
     "appendix/status.md",
     "synthesis/open-questions.md",
+    "explore/lab.md",
+    "explore/trails.md",
+    "explore/questions.md",
 }
 REQUIRED_SECTIONS = ["In brief", "Contents", "Where this leaves the question", "Claims and their status"]
 

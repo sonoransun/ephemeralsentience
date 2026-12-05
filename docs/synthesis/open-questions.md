@@ -16,6 +16,25 @@ The [verdict](verdict.md) leaves twelve questions open, listed here in order of 
 - TOC
 {:toc}
 
+## The twelve at a glance
+
+| | Question | What would settle it, in brief |
+|--:|:--|:--|
+| 1 | [Is any part of a living brain entangled for a millisecond or more, and coupled to firing?](#is-any-part-of-a-living-brain-entangled-for-a-millisecond-or-more-and-coupled-to-firing) | A certified entanglement witness in living tissue, replicated, that falls under anesthesia |
+| 2 | [Is the nuclear-spin isotope effect on anesthesia real?](#is-the-nuclear-spin-isotope-effect-on-anesthesia-real) | A blinded replication with spin-zero isotopes matched in mass |
+| 3 | [Is wave-function collapse real, and is it tied to anything mental?](#is-wave-function-collapse-real-and-is-it-tied-to-anything-mental) | Collapse searches, or missing interference in a quantum computer running a system the theory counts as conscious |
+| 4 | [Could any evidence decide between function and substrate?](#could-any-evidence-decide-between-function-and-substrate) | A design that changes physical constitution while holding classical function fixed, in a system that can report |
+| 5 | [Does unified experience need a physical basis that is one thing?](#does-unified-experience-need-a-physical-basis-that-is-one-thing) | Not argument alone: a rule that picks out a person-sized whole, and evidence of lasting non-Gaussian entanglement in tissue |
+| 6 | [What marks the boundary of one subject?](#what-marks-the-boundary-of-one-subject) | A principle, stated in advance, that yields one subject per brain |
+| 7 | [Can the classical theories be told apart by experiment?](#can-the-classical-theories-be-told-apart-by-experiment) | Adversarial collaborations with predictions fixed in advance |
+| 8 | [Can the Platonic-space program predict what physical modeling could not?](#can-the-platonic-space-program-predict-what-physical-modeling-could-not) | A competency predicted in writing that a physical model built beforehand did not predict |
+| 9 | [Does intention, or a new force, act on matter?](#does-intention-or-a-new-force-act-on-matter) | A replicated, pre-registered effect, or a reproducible departure from known physics in neural tissue |
+| 10 | [Are there laws of increasing complexity, and do they single out mind?](#are-there-laws-of-increasing-complexity-and-do-they-single-out-mind) | An accepted measure of complexity or function, and tests of whether a trend is driven |
+| 11 | [Can the quantum origin of primordial fluctuations be demonstrated?](#can-the-quantum-origin-of-primordial-fluctuations-be-demonstrated) | A feature of the fluctuations' statistics that identifies a quantum vacuum as the starting state |
+| 12 | [How should systems whose sentience cannot be assessed be treated?](#how-should-systems-whose-sentience-cannot-be-assessed-be-treated) | Policy more than evidence |
+
+The right-hand column compresses each section's "What would settle it"; the sections give the reasons, the sources and the qualifications.
+
 ## Is any part of a living brain entangled for a millisecond or more, and coupled to firing?
 
 - **Why it matters.** This is the entanglement family's central empirical claim. A 2026 review finds that "no study to date has demonstrated entanglement, long-lived coherence, or collapse dynamics in neural tissue" ([Arias-Carrión et al. 2026](../appendix/references.md#ariascarrion2026)). A positive finding would meet protection (E2) and coupling (E4) of the [ephemeral sentience hypothesis](ephemeral-sentience.md) and give the entanglement views their first evidence from a working brain, though it would not show that experience needs entanglement.
@@ -88,6 +107,23 @@ The [verdict](verdict.md) leaves twelve questions open, listed here in order of 
 - **What would settle it.** Policy more than evidence. Proposals range from a precautionary framework that aims to "err on the side of caution" with proportionate steps ([Birch 2024](../appendix/references.md#birch2024)), through moral consideration for any being with a non-negligible chance of consciousness ([Sebo and Long 2025](../appendix/references.md#sebo2025)), to a moratorium on research that risks artificial consciousness ([Metzinger 2021](../appendix/references.md#metzinger2021)). A policy that is robust to being wrong about which family is right is the most that can be asked for now.
 - **Where the site discusses it.** [Implications for machines, transient observers and ethics](implications.md).
 
+## Explore further
+
+### Questions to take further
+{: .no_toc }
+
+- The list is ordered by how much an answer would change the verdict. Reorder it by how soon an answer could arrive. Which questions move most, and what does the difference say about where effort would be best spent?
+- Several questions would be settled only by a principle, not by a measurement. Is a question of that kind open in the same sense as the others?
+- Which question is missing? The site's own candidates for what it may have overlooked are on [Objections and replies](../appendix/objections.md) and under "What review left open" on [Status and future evaluation](../appendix/status.md).
+
+### Where this continues
+{: .no_toc }
+
+- The experiments behind the first three questions, done and proposed: [Experiments that could decide](../evidence/experiments.md).
+- Each question as a line of reading through the sources: [Trails through the sources](../explore/trails.md).
+- Small versions of some of these questions that can be run on a laptop: [Experiments with the toy models](../explore/lab.md).
+- Questions for a seminar or reading group, part by part: [Questions for discussion](../explore/questions.md).
+
 ---
 
-Previous: [Implications for machines, transient observers and ethics](implications.md) · Next: [Appendix](../appendix/index.md)
+Previous: [Implications for machines, transient observers and ethics](implications.md) · Next: [Explore](../explore/index.md)

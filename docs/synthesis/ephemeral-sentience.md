@@ -10,6 +10,9 @@ description: "The site's name as a precise hypothesis, tested against six requir
 
 This site is named for a hypothesis that it examines and does not endorse. If consciousness required entanglement in the brain, then in warm, wet tissue that entanglement would be short-lived, and [sentience](../appendix/glossary.md#sentience) would come in brief episodes that classical, nonlinear, driven processes must keep remaking. This page states the hypothesis exactly, sets out six requirements any concrete version must meet, scores the candidate carriers against them, and asks what the hypothesis would predict.
 
+> The [Verdict](verdict.md) left entanglement necessity open: not supported, not excluded. This page asks what would follow if it were true. The answer is the conditional the site takes its name from.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -71,6 +74,9 @@ Read against the hypothesis, the table makes one point (**Project inference**). 
 
 Any concrete version of the hypothesis must say how it meets six requirements. The tension between the second and the fourth is the heart of it.
 
+![A table of six requirements with a mark for how far each is met. E1, creation: an interaction that makes the entanglement at a known rate; met in chemistry by radical pairs, with no entangling step observed in neural tissue. E2, protection: it lasts long enough to matter or is remade often enough; possible in principle only for nuclear spins prepared far from equilibrium. E3, scale: it spans enough of the system to account for unity; proposals only. E4, coupling: a physical path from the entangled parts to neuronal firing; proposed for several candidates, shown for none. E5, specificity: it differs between conscious and unconscious states; the leads are behavioral, unreplicated or mixed in sign. E6, individuation: something marks which entangled system is one subject; answered only by postulate. None is shown in neural tissue. A bracket joins E2 and E4, which are in tension.](../assets/figures/six-requirements.svg)
+*The six requirements and where each stands, as the sections below and the Assessment argue. Two are met somewhere outside neural tissue or possible in principle; four rest on proposals alone; none has been shown in a brain.*
+
 ### E1, creation
 
 **Demands:** an interaction that generates entanglement among the candidate degrees of freedom at a known rate. **Known:** chemistry makes entangled spin pairs routinely, since a [radical pair](../appendix/glossary.md#radical-pair) born in the singlet state is entangled at birth ([Hore and Mouritsen 2016](../appendix/references.md#hore2016)). For neural tissue, every entangling step on offer is proposed: Fisher's enzyme releasing phosphate pairs whose spins are argued to form a singlet ([Fisher 2015](../appendix/references.md#fisher2015)), Orch OR's tunneling through gap junctions between neurons, which its authors listed in 2014 as "As yet untested" ([Hameroff and Penrose 2014](../appendix/references.md#hameroff2014)), and Simon's exchange of photons. No rate has been measured in tissue. The one claim of entanglement witnessed in a living brain, from MRI, is disputed in print ([Warren 2023](../appendix/references.md#warren2023)) and has no independent replication reported ([MRI, PET and nuclear spins](../evidence/imaging.md)).
@@ -125,6 +131,9 @@ What renewal buys can be counted. [Toy model m05](../appendix/toy-models.md#m05)
 | five death times | 20% | 0.0368 |
 | twenty death times | 5% | 0.00921 |
 
+![Two charts. Left: the concurrence of a pair of qubits against time. It starts at 0.667, falls to exactly zero after one lifetime, stays at zero for a second lifetime, and is then re-prepared; the saw-tooth repeats three times, so the pair is entangled half the time. Right: the share of time the pair is entangled against the interval between re-preparations: 100 percent at half a lifetime and at one lifetime, 50 percent at two, 20 percent at five and 5 percent at twenty.](../assets/figures/regeneration.svg)
+*The table as a picture: entanglement that dies, a wait, and a renewal, with the share of time entangled set by the ratio of lifetime to interval (toy model m05; "lifetime" is the death time of the table).*
+
 Concurrence runs from 0 (no entanglement) to 1. Once the interval is longer than the lifetime, the share of time entangled is the lifetime divided by the interval, and the mean falls with it. Applied to a real carrier, this is **Project inference** and arithmetic only: a pair whose entanglement lasted 1 µs would need renewing every 2 µs, 500,000 times a second, to be entangled half the time. The model says nothing about what does the renewing, what it costs, or how fast any real system loses entanglement. On this site's reading, whatever did it would be a driven, dissipative, nonlinear process, so the classical organization would be keeping the quantum ingredient alive.
 
 ## The ancestry of the idea
@@ -163,6 +172,41 @@ That hybrid is coherent, and nothing in physics forbids it. But no carrier has b
 | With ideal renewal slower than the lifetime, the share of time entangled equals the lifetime divided by the renewal interval | **Project inference** | [toy model m05](../appendix/toy-models.md#m05) |
 | There is no single measured duration of a moment of experience for an entanglement lifetime to match | **Supported** | [Herzog et al. 2016](../appendix/references.md#herzog2016), [Fekete et al. 2018](../appendix/references.md#fekete2018), [Dainton 2023](../appendix/references.md#dainton2023) |
 | No candidate meets scale, specificity or individuation, and none of the hypothesis's predictions has been confirmed | **Project inference** | This page, [Li et al. 2018](../appendix/references.md#li2018), [Chen et al. 2020](../appendix/references.md#chen2021), [Experiments that could decide](../evidence/experiments.md) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m05_ephemeral_entanglement.py` and read part (c), the renewal bookkeeping behind the table and the figure above.
+- In that script, add `10.0` to `PERIODS_OVER_DEATH_TIME`. Predict the share of time entangled and the mean concurrence from the rows for five and twenty lifetimes, then run it.
+- Do the arithmetic of the Regeneration section for a carrier of your choice from the table of candidates: pick a lifetime, decide what share of the time the carrier should be entangled, and work out how many renewals a second that takes. Then ask what in a cell could do the renewing at that rate.
+
+### Questions to take further
+{: .no_toc }
+
+- If classical, driven processes do the renewing, the classical organization is keeping the quantum ingredient alive. What, on that picture, is left for the entanglement to explain that the organization does not?
+- The third prediction is a flicker at the renewal rate. What kind of signal could show a flicker in entanglement without first having a witness of entanglement that works in tissue?
+- Requirement E6 asks what marks one subject. Is that a question physics could answer, or one that any physical answer presupposes?
+- The hypothesis is a conditional and the site does not endorse it. What would have to be found for the site's name to become a claim?
+
+### Sources to start with
+{: .no_toc }
+
+- [Simon 2019](../appendix/references.md#simon2019): the nearest published proposal, with entangled spins continuously generated and updated by photons, offered as a hypothesis for investigation.
+- [Cai et al. 2010](../appendix/references.md#cai2010): the model in which entanglement recurs in a driven molecule in a hot, noisy bath, with the authors' own caution about its approximations.
+- [Krauter et al. 2011](../appendix/references.md#krauter2011): entanglement held for 0.04 s at room temperature by engineered dissipation, and lost in 2 ms without it.
+- [Hameroff and Penrose 2014](../appendix/references.md#hameroff2014): Orch OR in its authors' own review, including the requirement to avoid premature entanglement with the environment.
+- [Player and Hore 2018](../appendix/references.md#player2018): the spin chemists' bound on how long entanglement between Posner molecules could last.
+- [Arias-Carrión et al. 2026](../appendix/references.md#ariascarrion2026): the review that sums up the experimental record.
+
+### Where this continues
+{: .no_toc }
+
+- The lifetimes, carrier by carrier: [Decoherence and ephemerality](../physics/ephemerality.md).
+- The tests that could confirm or refute each prediction: [Experiments that could decide](../evidence/experiments.md).
+- Momentary selves, the philosophical ancestry of the idea: [How self-aware entities arise](../beyond/selves.md).
+- What brief subjects would mean in practice: [Implications for machines, transient observers and ethics](implications.md).
 
 ---
 

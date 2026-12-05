@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="fig-title">The more parts share entanglement, the less any two of them share</title>
+<desc id="fig-desc">Two charts against the number of qubits, 3 to 10. Left: the share of qubit pairs entangled with each other falls from 100 percent for 3 qubits to 77.5 percent for 4, 18 percent for 5, under 1 percent for 6 and none for 8 and 10. Right: the mean entanglement of one qubit with all the rest rises from 0.504 to 0.692 nats, approaching the maximum ln 2 = 0.693.</desc>
+<rect x="0.5" y="0.5" width="759" height="371" rx="8" fill="#1a1a19" stroke="#313130"/>
+<text x="24" y="32" font-size="15" fill="#f0efec" text-anchor="start" font-weight="600">The more parts share entanglement, the less any two of them share</text>
+<text x="24" y="52" font-size="12" fill="#c3c2b7" text-anchor="start" font-weight="400">Random pure states of 3 to 10 qubits, 20 states of each size. Toy model m11.</text>
+<text x="64" y="86" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Pairs of qubits entangled with each other</text>
+<line x1="64" y1="304" x2="344" y2="304" stroke="#383835" stroke-width="1"/>
+<text x="56" y="308" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="64" y1="254" x2="344" y2="254" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="258" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">25%</text>
+<line x1="64" y1="204" x2="344" y2="204" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="208" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">50%</text>
+<line x1="64" y1="154" x2="344" y2="154" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="158" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">75%</text>
+<line x1="64" y1="104" x2="344" y2="104" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="108" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">100%</text>
+<line x1="64" y1="304" x2="344" y2="304" stroke="#383835" stroke-width="1"/>
+<line x1="95.11" y1="304" x2="95.11" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="95.11" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">3</text>
+<line x1="126.22" y1="304" x2="126.22" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="126.22" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">4</text>
+<line x1="157.33" y1="304" x2="157.33" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="157.33" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">5</text>
+<line x1="188.44" y1="304" x2="188.44" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="188.44" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">6</text>
+<line x1="250.67" y1="304" x2="250.67" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="250.67" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">8</text>
+<line x1="312.89" y1="304" x2="312.89" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="312.89" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10</text>
+<text x="204" y="342" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">number of qubits in a random pure state</text>
+<polyline points="95.11,104 126.22,149 157.33,268 188.44,302.67 250.67,304 312.89,304" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>Share of qubit pairs with a negative partial transpose</title></polyline>
+<circle cx="95.11" cy="104" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>3 qubits: 100.0% of pairs</title></circle>
+<circle cx="126.22" cy="149" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>4 qubits: 77.5% of pairs</title></circle>
+<circle cx="157.33" cy="268" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>5 qubits: 18.0% of pairs</title></circle>
+<circle cx="188.44" cy="302.67" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>6 qubits: 0.7% of pairs</title></circle>
+<circle cx="250.67" cy="304" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>8 qubits: 0.0% of pairs</title></circle>
+<circle cx="312.89" cy="304" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>10 qubits: 0.0% of pairs</title></circle>
+<text x="105.11" y="108" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">all pairs</text>
+<text x="167.33" y="266" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">18%</text>
+<text x="250.67" y="294" font-size="11.5" fill="#c3c2b7" text-anchor="middle" font-weight="400">none</text>
+<text x="432" y="86" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Entanglement of one qubit with the rest (nats)</text>
+<line x1="432" y1="304" x2="712" y2="304" stroke="#383835" stroke-width="1"/>
+<text x="424" y="308" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="432" y1="254" x2="712" y2="254" stroke="#2c2c2a" stroke-width="1"/>
+<text x="424" y="258" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="432" y1="204" x2="712" y2="204" stroke="#2c2c2a" stroke-width="1"/>
+<text x="424" y="208" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.4</text>
+<line x1="432" y1="154" x2="712" y2="154" stroke="#2c2c2a" stroke-width="1"/>
+<text x="424" y="158" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.6</text>
+<line x1="432" y1="104" x2="712" y2="104" stroke="#2c2c2a" stroke-width="1"/>
+<text x="424" y="108" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.8</text>
+<line x1="432" y1="304" x2="712" y2="304" stroke="#383835" stroke-width="1"/>
+<line x1="463.11" y1="304" x2="463.11" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="463.11" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">3</text>
+<line x1="494.22" y1="304" x2="494.22" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="494.22" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">4</text>
+<line x1="525.33" y1="304" x2="525.33" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="525.33" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">5</text>
+<line x1="556.44" y1="304" x2="556.44" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="556.44" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">6</text>
+<line x1="618.67" y1="304" x2="618.67" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="618.67" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">8</text>
+<line x1="680.89" y1="304" x2="680.89" y2="308" stroke="#383835" stroke-width="1"/>
+<text x="680.89" y="322" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10</text>
+<text x="572" y="342" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">number of qubits in a random pure state</text>
+<line x1="432" y1="130.71" x2="712" y2="130.71" stroke="#898781" stroke-width="1"/>
+<text x="436" y="125.71" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">ln 2 = 0.693, the most one qubit can share</text>
+<polyline points="463.11,178.08 494.22,154.39 525.33,141.78 556.44,137.48 618.67,132.31 680.89,131.06" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>Mean entanglement entropy of one qubit with the rest</title></polyline>
+<circle cx="463.11" cy="178.08" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>3 qubits: 0.504 nats</title></circle>
+<circle cx="494.22" cy="154.39" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>4 qubits: 0.598 nats</title></circle>
+<circle cx="525.33" cy="141.78" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>5 qubits: 0.649 nats</title></circle>
+<circle cx="556.44" cy="137.48" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>6 qubits: 0.666 nats</title></circle>
+<circle cx="618.67" cy="132.31" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>8 qubits: 0.687 nats</title></circle>
+<circle cx="680.89" cy="131.06" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>10 qubits: 0.692 nats</title></circle>
+<text x="471.11" y="194.08" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">0.504</text>
+<text x="680.89" y="149.06" font-size="11.5" fill="#c3c2b7" text-anchor="middle" font-weight="400">0.692</text>
+</svg>

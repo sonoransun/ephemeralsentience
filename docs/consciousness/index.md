@@ -7,14 +7,25 @@ description: "Part III. What each scientific theory of consciousness requires, a
 
 # Consciousness
 
+Which of those abilities does a mind need?
+{: .es-part-question }
+
 Physics says what kinetic, linear and entangled systems can do. It does not say which of those abilities consciousness needs. That depends on the theory of consciousness, and the theories disagree. This part sets out what each one requires and examines the argument that only entanglement will do.
+
+> [Physics](../physics/index.md) found, on this site's reading, that the dividing line is nonlinearity, in classical and quantum systems alike, and that entanglement private to a system is mostly short-lived in warm matter. The question now is which side of each line consciousness needs to be on, and who says so.
+{: .thread }
 
 ## Pages in this part
 
-1. [What each theory requires](theories.md). The main scientific theories, the property each treats as necessary, and what each says about systems that are strictly linear or strictly feedforward; where a theory is silent, the verdict is this site's inference.
-2. [The unity argument for entanglement](unity-argument.md). Experience is unified, classical systems are collections of parts, and entangled systems are not. The argument is stated at full strength and each premise is tested: it is valid, but three of its premises are contested.
-3. [Function or substrate](function-or-substrate.md). Whether consciousness depends on what a system does or on what it is made of. Within standard quantum mechanics, requiring entanglement is a claim of the second kind, a claim that a classical simulation is a different computation, or one about speed, and that has consequences for what evidence could ever support it.
-4. [Quantum theories of mind](quantum-mind.md). A map of the proposals, from collapsing microtubule states to entangled nuclear spins, and what each actually needs. None has a confirmed experimental foothold in neural tissue.
+1. [What each theory requires](theories.md)\
+   The main scientific theories, the property each treats as necessary, and what each says about systems that are strictly linear or strictly feedforward; where a theory is silent, the verdict is this site's inference.
+2. [The unity argument for entanglement](unity-argument.md)\
+   Experience is unified, classical systems are collections of parts, and entangled systems are not. The argument is stated at full strength and each premise is tested: it is valid, but three of its premises are contested.
+3. [Function or substrate](function-or-substrate.md)\
+   Whether consciousness depends on what a system does or on what it is made of. Within standard quantum mechanics, requiring entanglement is a claim of the second kind, a claim that a classical simulation is a different computation, or one about speed, and that has consequences for what evidence could ever support it.
+4. [Quantum theories of mind](quantum-mind.md)\
+   A map of the proposals, from collapsing microtubule states to entangled nuclear spins, and what each actually needs. None has a confirmed experimental foothold in neural tissue.
+{: .es-cards }
 
 ## What this part establishes
 

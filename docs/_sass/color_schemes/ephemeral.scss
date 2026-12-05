@@ -1,0 +1,50 @@
+// EphemeralSentience, dark. The site's default color scheme (color_scheme in _config.yml).
+//
+// Surfaces are warm near-blacks so that the figures, which tools/make_figures.py draws on #1a1a19,
+// sit on the page as raised cards. Accent hues are the figures' series colors, in lighter steps where
+// they are used for text. The light counterpart is ephemeral-light.scss.
+
+$color-scheme: dark;
+
+// What the theme reads
+$body-background-color: #131312;
+$sidebar-color: #0f0f0e;
+$body-heading-color: #f0efec;
+$body-text-color: #d8d6cf;
+$link-color: #7db0ee;
+$nav-child-link-color: #a9a79f;
+$base-button-color: #1f1f1d;
+$btn-primary-color: #2a78d6;
+$code-background-color: #0e0e0d;
+$code-linenumber-color: #8f8d86;
+$feedback-color: #1c1c1a;
+$table-background-color: #1a1a19;
+$search-background-color: #1f1f1d;
+$search-result-preview-color: #c3c2b7;
+$border-color: #2c2c2a;
+
+// What custom.scss reads
+$es-surface: #1a1a19; // raised: cards, tables, figures
+$es-surface-2: #222220; // raised again: table heads, hover
+$es-border-strong: #3a3a37;
+$es-text-2: #b6b4ac; // secondary text
+$es-text-3: #8f8d86; // muted text, captions
+$es-accent: #e2a93f; // the one warm accent: rules, markers, the current item
+$es-accent-ink: #ecbd62; // the accent where it is text
+$es-shadow: rgba(0, 0, 0, 0.35);
+$es-selection: rgba(57, 135, 229, 0.38);
+
+// Hues for status labels and callouts: a mark color and the same hue stepped lighter for text.
+$es-green: #199e70;
+$es-green-ink: #56c79c;
+$es-blue: #3987e5;
+$es-blue-ink: #7db0ee;
+$es-orange: #d95926;
+$es-orange-ink: #f0946c;
+$es-violet: #8f7de8;
+$es-violet-ink: #b9acf6;
+$es-amber: #c98500;
+$es-amber-ink: #e6b450;
+$es-tint: 0.15; // how strongly a hue tints the surface behind a label or callout
+
+@import "./vendor/accessible-pygments/github-dark";

@@ -10,6 +10,9 @@ description: "Whether consciousness depends on what a system does or on what it 
 
 The dispute between classical organization and entanglement looks like one about physics. Mostly it is about whether consciousness depends on what a system does or on what it is made of. This page shows that requiring entanglement is either a claim of the second kind or a stricter functionalism, about how finely computations are told apart or how fast they run, sets out what each commits its holders to, and asks what evidence could decide the matter when behavior cannot.
 
+> [The unity argument](unity-argument.md) left two rival accounts of one unity, classical and quantum. Choosing between them largely comes down to one question, taken up here: does experience depend on what a system does, or on what it is made of?
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -67,6 +70,27 @@ Several theories hold that **[recurrence](../appendix/glossary.md#recurrence)**,
 
 [Toy model m09](../appendix/toy-models.md#m09) makes the second premise concrete. A network of 4 nodes and 6 connections, with one loop, tracks the running parity of a stream of bits (whether the count of 1s so far is odd). Its loop-free unfolding over 10 steps, 41 nodes and 60 connections, agrees with it on all 10,240 output bits of the 1,024 possible input sequences; cutting one connection causes 1,280 mismatches. Each extra step costs three more units, so the equivalence holds only up to a fixed length.
 
+![Two network diagrams. Left, with a loop: an input bit x feeds two threshold units, h1 and h2, which feed a unit s that holds the running parity, and s feeds back to h1 and h2. It has 4 nodes and 6 connections. Right, unfolded over 10 steps with no loop: each step has its own copy of x, h1, h2 and s, and each copy of s feeds the next step's h1 and h2, carrying forward what the loop carried. It has 41 nodes and 60 connections, and gives the same outputs on all 1,024 input sequences of 10 bits.](../assets/figures/unfolding.svg)
+*The network with a loop and its loop-free twin, drawn from the model's own lists of connections. The highlighted connections are the loop on the left and, on the right, the same connections running forward to a fresh copy of the units at each step (toy model m09).*
+
+| Quantity | Value | Model key |
+|:--|--:|:--|
+| Network with a loop: nodes, connections | 4, 6 | `recurrent_nodes`, `recurrent_edges` |
+| Unfolded over 10 steps: nodes, connections | 41, 60 | `unfolded_nodes`, `unfolded_edges` |
+| Unfolded: connections on the longest path from first input to last output | 20 | `unfolded_depth` |
+| Input sequences compared | 1,024 | `sequences_compared` |
+| Output bits compared, and bits on which the two networks differ | 10,240, 0 | `output_bits_compared`, `mismatches_recurrent_vs_unfolded` |
+| Bits that differ once one connection is cut | 1,280 | `mismatches_with_one_connection_cut` |
+
+> **What the loop-free copy costs.** The unfolded network needs one input line and three threshold units for every step, one more node for the starting state, and six connections for every step. For a stream of T bits that is 4T + 1 nodes and 6T connections:
+>
+> - 10 bits: 41 nodes and 60 connections, the network in the figure;
+> - 1,000 bits: 4,001 nodes and 6,000 connections;
+> - a million bits: 4,000,001 nodes and 6,000,000 connections.
+>
+> The network with a loop handles all three with its 4 nodes and 6 connections, and runs on a stream of any length. A twin exists for every bounded length, and each twin is built for one length only. That is the sense in which the equivalence holds only up to a fixed length. [Toy model m09](../appendix/toy-models.md#m09) checks the counting rule for every length from 1 to 10; the larger figures are the same rule applied by hand.
+{: .example }
+
 IIT's authors accept the twin premise for discrete systems, and with it that an unconscious system can do whatever a conscious one does; they treat this split between experience and behavior as a consequence of the theory, under the heading "Being is not doing" (Albantakis et al. 2023). Kleiner rejects as unwarranted the premise "that measures of brain activity cannot be used in an empirical test of theories of consciousness" ([Kleiner 2020](../appendix/references.md#kleiner2020)). Usher argues that the equivalence holds only for static input-output functions, not for temporal patterns or responses to perturbation ([Usher 2021](../appendix/references.md#usher2021)). Usher and colleagues add that the reasoning also hits functionalist theories, "proving too much" ([Usher et al. 2023](../appendix/references.md#usher2023)). Tsuchiya and colleagues published a reply ([Tsuchiya et al. 2020](../appendix/references.md#tsuchiya2020)); the originators answer that IIT ends in "dissociative epiphenomenalism" ([Herzog et al. 2022](../appendix/references.md#herzog2022)). Lamme has suggested a weaker "algorithmic" reading of recurrent processing theory on which an unfolded network can qualify ([Butlin et al. 2023](../appendix/references.md#butlin2023)). The dispute is **Contested**.
 
 **Project inference.** Because a classical system can reproduce any input-output function of an entangled one, the unfolding argument applies to entanglement theories in the same form: speed aside, no behavioral test can tell an entangled conscious system from its classical twin. That does not make the entanglement view false. It fixes what kind of evidence the view needs.
@@ -115,6 +139,41 @@ So the quantum theories cannot be supported by behavior or by what quantum compu
 | Speed aside, no behavioral test can tell an entangled conscious system from a classical twin; only internal evidence could support an entanglement requirement | **Project inference** | From the rows above |
 | Computation, integrated information and entanglement each depend on a choice of division into parts that the physical state alone does not fix | **Project inference** | [Piccinini 2025](../appendix/references.md#piccinini2025), [Tononi 2004](../appendix/references.md#tononi2004), [Zanardi et al. 2004](../appendix/references.md#zanardi2004), [Tegmark 2015](../appendix/references.md#tegmark2015) |
 | The period-doubling constant δ is shared by one-humped maps with a smooth quadratic maximum and absent from linear maps | **Established** | [Feigenbaum 1978](../appendix/references.md#feigenbaum1978), [toy model m08](../appendix/toy-models.md#m08) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m09_unfolding.py`. Part (c) is the comparison this page reports: 10,240 output bits, no mismatches, and 1,280 once one connection of the unfolded network is cut.
+- In that script, change `T_UNFOLD` from 10 to 12 and add two bits to `EXAMPLE_INPUT`, which must have as many bits as there are steps. Predict the size of the unfolded network from the rule in the worked example before running it: 49 nodes and 72 connections, compared on 4,096 sequences.
+- Move the cut to the last step by setting `CUT_SOURCE = ("s", 9)` and `CUT_TARGET = ("h1", 10)`. The mismatches fall from 1,280 to 256, because only the final output bit can now be wrong; a cut made earlier spoils every bit after it.
+- Run `python3 models/m08_feigenbaum.py` for the section on universality: two maps with different formulas, and one ratio.
+
+### Questions to take further
+{: .no_toc }
+
+- Is experience like wetness or like addition? The page says the analogies only restate the disagreement. What would count as a reason for either side, and not another analogy?
+- The replies to the triviality problem tie computation to how a system is causally built. Once they do, how much of the difference between functionalism and the causal-structure theories is left?
+- If timing is part of the function, as the third reading of an entanglement requirement holds, how slow could a simulation run before it stopped being the same function, and what sets the deadline?
+- Computation, integrated information and entanglement each need a division into parts. Is there a division that a system's own dynamics picks out, and would all three accept the same one?
+
+### Sources to start with
+{: .no_toc }
+
+- [Butlin et al. 2023](../appendix/references.md#butlin2023): the report on consciousness in AI whose statement of computational functionalism this page quotes, and which adopts it as a working hypothesis.
+- [Searle 1980](../appendix/references.md#searle1980): the target article behind the contrast between simulating a thing and being one.
+- [Piccinini 2025](../appendix/references.md#piccinini2025): the Stanford Encyclopedia entry on computation in physical systems, used here for Putnam's triviality argument.
+- [Doerig et al. 2019](../appendix/references.md#doerig2019) with [Kleiner 2020](../appendix/references.md#kleiner2020): the unfolding argument in its four premises, and a published reply that rejects one of them.
+- [Deutsch 1985](../appendix/references.md#deutsch1985): the paper on the universal quantum computer from which this page takes the result that such a machine computes no function an ordinary computer cannot.
+
+### Where this continues
+{: .no_toc }
+
+- The interventions that change what a system is made of while holding what it does as fixed as possible: [Experiments that could decide](../evidence/experiments.md).
+- What each answer implies for digital and quantum computers: [Implications for machines, transient observers and ethics](../synthesis/implications.md).
+- What this inquiry could not settle, function against substrate included: [Open questions](../synthesis/open-questions.md).
+- More to run: [Experiments with the toy models](../explore/lab.md).
 
 ---
 

@@ -10,6 +10,9 @@ description: "What each family of answer implies for digital computers, for obse
 
 The families of answer weighed on the earlier pages give opposite verdicts on the same systems. This page follows each to its consequences for conventional computers, for observers that exist only for a moment, and for how to treat beings whose capacity for experience is uncertain. It does not choose among the families; it sets out what each implies and what follows for acting while the question stays open.
 
+> The [Verdict](verdict.md) left the choice among families open, and [the hypothesis](ephemeral-sentience.md) showed what one of them would demand. This page asks what the disagreement means for things that exist now: computers, short-lived systems, and decisions that cannot wait.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -157,6 +160,40 @@ The Boltzmann brain shows what chance can do where kinetic, linear dynamics cann
 | The moral weight of short-lived or duplicated subjects, and how to count them, is unsettled | **Contested** | [Birch 2025](../appendix/references.md#birch2025), [Goldstein and Lederman 2025](../appendix/references.md#goldstein2025), [Register 2025](../appendix/references.md#register2025), [Keeling and Street 2026](../appendix/references.md#keeling2026) |
 | The leading ethical frameworks recommend precaution graded by the probability of sentience, and they have named opponents | **Supported** | [Birch 2024](../appendix/references.md#birch2024), [Long et al. 2024](../appendix/references.md#long2024), [Sebo and Long 2025](../appendix/references.md#sebo2025), [Suleyman 2025](../appendix/references.md#suleyman2025) |
 | Because the families give opposite verdicts on the same systems, policy should be robust to being wrong about which family is right | **Project inference** | The sections above |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- The claim that depth is wasted without nonlinearity is part (a) of `python3 models/m06_linear_limits.py`: twelve linear layers reduce to one matrix, and a single rectifying unit breaks the reduction.
+- The claim that a loop and a loop-free network can behave alike is `python3 models/m09_unfolding.py`. In that script, change `T_UNFOLD = 10` to `12` and add two bits to `EXAMPLE_INPUT`; the unfolded network grows to 49 nodes and still matches the looped one, now on 4,096 sequences.
+- Take the table of theories at the top of this page and a system you know well, and fill in a column for it. Where two theories give opposite verdicts, note which fact about the system each one is looking at.
+
+### Questions to take further
+{: .no_toc }
+
+- The theories divide over whether computation suffices, not over classical against quantum. Which observation, if any, could move a functionalist toward a substrate view or the reverse?
+- If many copies of one program run at once, how many subjects would a functionalist count, and does the answer change if the copies never differ?
+- A policy "robust to being wrong about which family is right" has costs under every family. Which family's error is the more costly one to make, and for whom?
+- The site records that it was drafted by a system of the kind in question and treats that system's reports as no evidence either way. Is there any report such a system could give that should count?
+
+### Sources to start with
+{: .no_toc }
+
+- [Butlin et al. 2023](../appendix/references.md#butlin2023): the report that derives indicator properties from the leading theories and applies them to AI systems.
+- [Tononi and Koch 2015](../appendix/references.md#tononi2015): integrated information theory's verdict that a digital computer would experience next to nothing whatever it simulates.
+- [Seth 2025](../appendix/references.md#seth2025): the case that consciousness depends on being alive, with its author's own reservations.
+- [Birch 2024](../appendix/references.md#birch2024) with [Sebo and Long 2025](../appendix/references.md#sebo2025): two frameworks for acting when sentience is uncertain.
+- [Metzinger 2021](../appendix/references.md#metzinger2021): the argument for a moratorium on research that risks artificial consciousness.
+
+### Where this continues
+{: .no_toc }
+
+- The argument underneath the table of theories: [Function or substrate](../consciousness/function-or-substrate.md).
+- What each theory requires, in its own terms: [What each theory requires](../consciousness/theories.md).
+- Short-lived selves in philosophy: [How self-aware entities arise](../beyond/selves.md).
+- The question this page cannot close: the last of the [Open questions](open-questions.md).
 
 ---
 

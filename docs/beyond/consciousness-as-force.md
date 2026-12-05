@@ -10,6 +10,9 @@ description: "What a force or field of consciousness would have to be, what prec
 
 Some answers to the seed question hold that mind acts on matter through a force or field of its own. Taken literally, the idea splits into three proposals that change physics in different ways: a new interaction that pushes on particles, a bias on the outcomes of quantum events, and a law under which conscious states make quantum superpositions collapse. Precision physics bounds the first tightly at everyday ranges and, in laboratory tests, only loosely at molecular ones, and collider data constrain it further if it couples to ordinary particles; a force tied to how matter is organized is not covered by these tests. No-signaling and a negative experimental record weigh against the second, and the third is speculative, though its authors argue it can be tested in principle.
 
+> [Patterns from beyond the physical](platonic-ingression.md) ended on a question its author leaves open: is there a "force" pulling patterns from the Platonic space? This page takes the word literally: what would a force of consciousness have to be for physics to test it?
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -94,6 +97,17 @@ The energies at stake are tiny. Thermal energy at body temperature is kT = 1.38 
 
 **Project inference.** Atwater's aggregate imbalance, 53 kcal over 143 days, is 1.55 kJ per day or 0.018 W. Supplying 50 kT (2.1 × 10^-19 J) to each of 10^9 channel or vesicle events per second costs 2.1 × 10^-10 W, about eight orders of magnitude below that resolution. Take an extreme case: 10^15 channels each biased by kT once per millisecond cost 10^15 × 4.3 × 10^-21 J × 1,000 per second = 4.3 mW. That is still about 2.5 orders of magnitude below the ±1.2 W repeatability of the modern calorimeter, and about 0.02 percent of the brain's budget of roughly 20 W ([Balasubramanian 2021](../appendix/references.md#balasubramanian2021)). The event counts are assumptions; no verified count of the brain's ion channels was available. The energies per event are those of the cell's own machinery, not a measured minimum for what a mind would have to supply, and a smaller bias would cost less. Across that range, calorimetry excludes only a mental contribution comparable to metabolic work.
 
+> **The same arithmetic, one step at a time.** How far is a channel-sized energy from anything a calorimeter can register?
+>
+> 1. Thermal energy at body temperature: 1.38 × 10^-23 J/K × 310 K = 4.3 × 10^-21 J. Call it kT.
+> 2. One channel opening: 13.6 charges across an assumed 0.1 V gain 1.36 eV. One electron volt is 1.60 × 10^-19 J, so that is 2.2 × 10^-19 J, and 2.2 × 10^-19 ÷ 4.3 × 10^-21 ≈ 51 kT.
+> 3. A billion such events every second, at a round 50 kT each: 2.1 × 10^-19 J × 10^9 per second = 2.1 × 10^-10 W.
+> 4. What Atwater and Benedict's balance left unaccounted for: 53 kcal in 143 days. One kilocalorie is 4,184 J and one day is 86,400 s, so that is 53 × 4,184 J ÷ (143 × 86,400 s) = 0.018 W.
+> 5. The ratio: 0.018 W ÷ 2.1 × 10^-10 W ≈ 9 × 10^7.
+>
+> A billion channel-sized nudges a second would sit about eight orders of magnitude below what that balance left open. The number of events is an assumption, as the paragraph above says, and the comparison is **Project inference**.
+{: .example }
+
 Pitts argues that the traditional objection "begs the question", since "expecting conservation to hold in the brain (without looking) simply assumes the falsehood of Cartesianism"; an objection should come from neuroscience, "where, apparently according to most experts, such reasons will be found" ([Pitts 2020](../appendix/references.md#pitts2020); [Cucu and Pitts 2019](../appendix/references.md#cucu2019)). This gives dualists less than it seems. Pitts holds that soul-to-body causation "certainly should violate the conservation laws", and he rejects Broad's reply that a mind could steer motion without adding energy, as a string steers a pendulum, because steering still breaks momentum conservation ([Pitts 2020](../appendix/references.md#pitts2020)). He also argues that General Relativity "tends to exclude, not facilitate," such influence, a difficulty he grants "may diminish for more complicated models" ([Pitts 2022](../appendix/references.md#pitts2022)). Cucu takes a minority view, that neurophysiology offers no mechanism for initiating voluntary action "that upholds energy conservation", while conceding that "there is no research specifically directed at the pertinent question" ([Cucu 2023](../appendix/references.md#cucu2023)).
 
 **Project inference.** The precision-physics argument is stronger because it does not total energies. A field able to move an ion channel's charges must couple to electrons or nucleons, and a field that does so with appreciable strength would already have appeared in colliders or, at longer ranges, in torsion balances. A mental influence escapes this only by coupling to organization, by being too weak to matter, or by acting outside physics altogether, the loophole where, in Carroll's words, "all bets are off".
@@ -115,6 +129,14 @@ Stapp's version leaves the probabilities of outcomes alone and lets mental effor
 Standard quantum mechanics forbids using [entanglement](../appendix/glossary.md#entanglement) to send messages: whatever Alice does to her particle, "The statistics of Bob's result are not affected at all" ([Peres and Terno 2004](../appendix/references.md#peres2004)). This [no-signaling](../appendix/glossary.md#no-signaling) theorem depends on the Born rule and on the linearity of quantum dynamics.
 
 **Project inference.** Alice and Bob share entangled pairs whose outcomes are perfectly anticorrelated along one axis; each sees "up" half the time. If Alice's intention raised her chance of "up" to 60%, Bob would see "down" 60% of the time, and by counting he could tell whether Alice was intending, at any distance and with no delay. The general results agree. The linear structure of quantum dynamics follows from the Born rule plus no-signaling ([Simon et al. 2001](../appendix/references.md#simon2001)), and in deterministic hidden-variable theories any departure from Born-rule statistics permits instantaneous signals at the statistical level ([Valentini 2002](../appendix/references.md#valentini2002)). This holds generically, not absolutely: some nonlinear schemes avoid signaling by changing a premise ([Kent 2005](../appendix/references.md#kent2005); [Kaplan and Rajendran 2022](../appendix/references.md#kaplan2022)), though a 2025 analysis finds that the class of nonlinear dynamics it studies permits signaling "in general" ([Bielińska et al. 2025](../appendix/references.md#bielinska2025)). A bias confined to systems with no distant entangled partner would not signal, so a proponent must explain why a mind's bias respects that boundary. The theorem is set out on [Entanglement and entangled ensembles](../physics/entanglement.md).
+
+> **How many pairs would a message take?** Suppose, with the paragraph above, that intention could raise Alice's chance of "up" from 50% to 60%, and that she and Bob share 400 anticorrelated pairs.
+>
+> - If Alice does nothing, Bob expects 200 "down" results, and chance alone moves that count by about √(400 × 0.5 × 0.5) = 10 either way.
+> - If Alice intends "up" throughout, Bob expects 400 × 0.6 = 240 "down" results, give or take about √(400 × 0.6 × 0.4) ≈ 9.8.
+>
+> The two cases differ by 40 counts, four times the spread. Bob, counting only his own results, could tell them apart with few mistakes, and Alice would have sent him one yes-or-no message with nothing passing between them. Standard quantum mechanics rules this out because nothing Alice does changes Bob's counts at all; a bias on outcomes is what would let it in. The percentages and the number of pairs are chosen for illustration, and the reasoning is **Project inference**.
+{: .example }
 
 ### The experimental record
 
@@ -166,6 +188,40 @@ The seed question asks whether kinetic, linear dynamics can engender consciousne
 | A mental bias on the outcomes of entangled systems would generically permit signaling | **Project inference** | [Simon et al. 2001](../appendix/references.md#simon2001), [Valentini 2002](../appendix/references.md#valentini2002), [Bielińska et al. 2025](../appendix/references.md#bielinska2025) |
 | The best-designed direct tests of mind acting on random physical events have not confirmed the claimed effects | **Supported** | [Maier et al. 2018](../appendix/references.md#maier2018), [Walleczek and von Stillfried 2019](../appendix/references.md#walleczek2019), [Jahn et al. 2000](../appendix/references.md#jahn2000) |
 | A collapse law tied to consciousness, in its integrated-information version, is compatible with current evidence and testable in principle, but untested | **Speculative** | [Chalmers and McQueen 2022](../appendix/references.md#chalmers2022), [McQueen et al. 2026](../appendix/references.md#mcqueen2026) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m07_chsh.py` and read the last checks of parts (d) and (e). For the entangled pair, what one side chooses changes the other side's own statistics by about 10^-16, which is zero to rounding, although the pair beats every local model. A rule that needs communication reaches a higher score and is flagged, because there one side's statistics change by 1. That contrast is the theorem of [The no-signaling problem](#the-no-signaling-problem) in numbers.
+- With pencil and paper, turn the first worked example around. How many 50 kT events a second would it take to add up to the 0.018 W that the historical balance left open? The answer is close to 10^17.
+- Redo the second worked example with a bias of 51% in place of 60%. The gap between the two cases shrinks to 4 counts in 400, well inside the spread of 10, so Bob needs far more pairs: about 40,000 for the same four-fold margin.
+
+### Questions to take further
+{: .no_toc }
+
+- A force tied to how matter is organized, and not to what it is made of, escapes every bound on this page. What would it take to state such a coupling precisely enough to test, which is the challenge Carroll sets?
+- A bias on quantum outcomes avoids signaling only if it never acts on a system with a distant entangled partner. What could make a mind's influence respect that boundary?
+- Pitts argues that the conservation objection assumes what it should show, and that mind-to-body causation would still break conservation. Which measurement in neuroscience, and not in calorimetry, could show such a break?
+- A collapse law keyed to conscious states needs a measure of those states. Does the proliferation of collapse terms that one of its own authors has proved make the idea harder to test, or only harder to write down?
+
+### Sources to start with
+{: .no_toc }
+
+- [Carroll 2022](../appendix/references.md#carroll2021b): the strongest case that the physics of everyday matter is known, with its author's own list of three loopholes.
+- [Adelberger et al. 2009](../appendix/references.md#adelberger2009) with [Murata and Tanaka 2015](../appendix/references.md#murata2015): reviews of the torsion-balance and short-range experiments behind the table of bounds.
+- [Pitts 2020](../appendix/references.md#pitts2020): the argument that the conservation objection begs the question, by an author who also holds that soul-to-body causation should violate the conservation laws.
+- [Chalmers and McQueen 2022](../appendix/references.md#chalmers2022): the most careful version of a collapse law tied to consciousness, explored and not endorsed by its authors.
+- [Maier et al. 2018](../appendix/references.md#maier2018): the planned study of 12,571 participants that found evidence about ten to one for no effect of intention on quantum randomness.
+
+### Where this continues
+{: .no_toc }
+
+- The no-signaling theorem and what it rests on: [Entanglement and entangled ensembles](../physics/entanglement.md).
+- Stapp's and Beck and Eccles's proposals beside the other quantum theories: [Quantum theories of mind](../consciousness/quantum-mind.md).
+- The tests done and planned for each reading: [Experiments that could decide](../evidence/experiments.md).
+- Whether intention or a new force acts on matter, as an open question: [Open questions](../synthesis/open-questions.md#does-intention-or-a-new-force-act-on-matter).
 
 ---
 

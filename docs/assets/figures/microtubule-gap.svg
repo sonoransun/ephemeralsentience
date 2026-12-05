@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 378" width="760" height="378" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="fig-title">From the fastest motions to a conscious moment: the gap Orch OR has to close</title>
+<desc id="fig-desc">Range chart on a logarithmic time axis from 10^-16 seconds to 1 second. Modeled tubulin dipole oscillations (one cycle), 1.4 to 2.1 fs (modeled); Electronic decoherence observed in molecules, 10 fs to 30 ps (critics' summary); Microtubule kink decoherence (Tegmark), about 10⁻¹³ s (calculated); Tryptophan fluorescence in the migration experiment, nanoseconds (measured); Decoherence with Orch OR inputs (Hagan et al.), 10⁻⁵ to 10⁻⁴ s (calculated by proponents); One Orch OR conscious event, 25 ms (proposed). A bracket marks the gap between the proponents' longest calculated decoherence time, 10^-4 seconds, and the 25 millisecond event: a factor of 250.</desc>
+<rect x="0.5" y="0.5" width="759" height="377" rx="8" fill="#1a1a19" stroke="#313130"/>
+<text x="24" y="32" font-size="15" fill="#f0efec" text-anchor="start" font-weight="600">From the fastest motions to a conscious moment: the gap Orch OR has to close</text>
+<text x="24" y="52" font-size="12" fill="#c3c2b7" text-anchor="start" font-weight="400">Times from the table on this page. A dot is a single value; a line spans a range.</text>
+<line x1="24" y1="92" x2="42" y2="92" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="33" cy="92" r="3.5" fill="#3987e5" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="48" y="96" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">measured, modeled or calculated for microtubules and molecules</text>
+<line x1="469.28" y1="92" x2="487.28" y2="92" stroke="#d95926" stroke-width="2" stroke-linecap="round"/>
+<circle cx="478.28" cy="92" r="3.5" fill="#d95926" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="493.28" y="96" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">what the theory needs</text>
+<text x="24" y="132" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Modeled tubulin dipole oscillations (one cycle)</text>
+<text x="24" y="145" font-size="10.5" fill="#898781" text-anchor="start" font-weight="400">modeled</text>
+<text x="24" y="162" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Electronic decoherence observed in molecules</text>
+<text x="24" y="175" font-size="10.5" fill="#898781" text-anchor="start" font-weight="400">critics' summary</text>
+<text x="24" y="192" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Microtubule kink decoherence (Tegmark)</text>
+<text x="24" y="205" font-size="10.5" fill="#898781" text-anchor="start" font-weight="400">calculated</text>
+<text x="24" y="222" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Tryptophan fluorescence in the migration experiment</text>
+<text x="24" y="235" font-size="10.5" fill="#898781" text-anchor="start" font-weight="400">measured</text>
+<text x="24" y="252" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Decoherence with Orch OR inputs (Hagan et al.)</text>
+<text x="24" y="265" font-size="10.5" fill="#898781" text-anchor="start" font-weight="400">calculated by proponents</text>
+<text x="24" y="282" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">One Orch OR conscious event</text>
+<text x="24" y="295" font-size="10.5" fill="#898781" text-anchor="start" font-weight="400">proposed</text>
+<line x1="330" y1="118" x2="330" y2="298" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="378.75" y1="118" x2="378.75" y2="298" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="427.5" y1="118" x2="427.5" y2="298" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="476.25" y1="118" x2="476.25" y2="298" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="525" y1="118" x2="525" y2="298" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="573.75" y1="118" x2="573.75" y2="298" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="622.5" y1="118" x2="622.5" y2="298" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="671.25" y1="118" x2="671.25" y2="298" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="720" y1="118" x2="720" y2="298" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="357.94" y1="133" x2="362.23" y2="133" stroke="#3987e5" stroke-width="2" stroke-linecap="round"><title>Modeled tubulin dipole oscillations (one cycle): 1.4 to 2.1 fs (modeled)</title></line>
+<circle cx="357.94" cy="133" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Modeled tubulin dipole oscillations (one cycle): 1.4 to 2.1 fs (modeled)</title></circle>
+<circle cx="362.23" cy="133" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Modeled tubulin dipole oscillations (one cycle): 1.4 to 2.1 fs (modeled)</title></circle>
+<text x="372.23" y="137" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">1.4 to 2.1 fs</text>
+<line x1="378.75" y1="163" x2="463.5" y2="163" stroke="#3987e5" stroke-width="2" stroke-linecap="round"><title>Electronic decoherence observed in molecules: 10 fs to 30 ps (critics' summary)</title></line>
+<circle cx="378.75" cy="163" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Electronic decoherence observed in molecules: 10 fs to 30 ps (critics' summary)</title></circle>
+<circle cx="463.5" cy="163" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Electronic decoherence observed in molecules: 10 fs to 30 ps (critics' summary)</title></circle>
+<text x="473.5" y="167" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">10 fs to 30 ps</text>
+<circle cx="403.12" cy="193" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Microtubule kink decoherence (Tegmark): about 10⁻¹³ s (calculated)</title></circle>
+<text x="413.12" y="197" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">about 10⁻¹³ s</text>
+<circle cx="500.62" cy="223" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Tryptophan fluorescence in the migration experiment: nanoseconds (measured)</title></circle>
+<text x="510.62" y="227" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">nanoseconds</text>
+<line x1="598.12" y1="253" x2="622.5" y2="253" stroke="#3987e5" stroke-width="2" stroke-linecap="round"><title>Decoherence with Orch OR inputs (Hagan et al.): 10⁻⁵ to 10⁻⁴ s (calculated by proponents)</title></line>
+<circle cx="598.12" cy="253" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Decoherence with Orch OR inputs (Hagan et al.): 10⁻⁵ to 10⁻⁴ s (calculated by proponents)</title></circle>
+<circle cx="622.5" cy="253" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Decoherence with Orch OR inputs (Hagan et al.): 10⁻⁵ to 10⁻⁴ s (calculated by proponents)</title></circle>
+<text x="588.12" y="257" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">10⁻⁵ to 10⁻⁴ s</text>
+<circle cx="680.95" cy="283" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>One Orch OR conscious event: 25 ms (proposed)</title></circle>
+<text x="670.95" y="287" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">25 ms</text>
+<path d="M622.5 271v-6h58.45v6" fill="none" stroke="#898781" stroke-width="1.5"/>
+<text x="651.72" y="260" font-size="11" fill="#c3c2b7" text-anchor="middle" font-weight="400">250 times</text>
+<line x1="330" y1="304" x2="720" y2="304" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="330" y1="304" x2="330" y2="309" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="354.38" y1="304" x2="354.38" y2="307" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="378.75" y1="304" x2="378.75" y2="309" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="403.12" y1="304" x2="403.12" y2="307" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="427.5" y1="304" x2="427.5" y2="309" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="451.88" y1="304" x2="451.88" y2="307" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="476.25" y1="304" x2="476.25" y2="309" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="500.62" y1="304" x2="500.62" y2="307" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="525" y1="304" x2="525" y2="309" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="549.38" y1="304" x2="549.38" y2="307" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="573.75" y1="304" x2="573.75" y2="309" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="598.12" y1="304" x2="598.12" y2="307" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="622.5" y1="304" x2="622.5" y2="309" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="646.88" y1="304" x2="646.88" y2="307" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="671.25" y1="304" x2="671.25" y2="309" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="695.62" y1="304" x2="695.62" y2="307" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="720" y1="304" x2="720" y2="309" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="330" y="323" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻¹⁶</text>
+<text x="378.75" y="323" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻¹⁴</text>
+<text x="427.5" y="323" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻¹²</text>
+<text x="476.25" y="323" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻¹⁰</text>
+<text x="525" y="323" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻⁸</text>
+<text x="573.75" y="323" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻⁶</text>
+<text x="622.5" y="323" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻⁴</text>
+<text x="671.25" y="323" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻²</text>
+<text x="720" y="323" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">1</text>
+<text x="354.38" y="337" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">fs</text>
+<text x="427.5" y="337" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">ps</text>
+<text x="500.62" y="337" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">ns</text>
+<text x="573.75" y="337" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">µs</text>
+<text x="646.88" y="337" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">ms</text>
+<text x="720" y="337" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">s</text>
+<text x="525" y="357" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">time in seconds (logarithmic scale)</text>
+</svg>

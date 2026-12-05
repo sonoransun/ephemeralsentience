@@ -1,0 +1,23 @@
+// Loaded by the theme before its color scheme and modules. Sets the type and layout variables the
+// theme reads; the site's own colors live in _sass/color_schemes/ and its components in custom.scss.
+//
+// Fonts are system stacks only: nothing is downloaded, and each platform shows its own reading serif.
+
+// Interface text: navigation, tables, labels, captions.
+$body-font-family: system-ui, -apple-system, "Segoe UI", roboto, "Helvetica Neue", arial, sans-serif,
+  "Segoe UI Emoji";
+$mono-font-family: ui-monospace, "SFMono-Regular", "SF Mono", menlo, consolas, "Liberation Mono", monospace;
+
+// Running prose and headings (applied in custom.scss).
+$es-serif: charter, "Bitstream Charter", "Iowan Old Style", "Sitka Text", cambria, georgia, serif;
+$es-display: "Iowan Old Style", "Palatino Linotype", palatino, charter, "Bitstream Charter", "Sitka Heading",
+  cambria, georgia, serif;
+
+$content-line-height: 1.68;
+$border-radius: 6px;
+
+// The reading column. Paragraphs are held to a comfortable measure inside it (custom.scss);
+// tables and figures use the full width.
+$content-width: 50rem;
+$nav-width: 16.5rem;
+$es-rail-width: 15rem; // the "On this page" rail shown on wide screens

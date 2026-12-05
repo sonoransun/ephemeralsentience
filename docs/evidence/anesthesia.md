@@ -10,6 +10,7 @@ status: incomplete
 {: .no_toc }
 
 > **Status: incomplete.** This page is a partial draft, and no second reader has reviewed it. Its closing sections were never written, and its molecular-level discussion rests on a research file that no second reader audited. For effects across the whole brain, see [The brain under anesthesia](anesthesia-brain.md). What is unfinished is listed on [Status and future evaluation](../appendix/status.md).
+{: .notice }
 
 General anesthesia is the one tool that switches human consciousness off and on again, on demand, at a dose that can be measured. This page follows anesthetics from the molecules they bind to the brain-wide changes that go with losing consciousness, and sets the anomalies that quantum theories of mind cite beside the replies to them. The result: consciousness under anesthesia tracks integrated, recurrent, nonlinear brain activity; nothing measured so far requires a quantum mechanism; and the molecular account of the volatile agents is incomplete enough to leave room for one.
 

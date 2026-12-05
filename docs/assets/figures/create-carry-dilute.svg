@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="fig-title">Interactions create, kinetics carries, environments dilute</title>
+<desc id="fig-desc">Three panels. First, two systems A and B joined by a coupling, with a link of entanglement between them: an interaction creates entanglement. Second, A and B far apart and moving away, the link unchanged: free motion carries it. Third, A and B each surrounded by many small bodies, with links from each to its surroundings and only a faint link left between them: the surroundings dilute it.</desc>
+<rect x="0.5" y="0.5" width="759" height="371" rx="8" fill="#1a1a19" stroke="#313130"/>
+<text x="24" y="32" font-size="15" fill="#f0efec" text-anchor="start" font-weight="600">Interactions create, kinetics carries, environments dilute</text>
+<text x="24" y="52" font-size="12" fill="#c3c2b7" text-anchor="start" font-weight="400">The life of one piece of entanglement, in three steps.</text>
+<rect x="24" y="96" width="224" height="150" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<path d="M102 171Q136 127 170 171Q136 215 102 171" fill="none" stroke="#3987e5" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M117 171l4.75 -7l4.75 14l4.75 -14l4.75 14l4.75 -14l4.75 14l4.75 -14l4.75 7" fill="none" stroke="#898781" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="102" cy="171" r="15" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/><text x="102" y="175.5" font-size="12.5" fill="#f0efec" text-anchor="middle" font-weight="600">A</text>
+<circle cx="170" cy="171" r="15" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/><text x="170" y="175.5" font-size="12.5" fill="#f0efec" text-anchor="middle" font-weight="600">B</text>
+<text x="136" y="118" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">coupling</text>
+<text x="136" y="234" font-size="11" fill="#c3c2b7" text-anchor="middle" font-weight="400">entanglement between A and B</text>
+<text x="24" y="272" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">1  An interaction creates</text>
+<text x="24" y="291" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">A term in the dynamics couples two</text>
+<text x="24" y="307.1" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">systems, and entanglement between</text>
+<text x="24" y="323.2" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">them appears.</text>
+<line x1="251" y1="171" x2="259" y2="171" stroke="#898781" stroke-width="1.5" stroke-linecap="round"/><polygon points="265,171 259,168.12 259,173.88" fill="#898781"/>
+<rect x="268" y="96" width="224" height="150" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<path d="M308 171Q380 141 452 171Q380 201 308 171" fill="none" stroke="#3987e5" stroke-width="2" stroke-opacity="1" stroke-linecap="round"/>
+<circle cx="308" cy="171" r="15" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/><text x="308" y="175.5" font-size="12.5" fill="#f0efec" text-anchor="middle" font-weight="600">A</text>
+<circle cx="452" cy="171" r="15" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/><text x="452" y="175.5" font-size="12.5" fill="#f0efec" text-anchor="middle" font-weight="600">B</text>
+<line x1="338" y1="137" x2="310" y2="137" stroke="#898781" stroke-width="1.5" stroke-linecap="round"/><polygon points="304,137 310,139.88 310,134.12" fill="#898781"/>
+<line x1="422" y1="137" x2="450" y2="137" stroke="#898781" stroke-width="1.5" stroke-linecap="round"/><polygon points="456,137 450,134.12 450,139.88" fill="#898781"/>
+<text x="380" y="234" font-size="11" fill="#c3c2b7" text-anchor="middle" font-weight="400">unchanged, however far they go</text>
+<text x="268" y="272" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">2  Free motion carries</text>
+<text x="268" y="291" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">The parts fly apart. The</text>
+<text x="268" y="307.1" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">entanglement between them stays</text>
+<text x="268" y="323.2" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">exactly what it was.</text>
+<line x1="495" y1="171" x2="503" y2="171" stroke="#898781" stroke-width="1.5" stroke-linecap="round"/><polygon points="509,171 503,168.12 503,173.88" fill="#898781"/>
+<rect x="512" y="96" width="224" height="150" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<path d="M574 171Q624 145 674 171Q624 197 574 171" fill="none" stroke="#3987e5" stroke-width="1.2" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="574" y1="171" x2="552" y2="206.06" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="552" cy="206.06" r="3.5" fill="#898781"/>
+<line x1="574" y1="171" x2="540.52" y2="176.43" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="540.52" cy="176.43" r="3.5" fill="#898781"/>
+<line x1="574" y1="171" x2="540.29" y2="144.98" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="540.29" cy="144.98" r="3.5" fill="#898781"/>
+<line x1="574" y1="171" x2="574" y2="139.72" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="574" cy="139.72" r="3.5" fill="#898781"/>
+<line x1="574" y1="171" x2="607.71" y2="144.98" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="607.71" cy="144.98" r="3.5" fill="#898781"/>
+<line x1="574" y1="171" x2="607.48" y2="176.43" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="607.48" cy="176.43" r="3.5" fill="#898781"/>
+<line x1="574" y1="171" x2="596" y2="206.06" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="596" cy="206.06" r="3.5" fill="#898781"/>
+<line x1="674" y1="171" x2="696" y2="206.06" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="696" cy="206.06" r="3.5" fill="#898781"/>
+<line x1="674" y1="171" x2="707.48" y2="176.43" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="707.48" cy="176.43" r="3.5" fill="#898781"/>
+<line x1="674" y1="171" x2="707.71" y2="144.98" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="707.71" cy="144.98" r="3.5" fill="#898781"/>
+<line x1="674" y1="171" x2="674" y2="139.72" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="674" cy="139.72" r="3.5" fill="#898781"/>
+<line x1="674" y1="171" x2="640.29" y2="144.98" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="640.29" cy="144.98" r="3.5" fill="#898781"/>
+<line x1="674" y1="171" x2="640.52" y2="176.43" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="640.52" cy="176.43" r="3.5" fill="#898781"/>
+<line x1="674" y1="171" x2="652" y2="206.06" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="652" cy="206.06" r="3.5" fill="#898781"/>
+<circle cx="574" cy="171" r="15" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/><text x="574" y="175.5" font-size="12.5" fill="#f0efec" text-anchor="middle" font-weight="600">A</text>
+<circle cx="674" cy="171" r="15" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/><text x="674" y="175.5" font-size="12.5" fill="#f0efec" text-anchor="middle" font-weight="600">B</text>
+<text x="624" y="234" font-size="11" fill="#c3c2b7" text-anchor="middle" font-weight="400">shared with many, thin for each</text>
+<text x="512" y="272" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">3  The surroundings dilute</text>
+<text x="512" y="291" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">Each part couples to what is around</text>
+<text x="512" y="307.1" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">it, and the pair's entanglement</text>
+<text x="512" y="323.2" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">spreads into the crowd.</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 518" width="760" height="518" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="fig-title">Four families of answer, by what each adds</title>
+<desc id="fig-desc">Four cards rising like steps from left to right. Family 1, kinetic, linear mechanism: adds nothing. Read strictly, nothing interacts, so nothing arises. Read loosely, collisions are already nonlinear and it merges into family 2. Family 2, classical organization: adds nonlinear, recurrent organization. The mainstream bet in neuroscience. It splits over whether the right computation is enough or the material matters. Family 3, quantum entanglement: adds states of the whole that are not built from states of the parts. As a requirement: a claim about substrate, sameness of computation, or speed. As enough by itself: experience wherever there is entanglement. Family 4, beyond mechanism: adds something outside physical dynamics. Divides by what it adds to the dynamics: a force, a bias on outcomes, a collapse law, a principle, a pattern, or nothing. An arrow at each step marks the idle-wheel test: if the step below already explains what a system does, the added ingredient must predict something new or explain experience itself.</desc>
+<rect x="0.5" y="0.5" width="759" height="517" rx="8" fill="#1a1a19" stroke="#313130"/>
+<text x="24" y="32" font-size="15" fill="#f0efec" text-anchor="start" font-weight="600">Four families of answer, by what each adds</text>
+<text x="24" y="52" font-size="12" fill="#c3c2b7" text-anchor="start" font-weight="400">Each step up adds an ingredient, and has to earn it against the step below.</text>
+<rect x="24" y="186" width="169" height="232" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<rect x="38" y="198" width="141" height="4" rx="2" fill="#3987e5"/>
+<circle cx="50" cy="228" r="12" fill="#3987e5"/><text x="50" y="232.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="70" y="225" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Kinetic, linear</text>
+<text x="70" y="241" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">mechanism</text>
+<text x="38" y="267" font-size="10.5" fill="#898781" text-anchor="start" font-weight="400">Adds to matter in motion</text>
+<text x="38" y="283" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">nothing</text>
+<line x1="38" y1="297.1" x2="179" y2="297.1" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<text x="38" y="315.1" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">Read strictly, nothing</text>
+<text x="38" y="330.3" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">interacts, so nothing</text>
+<text x="38" y="345.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">arises. Read loosely,</text>
+<text x="38" y="360.7" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">collisions are already</text>
+<text x="38" y="375.9" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">nonlinear and it merges</text>
+<text x="38" y="391.1" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">into family 2.</text>
+<rect x="205" y="156" width="169" height="262" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<rect x="219" y="168" width="141" height="4" rx="2" fill="#d95926"/>
+<circle cx="231" cy="198" r="12" fill="#d95926"/><text x="231" y="202.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="251" y="195" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Classical</text>
+<text x="251" y="211" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">organization</text>
+<text x="219" y="237" font-size="10.5" fill="#898781" text-anchor="start" font-weight="400">Adds to matter in motion</text>
+<text x="219" y="253" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">nonlinear, recurrent</text>
+<text x="219" y="269.1" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">organization</text>
+<line x1="219" y1="283.2" x2="360" y2="283.2" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<text x="219" y="301.2" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">The mainstream bet in</text>
+<text x="219" y="316.4" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">neuroscience. It splits</text>
+<text x="219" y="331.6" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">over whether the right</text>
+<text x="219" y="346.8" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">computation is enough or</text>
+<text x="219" y="362" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">the material matters.</text>
+<rect x="386" y="126" width="169" height="292" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<rect x="400" y="138" width="141" height="4" rx="2" fill="#199e70"/>
+<circle cx="412" cy="168" r="12" fill="#199e70"/><text x="412" y="172.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="432" y="165" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Quantum</text>
+<text x="432" y="181" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">entanglement</text>
+<text x="400" y="207" font-size="10.5" fill="#898781" text-anchor="start" font-weight="400">Adds to matter in motion</text>
+<text x="400" y="223" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">states of the whole</text>
+<text x="400" y="239.1" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">that are not built from</text>
+<text x="400" y="255.2" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">states of the parts</text>
+<line x1="400" y1="269.3" x2="541" y2="269.3" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<text x="400" y="287.3" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">As a requirement: a</text>
+<text x="400" y="302.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">claim about substrate,</text>
+<text x="400" y="317.7" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">sameness of computation,</text>
+<text x="400" y="332.9" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">or speed. As enough by</text>
+<text x="400" y="348.1" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">itself: experience</text>
+<text x="400" y="363.3" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">wherever there is</text>
+<text x="400" y="378.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">entanglement.</text>
+<rect x="567" y="96" width="169" height="322" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<rect x="581" y="108" width="141" height="4" rx="2" fill="#c98500"/>
+<circle cx="593" cy="138" r="12" fill="#c98500"/><text x="593" y="142.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="613" y="135" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Beyond</text>
+<text x="613" y="151" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">mechanism</text>
+<text x="581" y="177" font-size="10.5" fill="#898781" text-anchor="start" font-weight="400">Adds to matter in motion</text>
+<text x="581" y="193" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">something outside</text>
+<text x="581" y="209.1" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">physical dynamics</text>
+<line x1="581" y1="223.2" x2="722" y2="223.2" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<text x="581" y="241.2" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">Divides by what it adds</text>
+<text x="581" y="256.4" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">to the dynamics: a</text>
+<text x="581" y="271.6" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">force, a bias on</text>
+<text x="581" y="286.8" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">outcomes, a collapse</text>
+<text x="581" y="302" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">law, a principle, a</text>
+<text x="581" y="317.2" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">pattern, or nothing.</text>
+<line x1="161" y1="178" x2="183.95" y2="163.24" stroke="#898781" stroke-width="1.5" stroke-linecap="round"/><polygon points="189,160 182.4,160.82 185.51,165.67" fill="#898781"/>
+<line x1="342" y1="148" x2="364.95" y2="133.24" stroke="#898781" stroke-width="1.5" stroke-linecap="round"/><polygon points="370,130 363.4,130.82 366.51,135.67" fill="#898781"/>
+<line x1="523" y1="118" x2="545.95" y2="103.24" stroke="#898781" stroke-width="1.5" stroke-linecap="round"/><polygon points="551,100 544.4,100.82 547.51,105.67" fill="#898781"/>
+<line x1="24" y1="444" x2="729" y2="444" stroke="#898781" stroke-width="1.5" stroke-linecap="round"/><polygon points="736,444 729,440.64 729,447.36" fill="#898781"/>
+<text x="24" y="464" font-size="11" fill="#898781" text-anchor="start" font-weight="400">more is added to matter in motion</text>
+<text x="736" y="464" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">The idle-wheel test, at each step up: if the step below already explains</text>
+<text x="736" y="479.4" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">what a system does, the added ingredient must predict something new or</text>
+<text x="736" y="494.8" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">explain experience itself.</text>
+</svg>

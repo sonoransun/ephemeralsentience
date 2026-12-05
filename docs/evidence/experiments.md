@@ -10,6 +10,9 @@ description: "The tests, done and proposed, that could confirm or refute each fa
 
 Arguments narrow the question; experiments must settle the rest. This page asks, for each family of answer, which experiments could confirm or refute it, which have been done, and what a decisive version would look like. No experiment has yet shown a quantum or non-physical ingredient doing work in a brain, and the most discriminating experiments have not been run.
 
+> The pages before this one found hints, not demonstrations: an isotope effect seen once, a disputed MRI signal, optics in purified protein. This page asks which experiments could separate the remaining [families of answer](../question/answers.md), and what a decisive version of each would look like.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -40,6 +43,14 @@ In 80 mice given xenon with 0.50% isoflurane, half lost the righting reflex (a s
 Other isotope results point elsewhere. Calcium-43, which has spin, and calcium-40 changed sevoflurane potency identically in mice, which the authors, two of them from the xenon study, read as refuting a central role for Posner-molecule spin entanglement ([Chen et al. 2020](../appendix/references.md#chen2021)). The test was a single injection that measured neither Posner formation nor calcium levels, and the prediction tested is the authors' reading of Fisher's 2015 model, which does not make it. Lithium-6 curbed drug-induced hyperactivity in rats more than lithium-7 ([Ettenberg et al. 2020](../appendix/references.md#ettenberg2020)), but a classical route exists: at equal doses rat cortex held 1.5 times as much lithium-6, and with doses adjusted the biochemical difference vanished, "suggesting that the isotope effect occurs at the level of tissue uptake" ([Sherman et al. 1984](../appendix/references.md#sherman1984)). Whether uptake explains the behavioral result is untested.
 
 A decisive replication would be blinded and independent, measure brain xenon levels, and add isotopes matched in mass but not in spin: the two spin-bearing isotopes tested were also the two lightest, while xenon-128 and xenon-130, which have no spin and bracket xenon-129 in mass, were not tested. **Project inference.** See [Isotopes, spins and radical pairs](isotopes-and-spins.md).
+
+> **Four numbers, two readings.** The xenon result is four concentrations at which half the mice lost the righting reflex: 15% and 16% for two isotopes, 22% and 23% for the other two.
+>
+> - Sort the isotopes by nuclear spin: the two without spin sit at 15% and 16%, the two with spin at 22% and 23%. Spin divides the four cleanly.
+> - Sort them by mass: the two lightest sit at 22% and 23%, the two heaviest at 15% and 16%. Mass divides them just as cleanly, because the two isotopes with spin were also the two lightest.
+>
+> Four points cannot choose between two labels that divide them in the same way. A fifth could. Xenon-128 or xenon-130 has no spin and a mass next to that of xenon-129: if it fell with the spin-free pair, mass could not be what separates the groups, and if it fell with its neighbors in mass, spin could not be. Until such an isotope is run, in the blinded and independent repeat the paragraph above describes, the four numbers fit a spin effect and a mass effect equally well (**Project inference**, restating that paragraph case by case).
+{: .example }
 
 ## Witnessing entanglement in a living brain
 
@@ -109,6 +120,17 @@ Inflation should leave pairs of modes in an entangled but [Gaussian](../appendix
 | Levin's own criterion | Non-physical form | Whether the framework predicts what others miss | No decisive test specified |
 | Primordial Bell tests | Cosmic entanglement | Whether structure has a quantum origin | Data fit both; judged impractical |
 
+> **The table, counted.** Sort the eleven rows by what their last column says.
+>
+> - A positive hint that is unreplicated, disputed or of mixed sign: three rows (isotope swaps, the in-vivo witness, microtubule drugs and optics).
+> - Run, with a null result, an exclusion or a bound: three rows (collapse radiation searches, human observers and photons, mind-matter and new-force tests).
+> - Run once, with no winner: one row (adversarial collaborations).
+> - Proposed and not yet run: two rows (the collapse test on a quantum computer, a brain or organoid joined to a quantum processor).
+> - No decisive test specified, or judged impractical: two rows (Levin's own criterion, primordial Bell tests).
+>
+> Three, three, one, two and two make eleven, and no row records a replicated positive result for a quantum or non-physical ingredient. That is the sense in which the classical account "leads by default": its rivals have mostly not been tested hard, which is different from their having been tested and found wanting (**Project inference**).
+{: .example }
+
 ## What would change this project's assessment
 
 This site's view is that consciousness tracks integrated, differentiated, recurrent activity and that nothing yet requires entanglement or anything beyond physics. Each of these would move it. **Project inference.**
@@ -138,6 +160,40 @@ The seed question asks whether kinetic, linear dynamics can do what entanglement
 | The first adversarial collaboration challenged both theories it tested and named no winner | **Established** | [Cogitate Consortium et al. 2025](../appendix/references.md#cogitate2025) |
 | Primordial entanglement has not been observed, and a Bell test on the sky is judged impractical | **Supported** | [Green and Porto 2020](../appendix/references.md#green2020), [Martin and Vennin 2017](../appendix/references.md#martin2017) |
 | Mass-matched isotope controls and anesthesia-sensitive witnesses are the most discriminating experiments not yet done | **Project inference** | This page |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m07_chsh.py` and read the first table of its report: every local model stops at 2, the entangled singlet reaches 2.828, and the same pair with its coherence removed is back at 2.
+- In that script, give one side a single measurement direction: in `REFERENCE_SETTINGS`, change the last entry from `-PI / 4.0` to `PI / 4.0`. Predict the singlet's score before running it. It changes from −2.828 to −1.414, inside the local bound, and two self-checks fail and say why. A Bell test needs each side to choose between two different measurements; in the BIG Bell Test, people generated those choices.
+- Run `python3 models/m10_squeezed_pairs.py` and find the largest CHSH value reached with position and momentum measurements at each squeezing: 1.448, 1.910, 1.998 and, at the strongest, 2 minus 10⁻⁸. That is the obstacle to a Bell test on primordial perturbations in one table: the state is entangled, yet with these measurements it never beats the bound that every local classical model obeys.
+
+### Questions to take further
+{: .no_toc }
+
+- Which experiment on this page would move the assessment furthest if it came out positive, and which if it came out negative? Is there one whose null result would count for as much as its success?
+- None of the adversarial collaborations includes a quantum theory. What would one between a quantum theory and a classical one have to agree on in advance?
+- Suppose an isotope or drug effect on behavior were replicated. What further measurement would show that the quantum property, and not ordinary chemistry, was responsible?
+- Tests that rely on report cannot separate systems that behave identically. What kind of evidence could bear on theories that differ only in what a system is made of?
+
+### Sources to start with
+{: .no_toc }
+
+- [Li et al. 2018](../appendix/references.md#li2018): the xenon isotope study, which found the isotopes with nuclear spin less potent, with no replication reported. Read it with [Ma and Wang 2026](../appendix/references.md#ma2026), a critical review that declines to count existing isotope data as selective evidence for Posner-molecule entanglement.
+- [Donadi et al. 2021](../appendix/references.md#donadi2021): the underground search that ruled out the parameter-free collapse model. Read it with [Curceanu et al. 2026](../appendix/references.md#curceanu2026), an unreviewed preprint in which three of the experiment's authors say what was and was not ruled out.
+- [Chalmers and McQueen 2022](../appendix/references.md#chalmers2022): the precise consciousness-collapse model and its proposed test, explored by its authors without endorsement.
+- [Cogitate Consortium et al. 2025](../appendix/references.md#cogitate2025): the first adversarial collaboration between classical theories. Read it with [Naccache et al. 2025](../appendix/references.md#naccache2025), the workspace group's reply.
+- [Arias-Carrión et al. 2026](../appendix/references.md#ariascarrion2026): a review that calls the MRI observations suggestive but not definitive and lists what a real test needs.
+
+### Where this continues
+{: .no_toc }
+
+- The same list, as findings that would move the verdict in each direction: [Verdict](../synthesis/verdict.md#what-would-change-this-assessment).
+- The questions these experiments leave standing, in order of how much an answer would matter: [Open questions](../synthesis/open-questions.md).
+- Which of the unreplicated findings to watch, and what news would change each: the watch list on [Status and future evaluation](../appendix/status.md#watch-list).
+- Experiments a reader can run today: [Experiments with the toy models](../explore/lab.md).
 
 ---
 

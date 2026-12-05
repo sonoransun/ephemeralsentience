@@ -10,6 +10,9 @@ description: "Why entanglement in warm, wet matter is short-lived, why the estim
 
 In warm matter, entanglement private to a system does not stay private: interactions with the surroundings share it out, usually very fast. This page says how fast, reports the disputed estimates for brains, describes the exceptions, and sets these lifetimes beside the timescales of neurons and experience.
 
+> The last three pages found that entanglement needs an interaction to make it, that linear dynamics makes only a kind with a classical model, and that the surroundings dilute it. This page puts numbers on the dilution: how long does entanglement last in warm matter, and what is exempt?
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -67,6 +70,19 @@ Yu and Eberly studied two atoms that never interact, each losing energy to its o
 
 Concurrence measures two-qubit entanglement from 0 (none) to 1 (maximal); see [Entanglement and entangled ensembles](entanglement.md). The model also shows what renewal costs. Re-prepared every two death times, the a = 1 pair is entangled half the time with mean concurrence 0.0921; every twenty, 5% of the time with mean 0.00921 ([toy model m05](../appendix/toy-models.md#m05)). Once renewal is slower than the lifetime, average entanglement falls in inverse proportion to the renewal interval. The model assumes ideal re-preparation and says nothing about real loss rates.
 
+![Two charts. Left: the concurrence of a pair of qubits against time. It starts at 0.667, falls to exactly zero after one lifetime, stays at zero for a second lifetime, and is then re-prepared; the saw-tooth repeats three times, so the pair is entangled half the time. Right: the share of time the pair is entangled against the interval between re-preparations: 100 percent at half a lifetime and at one lifetime, 50 percent at two, 20 percent at five and 5 percent at twenty.](../assets/figures/regeneration.svg)
+*What renewal buys, as bookkeeping. A pair whose entanglement ends at a finite time is entangled for the whole of each lifetime and for none of the wait that follows, so the share of time entangled is the lifetime divided by the interval (toy model m05; ideal re-preparation assumed).*
+
+| Re-prepared every | Share of time entangled | Mean concurrence |
+|:--|--:|--:|
+| half a lifetime | 100% | 0.3086 |
+| one lifetime | 100% | 0.1842 |
+| two lifetimes | 50% | 0.0921 |
+| five lifetimes | 20% | 0.0368 |
+| twenty lifetimes | 5% | 0.00921 |
+
+Values from `series.regeneration_duty_cycle` and `series.regeneration_mean_concurrence`; "lifetime" here is the time at which the a = 1 pair's entanglement reaches zero.
+
 ## Protected degrees of freedom
 
 Weakly interacting degrees of freedom decohere slowly: two trapped ions in vacuum have stayed entangled for more than 20 seconds ([Häffner et al. 2005](../appendix/references.md#haffner2005)). The price is that a weakly coupled system also acts weakly on anything else, the tension between protection and coupling that the [ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md) has to resolve.
@@ -76,6 +92,15 @@ Weakly interacting degrees of freedom decohere slowly: two trapped ions in vacuu
 A nucleus such as a proton carries a spin, a tiny magnetic moment shielded by its electrons. In living human brain at 3 tesla, water protons keep longitudinal spin order (T1) for 1.33 s in gray matter and 0.83 s in white matter, and transverse phase coherence (T2) for about 80 to 110 ms ([Wansapura et al. 1999](../appendix/references.md#wansapura1999)). Phosphorus-31 in brain metabolites at 7 T has T1 of 1.13 to 6.79 s ([Ren et al. 2015](../appendix/references.md#ren2015)). These ensemble relaxation times show how weakly nuclear spins couple to their surroundings; they are not lifetimes of entanglement.
 
 Thermal spins in a body are not entangled to begin with. At 3 T and 310 K only about ten protons in a million are net aligned with the field ([toy model m12](../appendix/toy-models.md#m12)), and the thermal state of spins that do not interact is a product of single-spin states, so it carries no entanglement; the weak couplings between distant water molecules do not change this ([Warren 2023](../appendix/references.md#kerskenscritiques)). For the few coupled spins in a molecule, states this close to random are provably separable: "NMR experiments performed to date have not produced genuinely entangled density matrices" ([Braunstein et al. 1999](../appendix/references.md#braunstein1999)).
+
+> **Ten protons in a million.** A proton in a 3 tesla scanner can point along the field or against it, and the two states differ in energy by the Planck constant times the proton's precession frequency, 127.7 MHz:
+>
+> - energy gap: 6.626 × 10⁻³⁴ J s × 1.277 × 10⁸ per second = 8.46 × 10⁻²⁶ J;
+> - thermal energy at body temperature, 310 K: 1.381 × 10⁻²³ J/K × 310 K = 4.28 × 10⁻²¹ J;
+> - their ratio: 1.98 × 10⁻⁵.
+>
+> When the ratio is this small, the excess of spins pointing along the field is half of it: 9.9 × 10⁻⁶, about ten in a million. The other 999,990 are as likely to point one way as the other. That is the sense in which warm nuclear spins are almost perfectly random, and why magnetic resonance needs so many of them (toy model m12, keys `larmor_MHz_1H_3T`, `zeeman_ratio_1H_3T` and `polarization_1H_3T`).
+{: .example }
 
 Spin order can still last remarkably long. A [singlet state](../appendix/glossary.md#singlet-state) of two nuclei escapes their main relaxation route ([Carravetta et al. 2004](../appendix/references.md#carravetta2004)); a purpose-built pair of carbon-13 nuclei in degassed solution held singlet order for 4250 ± 130 s, about 71 minutes; dissolved oxygen cut this to 270 to 624 s ([Stevanato et al. 2015](../appendix/references.md#stevanato2015)). Neither paper claims entanglement: what survives is a thermal-size singlet-triplet imbalance, deep inside the unentangled region by the bound above (**Project inference**).
 
@@ -157,6 +182,39 @@ This does not refute the entanglement family; it says what it must show. This si
 | Electronic coherence in a warm protein lasts tens of femtoseconds, radical pairs in purified cryptochrome last about 100 ns against an estimated microsecond needed, and no biological effect has been shown to need entanglement | **Supported** | [Duan et al. 2017](../appendix/references.md#duan2017), [Cao et al. 2020](../appendix/references.md#cao2020), [Hore and Mouritsen 2016](../appendix/references.md#hore2016), [Xu et al. 2021](../appendix/references.md#xu2021) |
 | Engineered drive and dissipation can hold entanglement steady, including at room temperature | **Established** | [Kraus et al. 2008](../appendix/references.md#kraus2008), [Lin et al. 2013](../appendix/references.md#lin2013), [Shankar et al. 2013](../appendix/references.md#shankar2013), [Krauter et al. 2011](../appendix/references.md#krauter2011) |
 | If experience required entanglement in warm tissue, it would have to be continually regenerated by interacting, driven processes that the kinetic-linear regime lacks | **Project inference** | [toy model m05](../appendix/toy-models.md#m05), [Hameroff and Penrose 2014](../appendix/references.md#hameroff2014), [Cai et al. 2010](../appendix/references.md#cai2010) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m05_ephemeral_entanglement.py`. Part (b) is the sudden-death table above; part (c) is the renewal arithmetic.
+- In that script, add `10.0` to `PERIODS_OVER_DEATH_TIME` and predict the share of time entangled and the mean concurrence before you run it. Both follow from the rows on either side.
+- Run `python3 models/m12_spin_ensembles.py` and find the polarization of protons at 3 tesla. Then change `BODY_TEMPERATURE = 310.0` to `4.0`, the temperature of liquid helium. Three self-checks written for 310 K will fail, which is expected; look instead at the polarization, about eighty times larger, and at the entanglement test for two uncoupled spins, which still says none. Cooling orders such spins without entangling them.
+
+### Questions to take further
+{: .no_toc }
+
+- The two published estimates for microtubules differ by eight or nine orders of magnitude and neither is a measurement. What would the first measurement have to control for to be believed by both sides?
+- Nuclear spins last because they barely couple to anything. Is there any degree of freedom for which protection and coupling to neurons are not in tension, and what would make it special?
+- The four senses of "ephemeral" are logically independent. Which pair would be the easiest to connect by experiment, and which the hardest?
+
+### Sources to start with
+{: .no_toc }
+
+- [Schlosshauer 2019](../appendix/references.md#schlosshauer2019): a review of decoherence, including what it does not explain.
+- [Tegmark 2000](../appendix/references.md#tegmark2000) with [Hagan et al. 2002](../appendix/references.md#hagan2002): the estimate that started the dispute over brains and the proponents' recalculation, best read as a pair.
+- [Yu and Eberly 2004](../appendix/references.md#yu2004): entanglement ending at a finite time while each atom's coherence decays smoothly.
+- [Krauter et al. 2011](../appendix/references.md#krauter2011) with [Kraus et al. 2008](../appendix/references.md#kraus2008): entanglement held steady by engineered dissipation at room temperature, and the theory showing that dissipation can be designed to do it.
+- [Stevanato et al. 2015](../appendix/references.md#stevanato2015): nuclear singlet order lasting over an hour in a liquid, with no claim of entanglement.
+
+### Where this continues
+{: .no_toc }
+
+- What is established about quantum effects in warm biology: [Quantum effects in living matter](../evidence/quantum-biology.md).
+- The measurements offered for microtubules: [Coherence in neuronal microtubules](../evidence/microtubules.md).
+- Nuclear spins in tissue, and the parahydrogen case: [MRI, PET and nuclear spins](../evidence/imaging.md).
+- These lifetimes turned into six requirements: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md).
 
 ---
 

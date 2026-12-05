@@ -10,6 +10,9 @@ description: "Names the four families of answer to the seed question, shows how 
 
 Answers to the seed question sort into four families by what they say must be added to matter in motion for there to be experience: nothing, classical organization, quantum entanglement, or something beyond physical mechanism. This page states each family as its proponents would, shows how their theses constrain one another, and introduces the site's "idle wheel" test.
 
+> The [ladder of regimes](regimes.md) says what each kind of dynamics adds. This page turns the rungs into positions that people hold, and asks of each position what it commits its holder to.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -37,6 +40,9 @@ Rungs are the lowest steps each thesis needs on the [ladder of dynamical regimes
 | 3. Quantum entanglement | Entanglement sufficiency | Entanglement of a suitable kind is enough for some experience | 1 if any kind counts, else 4 |
 | 4. Beyond mechanism | Beyond-mechanism thesis | Some ingredient outside physical dynamics is required | 5 for a collapse law; otherwise 6, or none for views that add no dynamics |
 
+![Four cards rising like steps from left to right. Family 1, kinetic, linear mechanism, adds nothing to matter in motion: read strictly, nothing interacts, so nothing arises; read loosely, collisions are already nonlinear and it merges into family 2. Family 2, classical organization, adds nonlinear, recurrent organization: the mainstream bet in neuroscience, split over whether the right computation is enough or the material matters. Family 3, quantum entanglement, adds states of the whole that are not built from states of the parts: as a requirement it is a claim about substrate, sameness of computation or speed; as enough by itself it implies experience wherever there is entanglement. Family 4, beyond mechanism, adds something outside physical dynamics and divides by what it adds. An arrow at each step marks the idle-wheel test.](../assets/figures/four-families.svg)
+*The four families as steps, each adding something to the one below. The arrows mark the test introduced later on this page: an added ingredient has to earn its place against the step beneath it.*
+
 ## Family 1: kinetic, linear mechanism
 
 At its strongest this is a thesis of economy: a mind is matter in motion, and nothing needs adding. In the strict sense ([Reading the seed question](readings.md)), each part's energy depends on that part alone, so nothing [interacts](../appendix/glossary.md#interaction). Such dynamics carry what is already there and create no correlation, computation or entanglement between those parts (**Established**, [proved in the Physics part](../physics/kinetic-and-linear.md)). Linear coupling, where effects simply add, yields only weighted sums of its inputs, and no weighted sum of four fair bits predicts their parity (whether the number of ones is odd). The best linear predictor, the constant 0.5, explains 0% of the variance [toy model m09](../appendix/toy-models.md#m09).
@@ -58,6 +64,16 @@ The case starts from the unity of experience. A classical system's state is a li
 ### Entanglement necessity
 
 A quantum computer's special properties "do not include the computation of non-recursive functions" [Deutsch 1985](../appendix/references.md#deutsch1985). With rational or algebraic amplitudes (the standard restriction), whatever it solves efficiently an ordinary computer can also solve, given enough time; only an idealized machine with arbitrary complex amplitudes escapes that bound [Adleman et al. 1997](../appendix/references.md#adleman1997). For such amplitudes this is **Established**.
+
+> **Why requiring entanglement cannot be a claim about computation.** Four steps, the first three from the sources above and the conclusion this site's (**Project inference**).
+>
+> 1. Suppose computational functionalism: any system that runs the right computation is conscious, whatever it is made of.
+> 2. With amplitudes restricted in the standard way, whatever a quantum computer computes, a classical computer can compute, given enough time.
+> 3. So if some entangled system were conscious because of the computation it runs, a classical machine running that computation would be conscious too, with no entanglement among its relevant parts.
+> 4. Entanglement necessity says no such machine is conscious. Steps 1 and 4 cannot both stand.
+>
+> A defender of necessity therefore has three ways out: deny step 1, so that the material matters and not only the computation; deny that the classical run is the same computation; or keep the computation and make the requirement one of speed.
+{: .example }
 
 So if the right computation sufficed for consciousness, a classical computer running it would be conscious too, and entanglement would not be necessary. Necessity must therefore reject computational functionalism, becoming a claim about substrate; define the right algorithm so only quantum hardware can run it; or retreat to a claim about speed. That retreat is insecure: no quantum speed-up over classical probabilistic computers has been proved outside idealized "oracle" settings [Bernstein and Vazirani 1997](../appendix/references.md#bernstein1997). This consequence is **Project inference**, developed on [Function or substrate](../consciousness/function-or-substrate.md).
 
@@ -130,6 +146,39 @@ Entanglement is two theses. Necessity becomes a claim about substrate, about wha
 | Whether behavior can test causal-structure theories is disputed | **Contested** | [Doerig et al. 2019](../appendix/references.md#doerig2019); [Kleiner 2020](../appendix/references.md#kleiner2020); [Usher 2021](../appendix/references.md#usher2021) |
 | Views beyond mechanism that add no local dynamics are consistent with physics and predict little | **Supported** | [Chalmers 1995](../appendix/references.md#chalmers1995); [Carroll 2021](../appendix/references.md#carroll2021) |
 | An added ingredient must predict something new or explain experience itself | **Project inference** | [Kim 2005](../appendix/references.md#kim2005); [Wolchover 2026](../appendix/references.md#wolchover2026) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Family 1's limit in numbers: `python3 models/m09_unfolding.py` reports that the best linear predictor of the parity of four bits is the constant one half, which explains none of the variance.
+- The idle-wheel test applied to loops: the same model unfolds a network of 4 units with a loop into 41 units without one, and checks that the two agree on all 1,024 input sequences.
+- The Gaussian caveat on sufficiency: `python3 models/m10_squeezed_pairs.py` prints the entanglement test on which classical points score 0.2712 and the quantum state 0.2707.
+
+### Questions to take further
+{: .no_toc }
+
+- The idle-wheel test asks an added ingredient to predict something new or to explain experience itself. Does family 2 pass it against family 1 by the same standard it applies to families 3 and 4?
+- A defender of entanglement sufficiency may accept experience in every chemical bond as a form of panpsychism. What, on that view, would make a brain different from a bond, and is the answer still about entanglement?
+- Which family would the evidence in the last table most easily move you out of, and which finding would it take?
+
+### Sources to start with
+{: .no_toc }
+
+- [Chalmers 1995](../appendix/references.md#chalmers1995): the statement of the hard problem, the starting point of family 4.
+- [Butlin et al. 2023](../appendix/references.md#butlin2023) with [Seth 2025](../appendix/references.md#seth2025): family 2's two wings, computational functionalism as a working hypothesis and the case that consciousness depends on being alive.
+- [Deutsch 1985](../appendix/references.md#deutsch1985): the universal quantum computer, and the statement that it computes no function a classical machine cannot.
+- [Kim 2005](../appendix/references.md#kim2005) with [Bennett 2003](../appendix/references.md#bennett2003): the exclusion argument behind the idle-wheel test, and a compatibilist reply to it.
+- [Doerig et al. 2019](../appendix/references.md#doerig2019) with [Kleiner 2020](../appendix/references.md#kleiner2020): the unfolding argument against causal-structure theories, and a reply.
+
+### Where this continues
+{: .no_toc }
+
+- The argument for family 3, premise by premise: [The unity argument for entanglement](../consciousness/unity-argument.md).
+- Function against substrate, where the three exits are worked out: [Function or substrate](../consciousness/function-or-substrate.md).
+- Family 4 by what each view adds: [Beyond mechanism](../beyond/index.md).
+- Where each family stands after the evidence: the [Verdict](../synthesis/verdict.md).
 
 ---
 

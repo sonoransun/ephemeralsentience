@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 356" width="760" height="356" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="fig-title">The brain's echo stayed complex only where dreams were later reported</title>
+<desc id="fig-desc">Dumbbell chart of the perturbational complexity index for three anesthetics, awake and under the drug: propofol, 0.50 awake and 0.24 under the drug, after which all six volunteers reported no experience or no recall; xenon, 0.47 awake and 0.17 under the drug, after which all six volunteers reported no experience or no recall; ketamine, 0.48 awake and 0.44 under the drug, after which all six volunteers reported long, vivid dreams. A later benchmark set a cutoff at 0.31.</desc>
+<rect x="0.5" y="0.5" width="759" height="355" rx="8" fill="#1a1a19" stroke="#313130"/>
+<text x="24" y="32" font-size="15" fill="#f0efec" text-anchor="start" font-weight="600">The brain's echo stayed complex only where dreams were later reported</text>
+<text x="24" y="52" font-size="12" fill="#c3c2b7" text-anchor="start" font-weight="400">Perturbational complexity index before and under three anesthetics, six volunteers each (Sarasso et al. 2015).</text>
+<line x1="148" y1="100" x2="166" y2="100" stroke="#b7d3f6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="157" cy="100" r="3.5" fill="#b7d3f6" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="172" y="104" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">awake</text>
+<line x1="226.2" y1="100" x2="244.2" y2="100" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="235.2" cy="100" r="3.5" fill="#2a78d6" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="250.2" y="104" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">under the drug, unresponsive</text>
+<text x="548" y="104" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">Reported on waking (6 of 6)</text>
+<line x1="148" y1="126" x2="148" y2="276" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<line x1="148" y1="276" x2="148" y2="280" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="148" y="294" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="210" y1="126" x2="210" y2="276" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<line x1="210" y1="276" x2="210" y2="280" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="210" y="294" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0.1</text>
+<line x1="272" y1="126" x2="272" y2="276" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<line x1="272" y1="276" x2="272" y2="280" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="272" y="294" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="334" y1="126" x2="334" y2="276" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<line x1="334" y1="276" x2="334" y2="280" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="334" y="294" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0.3</text>
+<line x1="396" y1="126" x2="396" y2="276" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<line x1="396" y1="276" x2="396" y2="280" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="396" y="294" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0.4</text>
+<line x1="458" y1="126" x2="458" y2="276" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<line x1="458" y1="276" x2="458" y2="280" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="458" y="294" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0.5</text>
+<line x1="520" y1="126" x2="520" y2="276" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<line x1="520" y1="276" x2="520" y2="280" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="520" y="294" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0.6</text>
+<line x1="148" y1="276" x2="520" y2="276" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="340.2" y1="126" x2="340.2" y2="276" stroke="#898781" stroke-width="1" stroke-linecap="butt"/>
+<text x="340.2" y="314" font-size="11" fill="#c3c2b7" text-anchor="middle" font-weight="400">0.31: cutoff set by a later benchmark</text>
+<text x="24" y="159" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">Propofol</text>
+<line x1="296.8" y1="155" x2="458" y2="155" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"><title>Propofol: 0.50 awake, 0.24 under the drug</title></line>
+<circle cx="458" cy="155" r="5" fill="#b7d3f6" stroke="#1a1a19" stroke-width="2"><title>Propofol awake: 0.50</title></circle>
+<circle cx="296.8" cy="155" r="5" fill="#2a78d6" stroke="#1a1a19" stroke-width="2"><title>Propofol: 0.24</title></circle>
+<text x="469" y="146" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">0.50</text>
+<text x="285.8" y="146" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">0.24</text>
+<text x="548" y="159" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">no experience or no recall</text>
+<text x="24" y="205" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">Xenon</text>
+<line x1="253.4" y1="201" x2="439.4" y2="201" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"><title>Xenon: 0.47 awake, 0.17 under the drug</title></line>
+<circle cx="439.4" cy="201" r="5" fill="#b7d3f6" stroke="#1a1a19" stroke-width="2"><title>Xenon awake: 0.47</title></circle>
+<circle cx="253.4" cy="201" r="5" fill="#2a78d6" stroke="#1a1a19" stroke-width="2"><title>Xenon: 0.17</title></circle>
+<text x="450.4" y="192" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">0.47</text>
+<text x="242.4" y="192" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">0.17</text>
+<text x="548" y="205" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">no experience or no recall</text>
+<text x="24" y="251" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">Ketamine</text>
+<line x1="420.8" y1="247" x2="445.6" y2="247" stroke="#2a78d6" stroke-width="2" stroke-linecap="round"><title>Ketamine: 0.48 awake, 0.44 under the drug</title></line>
+<circle cx="445.6" cy="247" r="5" fill="#b7d3f6" stroke="#1a1a19" stroke-width="2"><title>Ketamine awake: 0.48</title></circle>
+<circle cx="420.8" cy="247" r="5" fill="#2a78d6" stroke="#1a1a19" stroke-width="2"><title>Ketamine: 0.44</title></circle>
+<text x="456.6" y="238" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">0.48</text>
+<text x="409.8" y="238" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">0.44</text>
+<text x="548" y="251" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">long, vivid dreams</text>
+<text x="334" y="334" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">perturbational complexity index (0 to 1)</text>
+</svg>

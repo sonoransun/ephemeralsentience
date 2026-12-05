@@ -10,6 +10,9 @@ description: "Free motion creates no correlations, and finite linear systems com
 
 This page answers the classical half of the seed question. Read strictly, "kinetic and linear only" describes matter that moves without interacting; read broadly, it also allows interaction whose effects add in proportion to causes. Free motion only carries what is already there. Linear coupling can also mix and correlate, but a system that is linear in its own, finitely many variables cannot compute beyond weighted sums, store a bit in two stable states, sustain a rhythm of its own or organize itself. Motion is not the limit, since idealized colliding balls can compute anything a computer can. Linearity is.
 
+> [The question](../question/index.md) ended with two rungs set against three kinds of "more". This page tests the two rungs on classical ground: what can a system do when nothing in it interacts, and what changes when its parts are coupled but their effects only add?
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -47,9 +50,30 @@ A linearly coupled system comes apart into independent pieces: "a linear system 
 
 **No exclusive-or.** Exclusive-or (XOR) outputs 1 when exactly one of two inputs is 1. Of the 16 functions of two binary inputs, XOR and its complement are the only two that are not linear threshold functions, meaning a weighted sum of the inputs compared with a threshold ([Minsky and Papert 1969](../appendix/references.md#minsky1969)). Their perceptron, allowed features that combine two inputs, does compute XOR; the limit is on weighted sums of raw inputs. In m06 the best affine fit to XOR (a linear map plus a constant) is the constant 1/2, and the best of 4,913 threshold units gets 3 of 4 cases right. For networks, the one activation that fails to give universal approximation in every setting, shallow or deep, is the affine one ([Leshno et al. 1993](../appendix/references.md#leshno1993); [Kidger and Lyons 2020](../appendix/references.md#kidger2020)).
 
+> **Why no weighted sum computes exclusive-or.** Suppose a unit answers 1 when w₁a + w₂b reaches a threshold θ, and 0 otherwise. Exclusive-or asks four things of it:
+>
+> - inputs 0, 0 must give 0, so θ is greater than 0;
+> - inputs 1, 0 must give 1, so w₁ is at least θ;
+> - inputs 0, 1 must give 1, so w₂ is at least θ;
+> - inputs 1, 1 must give 0, so w₁ + w₂ is less than θ.
+>
+> Add the two middle lines: w₁ + w₂ is at least 2θ, which is more than θ because θ is positive. That contradicts the last line, so no choice of weights and threshold works. The trouble is the fourth case: a sum can only say that two inputs together count for more than one, and exclusive-or needs them to count for less. The result is Minsky and Papert's and **Established**; this four-line version is this site's.
+{: .example }
+
 **No choice between stable states.** A linear system has one isolated resting point or a whole line or plane of them, never two isolated ones ([Strogatz 2015](../appendix/references.md#strogatz2015)): "A linear model, however detailed, cannot capture multiple fixed points" ([Brunton et al. 2022](../appendix/references.md#brunton2022)). A line of resting points can hold a value, but any disturbance along the line persists, so it cannot keep one of two distinct states. In m06, a linear system with friction ends in the same state from every start; one added cubic term gives two end states, −1 and +1, a one-bit memory.
 
 **No self-sustained rhythm, no chaos.** "Limit cycles are inherently nonlinear phenomena; they can't occur in linear systems" ([Strogatz 2015](../appendix/references.md#strogatz2015)). In m06 the van der Pol oscillator, a nonlinear circuit model, settles at amplitude 2.009 from starts 40 times apart, while every linear oscillator keeps the 40 to 1 ratio of its starts. Chaos likewise needs nonlinearity.
+
+![Four line charts in two rows. Top row, a state against time from six starting values between −2 and 2: in the linear system with friction every start decays to 0; with one cubic term added the negative starts end at −1 and the positive starts at +1. Bottom row, an oscillation against time from starts of 0.1 and 4: the linear oscillator keeps amplitudes 0.1 and 4, forty to one; the van der Pol oscillator settles at amplitude 2.009 from both.](../assets/figures/linear-limits.svg)
+*Two of the four limits, as m06 computes them. A linear system forgets where it started or remembers it exactly, but cannot settle into one of two states; and its oscillation has whatever size it was given, where a nonlinear oscillator finds its own (toy model m06).*
+
+| Quantity | Value | Model key |
+|:--|--:|:--|
+| End states reached from six starts, linear with friction | 1 (all at 0) | `memory_end_states_linear_loss` |
+| End states reached with one cubic term added | 2 (at −1 and +1) | `memory_end_states_bistable` |
+| Linear oscillator, final amplitudes from starts 0.1 and 4 | 0.1000 and 4.000 | `rhythm_final_amplitudes` |
+| Van der Pol oscillator, final amplitudes from the same starts | 2.009 and 2.009 | `rhythm_final_amplitudes` |
+| Van der Pol amplitude at the end of the run | 2.0086 | `vdp_limit_cycle_amplitude` |
 
 "Finitely many" matters. Siegelmann and Sontag report Wolpert's machines "with just linear activation functions" at least as powerful as any Turing machine, provided the number of units may "be allowed to be infinite" ([Siegelmann and Sontag 1995](../appendix/references.md#siegelmann1995)).
 
@@ -107,6 +131,20 @@ Period doubling yields a pattern shared by different nonlinear systems and absen
 
 In [toy model m08](../appendix/toy-models.md#m08) the logistic map gives δ = 4.669201 at the tenth doubling, against the literature value 4.669202, and a sine map, which doubles at quite different parameter values, gives 4.669199. The linear map x → r x, over 601 values of r, has no attracting cycle longer than period 1. Convection in mercury gave 4.4 ± 0.1 from three doublings ([Libchaber et al. 1982](../appendix/references.md#libchaber1982)).
 
+![Two charts. Left: the long-run values of the logistic map against its parameter r from 2.8 to 3.7. One value below r = 3, then two, four and eight, the doublings crowding together until the cascade ends at r = 3.570, beyond which the values fill bands. Right: the ratio of successive gaps between doublings, for doubling numbers 2 to 10, in the logistic map and in a sine map. Both converge on Feigenbaum's constant, 4.6692.](../assets/figures/period-doubling.svg)
+*The cascade, and the number hidden in it. The left panel is the logistic map itself; the right panel shows two maps with different formulas closing on the same ratio (toy model m08). A linear map has no left panel to draw: its long-run value is zero, infinity or wherever it started.*
+
+| Doubling n | Logistic map: parameter | Logistic map: ratio | Sine map: ratio |
+|--:|--:|--:|--:|
+| 2 | 3.498562 | 4.7089 | 4.0457 |
+| 3 | 3.554641 | 4.6808 | 4.5559 |
+| 4 | 3.566667 | 4.6630 | 4.6452 |
+| 6 | 3.569795 | 4.66895 | 4.66811 |
+| 8 | 3.569939 | 4.669191 | 4.669151 |
+| 10 | 3.569945 | 4.669201 | 4.669199 |
+
+The parameter is the value of r at which the cycle of period 2ⁿ is most stable; the ratio compares the last two gaps between such values. The cascade ends at r = 3.569946 (`logistic_cascade_end`). Values from `series.logistic_R`, `series.logistic_delta` and `series.sine_delta`.
+
 Levin offers the logistic map and Feigenbaum's constant as mathematical facts that, he argues, do not depend on physics ([Levin 2026](../appendix/references.md#levin2026)), a claim weighed on [Patterns from beyond the physical](../beyond/platonic-ingression.md); universality as an account of one pattern in many substrates is taken up in [Function or substrate](../consciousness/function-or-substrate.md). **Project inference:** whatever its metaphysical status, this substrate-independent pattern exists only for nonlinear dynamics.
 
 ## Where this leaves the question
@@ -127,6 +165,40 @@ In its broader form, that matter in motion is enough, the thesis survives this p
 | In the strictly linear thermodynamic regime steady states are automatically stable, so dissipative structures need conditions beyond it | **Established** | [Prigogine 1978](../appendix/references.md#prigogine1978); on the theorem's limited scope, [Jaynes 1980](../appendix/references.md#jaynes1980), [Landauer 1975](../appendix/references.md#landauer1975) |
 | Neurons respond through thresholds and regenerative events, and nonlinearity alone does not ensure integration | **Established** | [Hodgkin and Huxley 1952](../appendix/references.md#hodgkin1952), [Schiller et al. 2000](../appendix/references.md#schiller2000), [Rosanova et al. 2018](../appendix/references.md#rosanova2018) |
 | Period-doubling universality belongs to a class of nonlinear maps, and linear maps show no cascade | **Established** | [Feigenbaum 1978](../appendix/references.md#feigenbaum1978), [Collet et al. 1980](../appendix/references.md#collet1980), [toy model m08](../appendix/toy-models.md#m08) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m06_linear_limits.py`. Its report has four parts, (a) depth, (b) exclusive-or, (c) memory and (d) rhythm, one for each limit in [What linear systems cannot do](#what-linear-systems-cannot-do). Read each part against the paragraph it illustrates.
+- In that script, change `RHYTHM_STARTS = [0.1, 4.0]` to `[0.5, 3.0]` and predict the last check before you run it. The linear oscillators should end six-fold apart, as they began; the van der Pol oscillator should still end at 2.009 from both.
+- Add `0.0` to `MEMORY_STARTS` and run it again. One self-check now fails, and the report says why: a start placed exactly between the two end states stays there, on a point that the smallest disturbance would tip either way. That balance point is what a linear system cannot have alongside two stable ones.
+- Run `python3 models/m08_feigenbaum.py` and compare its tables (a) and (b). The two maps double at quite different parameter values, yet the last column of ratios converges on the same number.
+
+### Questions to take further
+{: .no_toc }
+
+- The billiard-ball computer is kinetic and universal, and its errors double at every collision. Is there a way to have the logic without the fragility, or do the two come from the same place?
+- A code can hide a nonlinearity: the four-slot code in [Linear at one level, nonlinear at another](#linear-at-one-level-nonlinear-at-another) makes exclusive-or a weighted sum. What, then, makes one set of variables a system's own? The question returns, for quantum states, on [When entanglement has a classical model](linear-equivalence.md), and for subjects on [Function or substrate](../consciousness/function-or-substrate.md).
+- The page ends by noting that nonlinearity is not enough: a cortex that falls silent after each input is as nonlinear as one that does not. What would have to be added to nonlinearity to make a sufficient condition, and which theory on [What each theory requires](../consciousness/theories.md) names it?
+
+### Sources to start with
+{: .no_toc }
+
+- [Strogatz 2015](../appendix/references.md#strogatz2015): the textbook behind this page's account of fixed points, limit cycles and chaos, and the source of "a linear system is precisely equal to the sum of its parts".
+- [Fredkin and Toffoli 1982](../appendix/references.md#fredkin1982) with [Bennett 1982](../appendix/references.md#bennett1982): the billiard-ball computer and the estimate of how fast its errors grow. Read together they show computation by motion alone, and its price.
+- [Minsky and Papert 1969](../appendix/references.md#minsky1969): the classic analysis of what weighted sums with a threshold can and cannot compute.
+- [Brunton et al. 2022](../appendix/references.md#brunton2022): a modern review of Koopman's idea that nonlinear dynamics becomes linear in infinitely many variables, and of what that costs.
+- [Feigenbaum 1978](../appendix/references.md#feigenbaum1978): the paper that found one constant in many maps.
+
+### Where this continues
+{: .no_toc }
+
+- The quantum counterpart of each limit: [Interactions create, kinetics carries, environments dilute](create-carry-dilute.md) and [When entanglement has a classical model](linear-equivalence.md).
+- What self-organization needs beyond the linear regime: [Self-organization to realization](../beyond/self-organization.md).
+- Feigenbaum's constant as an argument about patterns beyond physics: [Patterns from beyond the physical](../beyond/platonic-ingression.md).
+- More to run: [Experiments with the toy models](../explore/lab.md).
 
 ---
 

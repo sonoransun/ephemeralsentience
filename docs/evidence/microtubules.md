@@ -10,6 +10,9 @@ description: "What has been measured in microtubules, how it bears on Orch OR, a
 
 Microtubules are protein tubes that shape neurons and carry cargo along them. Orch OR, the best-known quantum theory of consciousness, makes them the site of superpositions whose collapse is experience. What has been measured is an ultraviolet excitation that migrates a few nanometers in purified protein, a modestly brighter ultraviolet glow, electrical resonances reported by one laboratory, and small, conflicting effects of microtubule drugs on anesthesia. None of these measures a coherence time or entanglement, and the optical effects lie many orders of magnitude from a conscious moment in a living brain.
 
+> [The brain under anesthesia](anesthesia-brain.md) found that nothing at the whole-brain level looks for quantum states. The best-known proposal for where to look is [Orch OR](../consciousness/quantum-mind.md), and it points at microtubules. This page asks what has been measured there.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -36,6 +39,15 @@ A [microtubule](../appendix/glossary.md#microtubule) is a hollow cylinder built 
 $$ \tau \approx \frac{\hbar}{E_G} $$
 
 where E_G is the gravitational self-energy of the difference between the superposed mass distributions. For τ = 25 ms, the period of a 40 Hz brain rhythm, the 2014 review needs about 2 × 10¹⁰ tubulins in superposition, or about 20,000 neurons if 0.1 percent of their tubulins take part. Entanglement across microtubules and neurons binds the content, while entanglement with the environment must be avoided. So Orch OR does not say that entanglement suffices: its conscious event is a collapse beyond ordinary quantum mechanics, rung 5 on this site's [ladder of regimes](../question/regimes.md). In 2014 its authors listed correlations between microtubules in different neurons as "As yet untested" ([Hameroff and Penrose 2014](../appendix/references.md#hameroff2014)).
+
+> **What "0.1 percent of their tubulins" implies.** The two figures in the paragraph above fix a third.
+>
+> - The estimate needs about 2 × 10¹⁰ tubulins in one superposition, spread over about 20,000 neurons.
+> - Divide: 2 × 10¹⁰ ÷ 20,000 = 10⁶, a million tubulins from each neuron.
+> - If that million is 0.1 percent of a neuron's tubulins, each neuron is being taken to hold 10⁶ ÷ 0.001 = 10⁹ of them, a billion.
+>
+> So the theory asks for one quantum state shared by a million protein molecules in each of twenty thousand cells, lasting 25 ms. That is the scale against which the measurements below, made on nanometers of purified protein, have to be read. The arithmetic is this site's, on the review's figures.
+{: .example }
 
 The collapse has critics too: from underground radiation searches, Derakhshani, Diósi and colleagues call Orch OR built on the simplest gravity-related collapse "highly implausible" ([Derakhshani et al. 2022](../appendix/references.md#derakhshani2022)), and McQueen replies that the refuted variant "was never advocated by anyone" ([McQueen 2023](../appendix/references.md#mcqueen2023)). These tests are on [Quantum theories of mind](../consciousness/quantum-mind.md).
 
@@ -75,6 +87,15 @@ The paper itself does not claim coherence. Its authors leave the mechanism open,
 
 Enhancement factors in the thousands and lifetimes from "hundreds of femtoseconds" to "tens of seconds" are modeled. The authors warn that "caution must be exerted as these QY measurements need to be complemented by lifetime measurements", yet their abstract says the predicted enhancement "is confirmed by our experiments", and a later paper calls it an "experimental confirmation" ([Patwa et al. 2024](../appendix/references.md#patwa2024)). In their model, disorder cuts the centriole enhancement from about 3600 to about 20 while leaving the yield almost unchanged ([Babcock et al. 2024](../appendix/references.md#babcock2024)). **Project inference:** the yield cannot tell strong collective emission from weak.
 
+> **A brighter glow, in numbers.** What was measured is a yield, and the comparison is a ratio of two yields.
+>
+> - At 280 nm, microtubules gave 17.6% and free tryptophan 12.4%: 17.6 ÷ 12.4 ≈ 1.4, the "modest ∼1.4-fold" quoted above.
+> - Across the scattering correction, 15.7 to 19.5%, the same ratio runs from about 1.3 to about 1.6.
+> - At 295 nm the yields are 14.7% and 11.4%: 14.7 ÷ 11.4 ≈ 1.3.
+>
+> The enhancement factors in the thousands are modeled, not measured, and in the same model disorder cuts one of them from about 3600 to about 20 while the yield hardly moves. A ratio near 1.4 is therefore no guide to which of those cases is the real one, which is the inference just above, and the authors themselves ask for lifetime measurements. The ratios are this site's arithmetic on the paper's values.
+{: .example }
+
 With weak excitation, collective emission is reproduced by classical coupled dipoles: a 2023 review says the atoms "could be treated as classical dipoles", "such that actually the whole problem is purely classical" ([Guerin 2023](../appendix/references.md#guerin2023)). The shared excitation can still be entangled: after single-photon absorption, entanglement of 16 million atoms was certified with a witness that also needed the non-classical statistics of the emitted light ([Fröwis et al. 2017](../appendix/references.md#frowis2017)). Collective emission alone does not reveal it: in laser-driven ensembles, collective-spin measurements detect entanglement only when the superradiant fraction is below 1/N ([Piovella and Olivares 2023](../appendix/references.md#piovella2023)). Babcock and colleagues make no entanglement claim. **Project inference:** their steady-state yield is an observable that coupled classical oscillators reproduce, a rung 1 phenomenon (see [When entanglement has a classical model](../physics/linear-equivalence.md)), and not evidence of entanglement. In a 2026 model, superradiant states shed correlations to the environment fastest ([Gassab et al. 2026](../appendix/references.md#gassab2026)).
 
 ## Resonance, conductance and terahertz claims
@@ -106,6 +127,9 @@ Tegmark estimated that a kink-like excitation of about a thousand charges in a m
 The feasibility critics target the qubit. Reimers and colleagues found the coherent vibrational condensates the scheme relied on "inaccessible in a biological environment" ([Reimers et al. 2009](../appendix/references.md#reimers2009)); McKemmish and colleagues found that tubulins "do not possess essential properties required for the Orch OR proposal, as originally proposed, to hold" ([McKemmish et al. 2009](../appendix/references.md#mckemmish2009)). Salari and colleagues dispute the condensate analysis ([Salari et al. 2011](../appendix/references.md#salari2011)). After the qubit was revised, the critics replied that observed decoherence for electronic motion is "usually in the range of 10 fs to 30 ps" ([Reimers et al. 2014](../appendix/references.md#reimers2014)), and Hameroff and Penrose answered under the title that Orch OR "is scientifically justified" ([Hameroff and Penrose 2014](../appendix/references.md#hameroff2014b)). Baars and Edelman note that neurons in brain regions that do not support conscious contents "contain large numbers of microtubules"; Hameroff published a reply ([Baars and Edelman 2012](../appendix/references.md#baars2012)).
 
 ## The gap between the measurements and a conscious moment
+
+![Range chart on a logarithmic time axis from 10⁻¹⁶ seconds to 1 second. Modeled tubulin dipole oscillations, 1.4 to 2.1 femtoseconds per cycle. Electronic decoherence observed in molecules, 10 femtoseconds to 30 picoseconds. Microtubule kink decoherence calculated by Tegmark, about 10⁻¹³ seconds. Tryptophan fluorescence in the migration experiment, nanoseconds. Decoherence with Orch OR inputs calculated by proponents, 10⁻⁵ to 10⁻⁴ seconds. One Orch OR conscious event, 25 milliseconds. A bracket marks the gap between the proponents' longest calculated time and the 25 millisecond event: a factor of 250.](../assets/figures/microtubule-gap.svg)
+*The table below on a logarithmic scale. Every measured, modeled or calculated time lies to the left of the event the theory needs; the fluorescence row, given in the table only as "nanoseconds", is drawn at one nanosecond.*
 
 | Quantity | Time | Basis | Source |
 |:--|:--|:--|:--|
@@ -150,6 +174,39 @@ The seed question asks whether kinetic, linear dynamics could do what entangleme
 | Microtubule-active drugs change anesthetic sensitivity in animals, in opposite directions with different drugs and in different laboratories, and no such study measures a quantum state. | **Supported** | [Khan et al. 2024](../appendix/references.md#khan2024), [Li et al. 2025](../appendix/references.md#li2025), [Huang et al. 2026](../appendix/references.md#huang2026) |
 | Calculated decoherence times for microtubules run from about 10⁻¹³ s (critic) to 10⁻⁵ to 10⁻⁴ s (proponents), none is measured, and the proponents' figure is 250 to 2,500 times shorter than a 25 ms Orch OR event. | **Contested**; the comparison is **Project inference** | [Tegmark 2000](../appendix/references.md#tegmark2000), [Hagan et al. 2002](../appendix/references.md#hagan2002), [Hameroff and Penrose 2014](../appendix/references.md#hameroff2014) |
 | No experiment bridges the nanosecond optics of purified protein and a conscious moment in a living brain. | **Project inference** | This page's timescale table |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m11_monogamy_dilution.py` and read part (a) of its report. Its W state is the ideal case this page mentions: one excitation shared evenly among three two-level systems, with every pair entangled (concurrence 0.6667). The model has no surroundings and no emitted light, so it shows what such a shared excitation is, not whether tubulin holds one.
+- Run `python3 models/m05_ephemeral_entanglement.py` and read part (b). For some starting states the entanglement between two qubits reaches exactly zero at a finite time while each qubit's own coherence is still decaying smoothly. It shows why a coherence time, the second grade of evidence above, would still not be a measurement of entanglement, the third.
+
+### Questions to take further
+{: .no_toc }
+
+- The energy-migration result is evidence of the first grade: an effect that incoherent theory does not explain. What measurement would raise it to the second grade, and what would the answer have to be for the gap in the last table to narrow?
+- If weakly excited collective emission is reproduced by classical coupled dipoles, what would have to be measured in the emitted light to tell a shared, entangled excitation in tubulin from the classical case?
+- Microtubule drugs shift anesthetic sensitivity in opposite directions in different laboratories. What result would bear on a quantum state in microtubules, as distinct from their ordinary work as tracks, supports and signaling platforms?
+- Proponents answer the gap in time with a gap in scale: far briefer events in far more tubulins. Which of the two gaps is the easier to test, and with what?
+
+### Sources to start with
+{: .no_toc }
+
+- [Hameroff and Penrose 2014](../appendix/references.md#hameroff2014): the theory's own review, and the source of the Orch OR figures used on this page. Read it with [Reimers et al. 2014](../appendix/references.md#reimers2014), the critics' reply in the same journal issue.
+- [Kalra et al. 2023](../appendix/references.md#kalra2023): the energy-migration experiment, whose authors leave the mechanism open. Read it with [Rourk 2026](../appendix/references.md#rourk2026), a published critique of what the result can show about living cells.
+- [Babcock et al. 2024](../appendix/references.md#babcock2024): the fluorescence-yield measurement reported as superradiance. Read it with [Guerin 2023](../appendix/references.md#guerin2023), the review this page cites for treating weakly excited emitters as classical dipoles.
+- [Tegmark 2000](../appendix/references.md#tegmark2000) and [Hagan et al. 2002](../appendix/references.md#hagan2002): the critic's decoherence estimate and the proponents' reply, two calculations between which no measurement yet decides.
+- [Echternach 2026](../appendix/references.md#echternach2026): a sympathetic synthesis that nonetheless concludes the observations do not establish sustained coherence, and calls measuring decoherence times a necessary first step.
+
+### Where this continues
+{: .no_toc }
+
+- Orch OR as a whole, with the tests of its collapse: [Quantum theories of mind](../consciousness/quantum-mind.md).
+- The decoherence dispute in full, and the lifetimes of other carriers: [Decoherence and ephemerality](../physics/ephemerality.md).
+- The experiments that would close the gap, set beside those for the other proposals: [Experiments that could decide](experiments.md).
+- What news would change this page: the watch list on [Status and future evaluation](../appendix/status.md#watch-list).
 
 ---
 

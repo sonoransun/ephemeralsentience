@@ -10,6 +10,9 @@ description: "What changes across the whole brain when anesthetics remove consci
 
 When anesthetics remove consciousness, the brain does not switch off. It keeps roughly half or more of its energy use, its neurons keep firing, and its sensory areas keep answering the world. With most agents, what fails is integrated, differentiated, recurrent activity: feedback between areas, the brain-wide echo of a stimulus, and the range of patterns the cortex moves through.
 
+> [What each theory requires](../consciousness/theories.md) set out what the classical theories ask of a brain: ignition, recurrence, integration. This page asks which of these change, across the whole brain, when an anesthetic removes responsiveness and, often, experience with it.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -73,6 +76,18 @@ The [perturbational complexity index](../appendix/glossary.md#perturbational-com
 
 With six volunteers per drug, PCI fell from 0.50 awake to 0.24 under propofol and from 0.47 to 0.17 under xenon, but stayed at 0.44 against 0.48 under ketamine ([Sarasso et al. 2015](../appendix/references.md#sarasso2015)). All six ketamine subjects reported long, vivid dreams; all twelve on propofol or xenon reported no experience or no recall. Propofol gave a brief local response (lost integration), xenon one stereotyped global wave (lost differentiation). The authors say only that complexity "may be sensitive to the presence of disconnected consciousness". A later 150-subject benchmark set a cutoff of 0.31 with 100% sensitivity and specificity ([Casarotto et al. 2016](../appendix/references.md#casarotto2016)), but it reuses these volunteers and defines "unconscious" as no report on waking.
 
+![Dumbbell chart of the perturbational complexity index for three anesthetics, awake and under the drug, six volunteers each. Propofol: 0.50 awake and 0.24 under the drug, after which all six reported no experience or no recall. Xenon: 0.47 and 0.17, with the same reports. Ketamine: 0.48 and 0.44, after which all six reported long, vivid dreams. A vertical line marks 0.31, the cutoff set by a later benchmark; the propofol and xenon values under the drug lie below it and the ketamine value above.](../assets/figures/pci.svg)
+*The numbers of the paragraph above, drawn: all are from Sarasso et al. 2015 except the cutoff, which is from the later benchmark. The volunteers were unresponsive under all three drugs. The authors' own claim is the cautious one quoted above, and the cutoff was set on data that include these volunteers.*
+
+> **Reading the three pairs of numbers.** Take each drug's fall as a share of the waking value, then set the value under the drug against the later cutoff of 0.31.
+>
+> - Propofol: 0.50 to 0.24, a fall of (0.50 − 0.24) ÷ 0.50 = 52%, ending below the cutoff.
+> - Xenon: 0.47 to 0.17, a fall of (0.47 − 0.17) ÷ 0.47 ≈ 64%, ending below the cutoff.
+> - Ketamine: 0.48 to 0.44, a fall of (0.48 − 0.44) ÷ 0.48 ≈ 8%, ending above the cutoff.
+>
+> The volunteers were unresponsive under all three drugs, so responsiveness cannot be what sets the third line apart from the first two; what the volunteers said on waking does. Two cautions keep this from being a test passed. The reports are retrospective, from six people per drug. And the cutoff was set afterward on a benchmark that reuses these volunteers, so their falling on the expected sides of it is not independent confirmation. The percentages and the second caution are this site's (**Project inference**).
+{: .example }
+
 All the human perturbational-complexity data under anesthesia come from one research network, and the one outside replication of the cutoff, in brain-injured patients, shares two of its authors ([Sinitsyn et al. 2020](../appendix/references.md#sinitsyn2020)). In rats, ketamine preserved complexity at the minimal anesthetic dose but not at twice that dose ([Arena et al. 2022](../appendix/references.md#arena2022)). And the proposed cause of low complexity is itself nonlinear: cortical circuits fall silent after an input, an "OFF-period" seen in 16 brain-injured patients with unresponsive wakefulness and never in 20 healthy awake subjects ([Rosanova et al. 2018](../appendix/references.md#rosanova2018)).
 
 ## Cells and layers
@@ -98,6 +113,15 @@ A system near criticality sits between order and chaos, where a small push can s
 | Response to command after intubation, no recall | 4.6% | [Sanders et al. 2017](../appendix/references.md#sanders2017) |
 
 The three figures differ about 900-fold (0.046 × 19,600 ≈ 900) because they count report, recall and momentary connectedness, which come apart.
+
+> **Three counts on one scale.** Rewrite each rate as a number per 10,000 patients. This changes the units and nothing else: the three figures come from different studies, patients and moments.
+>
+> - Awareness with recall, reported spontaneously: about 1 in 19,600, or 10,000 ÷ 19,600 ≈ 0.5 per 10,000.
+> - Awareness with recall, found by structured interview: 0.13%, or 13 per 10,000.
+> - A response to command just after intubation, with nothing recalled later: 4.6%, or 460 per 10,000.
+>
+> From the first line to the last is the factor of about 900 given above. How often a patient is found to be aware under anesthesia depends on whether one counts what patients volunteer, what they recall when asked, or what they can do at the time.
+{: .example }
 
 ## What quantum theories take from anesthesia
 
@@ -137,6 +161,38 @@ It does not settle the quantum question, because nothing at this level looks for
 | No systems-level anesthesia finding is presented by its authors as needing a quantum mechanism, and none measures a quantum state | **Supported** | [Mashour 2024](../appendix/references.md#mashour2024), [Hemmings et al. 2019](../appendix/references.md#hemmings2019) |
 | A finite-dimensional linear system could not reproduce the thresholds, bistability and hysteresis seen at loss and return of responsiveness | **Project inference** | [What kinetic, linear dynamics can and cannot do](../physics/kinetic-and-linear.md), [Alkire et al. 2008](../appendix/references.md#alkire2008), [Friedman et al. 2010](../appendix/references.md#friedman2010), [Rosanova et al. 2018](../appendix/references.md#rosanova2018) |
 | The anesthesia data do not decide among the classical theories of consciousness | **Supported** | [Mashour 2024](../appendix/references.md#mashour2024), [Farisco and Changeux 2023](../appendix/references.md#farisco2023), [Pal et al. 2020](../appendix/references.md#pal2020) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m06_linear_limits.py` and read part (c) of its report. A linear system with loss ends in one state from every start; add one cubic term and it has two. That is the bare mathematics behind the first paragraph of [What the data imply for each family](#what-the-data-imply-for-each-family): no finite linear system has two isolated stable states, so none has the thresholds, the bistability or, beyond the lag of slow responses, the hysteresis reported on this page. The model illustrates a theorem; it is not a model of cortex.
+
+### Questions to take further
+{: .no_toc }
+
+- Most of the signatures on this page track connectedness to the surroundings as much as experience. What experiment would pull the two apart, and why does the contrast between ketamine and xenon keep returning as the place to look?
+- Stimulating the central thalamus reverses the behavioral signs of anesthesia in macaques. What measurement would tell restored responsiveness from restored experience in an animal that cannot report?
+- All the human perturbational-complexity data under anesthesia come from one research network. What would an independent replication have to hold fixed, and what would count as a failure to replicate?
+- The data favor classical, nonlinear, recurrent organization without choosing a theory. Which single anesthesia experiment would the workspace, integration, dendritic and thalamic accounts answer differently?
+
+### Sources to start with
+{: .no_toc }
+
+- [Alkire et al. 2008](../appendix/references.md#alkire2008): "Consciousness and anesthesia", the article this page draws on for feedback failing first, for the thalamus as switch or readout, and for the nonlinear character of the transition.
+- [Sanders et al. 2012](../appendix/references.md#sanders2012): the paper, titled "Unresponsiveness ≠ unconsciousness", that separates consciousness, connectedness and responsiveness, the distinction every section here depends on.
+- [Sarasso et al. 2015](../appendix/references.md#sarasso2015): the three-drug study of perturbational complexity drawn in the figure above. Read it with [Casey et al. 2024](../appendix/references.md#casey2024), which re-tested ten published EEG markers against later report and found none that corresponded solely to consciousness.
+- [Scheinin et al. 2021](../appendix/references.md#scheinin2021): the constant-dose imaging study from Turku, which separates the change of state from the dose and reports experience in 80% of interviews after unresponsiveness.
+- [Mashour 2024](../appendix/references.md#mashour2024): the main recent review, which argues that the global workspace is the best framework for anesthesia and mentions quantum theories in a single box.
+
+### Where this continues
+{: .no_toc }
+
+- What the theories under test ask for: [What each theory requires](../consciousness/theories.md).
+- The molecular and behavioral leads that proponents of quantum theories cite: [Coherence in neuronal microtubules](microtubules.md), and [Isotopes, spins and radical pairs](isotopes-and-spins.md), which is not yet independently reviewed.
+- The contrast between ketamine and xenon as a target for any account built on entanglement: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md#e5-specificity).
+- What news would change the standing of the signatures described here: the watch list on [Status and future evaluation](../appendix/status.md#watch-list).
 
 ---
 

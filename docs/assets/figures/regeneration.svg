@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 432" width="760" height="432" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="fig-title">If entanglement dies, only renewal keeps it: the arithmetic</title>
+<desc id="fig-desc">Two charts. Left: the concurrence of a pair of qubits against time. It starts at 0.667, falls to exactly zero after one lifetime, stays at zero for a second lifetime, and is then re-prepared; the saw-tooth repeats three times, so the pair is entangled half the time. Right: the share of time the pair is entangled against the interval between re-preparations: 100 percent at half a lifetime and at one lifetime, 50 percent at two, 20 percent at five and 5 percent at twenty.</desc>
+<rect x="0.5" y="0.5" width="759" height="431" rx="8" fill="#1a1a19" stroke="#313130"/>
+<text x="24" y="32" font-size="15" fill="#f0efec" text-anchor="start" font-weight="600">If entanglement dies, only renewal keeps it: the arithmetic</text>
+<text x="24" y="52" font-size="12" fill="#c3c2b7" text-anchor="start" font-weight="400">A decaying pair, re-prepared perfectly at a fixed interval: bookkeeping, not a mechanism. Toy model m05.</text>
+<text x="64" y="104" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Entanglement of a pair re-prepared every two lifetimes</text>
+<line x1="64" y1="302" x2="464" y2="302" stroke="#383835" stroke-width="1"/>
+<text x="56" y="306" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="64" y1="250.57" x2="464" y2="250.57" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="254.57" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.2</text>
+<line x1="64" y1="199.14" x2="464" y2="199.14" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="203.14" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.4</text>
+<line x1="64" y1="147.71" x2="464" y2="147.71" stroke="#2c2c2a" stroke-width="1"/>
+<text x="56" y="151.71" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0.6</text>
+<line x1="64" y1="302" x2="464" y2="302" stroke="#383835" stroke-width="1"/>
+<line x1="64" y1="302" x2="64" y2="306" stroke="#383835" stroke-width="1"/>
+<text x="64" y="320" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="130.67" y1="302" x2="130.67" y2="306" stroke="#383835" stroke-width="1"/>
+<text x="130.67" y="320" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">1</text>
+<line x1="197.33" y1="302" x2="197.33" y2="306" stroke="#383835" stroke-width="1"/>
+<text x="197.33" y="320" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">2</text>
+<line x1="264" y1="302" x2="264" y2="306" stroke="#383835" stroke-width="1"/>
+<text x="264" y="320" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">3</text>
+<line x1="330.67" y1="302" x2="330.67" y2="306" stroke="#383835" stroke-width="1"/>
+<text x="330.67" y="320" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">4</text>
+<line x1="397.33" y1="302" x2="397.33" y2="306" stroke="#383835" stroke-width="1"/>
+<text x="397.33" y="320" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">5</text>
+<line x1="464" y1="302" x2="464" y2="306" stroke="#383835" stroke-width="1"/>
+<text x="464" y="320" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">6</text>
+<text x="264" y="340" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">time, in units of the entanglement's lifetime</text>
+<polyline points="64,130.57 67.33,173.69 70.67,192.62 74,207.09 77.33,219.08 80.67,229.37 84,238.38 87.33,246.38 90.67,253.53 94,259.97 97.33,265.8 100.67,271.09 104,275.9 107.33,280.28 110.67,284.28 114,287.94 117.33,291.28 120.67,294.33 124,297.12 127.33,299.67 130.67,302 134,302 137.33,302 140.67,302 144,302 147.33,302 150.67,302 154,302 157.33,302 160.67,302 164,302 167.33,302 170.67,302 174,302 177.33,302 180.67,302 184,302 187.33,302 190.67,302 194,302 197.33,302 197.33,130.57 200.67,173.69 204,192.62 207.33,207.09 210.67,219.08 214,229.37 217.33,238.38 220.67,246.38 224,253.53 227.33,259.97 230.67,265.8 234,271.09 237.33,275.9 240.67,280.28 244,284.28 247.33,287.94 250.67,291.28 254,294.33 257.33,297.12 260.67,299.67 264,302 267.33,302 270.67,302 274,302 277.33,302 280.67,302 284,302 287.33,302 290.67,302 294,302 297.33,302 300.67,302 304,302 307.33,302 310.67,302 314,302 317.33,302 320.67,302 324,302 327.33,302 330.67,302 330.67,130.57 334,173.69 337.33,192.62 340.67,207.09 344,219.08 347.33,229.37 350.67,238.38 354,246.38 357.33,253.53 360.67,259.97 364,265.8 367.33,271.09 370.67,275.9 374,280.28 377.33,284.28 380.67,287.94 384,291.28 387.33,294.33 390.67,297.12 394,299.67 397.33,302 400.67,302 404,302 407.33,302 410.67,302 414,302 417.33,302 420.67,302 424,302 427.33,302 430.67,302 434,302 437.33,302 440.67,302 444,302 447.33,302 450.67,302 454,302 457.33,302 460.67,302 464,302 464,130.57" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>Concurrence of the pair</title></polyline>
+<text x="264" y="386" font-size="11" fill="#c3c2b7" text-anchor="middle" font-weight="400">The bar marks when the pair is entangled at all: half the time.</text>
+<rect x="65" y="356" width="64.67" height="8" rx="4" fill="#3987e5"><title>entangled from 0 to 1 lifetimes</title></rect>
+<rect x="198.33" y="356" width="64.67" height="8" rx="4" fill="#3987e5"><title>entangled from 2 to 3 lifetimes</title></rect>
+<rect x="331.67" y="356" width="64.67" height="8" rx="4" fill="#3987e5"><title>entangled from 4 to 5 lifetimes</title></rect>
+<rect x="131.67" y="356" width="64.67" height="8" rx="4" fill="#2c2c2a"><title>no entanglement from 1 to 2 lifetimes</title></rect>
+<rect x="265" y="356" width="64.67" height="8" rx="4" fill="#2c2c2a"><title>no entanglement from 3 to 4 lifetimes</title></rect>
+<rect x="398.33" y="356" width="64.67" height="8" rx="4" fill="#2c2c2a"><title>no entanglement from 5 to 6 lifetimes</title></rect>
+<text x="164" y="293" font-size="11.5" fill="#c3c2b7" text-anchor="middle" font-weight="400">none</text>
+<text x="74" y="134.57" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">re-prepared</text>
+<text x="552" y="104" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Share of time entangled</text>
+<line x1="552" y1="302" x2="728" y2="302" stroke="#383835" stroke-width="1"/>
+<text x="544" y="306" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">0</text>
+<line x1="552" y1="257" x2="728" y2="257" stroke="#2c2c2a" stroke-width="1"/>
+<text x="544" y="261" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">25%</text>
+<line x1="552" y1="212" x2="728" y2="212" stroke="#2c2c2a" stroke-width="1"/>
+<text x="544" y="216" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">50%</text>
+<line x1="552" y1="167" x2="728" y2="167" stroke="#2c2c2a" stroke-width="1"/>
+<text x="544" y="171" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">75%</text>
+<line x1="552" y1="122" x2="728" y2="122" stroke="#2c2c2a" stroke-width="1"/>
+<text x="544" y="126" font-size="11" fill="#898781" text-anchor="end" font-weight="400" font-variant-numeric="tabular-nums">100%</text>
+<line x1="552" y1="302" x2="728" y2="302" stroke="#383835" stroke-width="1"/>
+<line x1="561.5" y1="302" x2="561.5" y2="306" stroke="#383835" stroke-width="1"/>
+<text x="561.5" y="320" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">½</text>
+<line x1="591" y1="302" x2="591" y2="306" stroke="#383835" stroke-width="1"/>
+<text x="591" y="320" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">1</text>
+<line x1="620.5" y1="302" x2="620.5" y2="306" stroke="#383835" stroke-width="1"/>
+<text x="620.5" y="320" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">2</text>
+<line x1="659.5" y1="302" x2="659.5" y2="306" stroke="#383835" stroke-width="1"/>
+<text x="659.5" y="320" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">5</text>
+<line x1="718.5" y1="302" x2="718.5" y2="306" stroke="#383835" stroke-width="1"/>
+<text x="718.5" y="320" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">20</text>
+<text x="640" y="340" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">lifetimes between re-preparations</text>
+<polyline points="561.5,122 591,122 620.5,212 659.5,266 718.5,293" fill="none" stroke="#3987e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>Share of time entangled</title></polyline>
+<circle cx="561.5" cy="122" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>every 0.5 lifetimes: entangled 100% of the time</title></circle>
+<circle cx="591" cy="122" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>every 1 lifetimes: entangled 100% of the time</title></circle>
+<circle cx="620.5" cy="212" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>every 2 lifetimes: entangled 50% of the time</title></circle>
+<circle cx="659.5" cy="266" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>every 5 lifetimes: entangled 20% of the time</title></circle>
+<circle cx="718.5" cy="293" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>every 20 lifetimes: entangled 5% of the time</title></circle>
+<text x="629.5" y="212" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">50%</text>
+<text x="667.5" y="262" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">20%</text>
+<text x="716.5" y="282" font-size="11.5" fill="#c3c2b7" text-anchor="middle" font-weight="400">5%</text>
+</svg>

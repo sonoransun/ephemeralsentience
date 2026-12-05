@@ -10,6 +10,9 @@ description: "The strongest case that only entanglement could carry a unified ex
 
 Experience comes whole: you see a red ball rolling, not a list of redness, roundness and motion. The best argument that consciousness needs quantum entanglement starts there: a unified experience needs a physical basis that is one thing, classical systems are collections of parts, and entangled systems are not. This page states it in four premises and a conclusion, names who has made it, and tests each premise. With one tacit step made explicit the argument is valid, but three of its premises are contested, and a classical theory offers a rival account of the same unity.
 
+> [What each theory requires](theories.md) found that every requirement the theories' main proponents state is classical. A case for entanglement must show that those theories leave something out. This page tests the strongest candidate for what that is: the unity of experience.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -63,6 +66,9 @@ Schaffer goes furthest: "there is good evidence that the cosmos forms an entangl
 
 ## Testing the premises
 
+![A chain of four premises leading to a conclusion, each premise marked with its status and with the sections of this page that test it. Premise 1, experience is unified: supported, though disorders of unity are open. Premise 2, a unified experience needs a physical basis that is one thing in its own right: contested. Premise 3, classical systems are aggregates: established in its first half, for classical particle states, and contested in its second. Premise 4, entangled systems are not aggregates: established as mathematics and contested as metaphysics. Conclusion: only entangled systems can be the physical basis of a unified experience. A tacit step makes the argument valid. Four problems remain even if all four premises are granted: where one subject ends, entanglement is everywhere, entanglement in warm tissue is short-lived, and which kind of entanglement.](../assets/figures/unity-argument.svg)
+*The argument and this section's route through it. The status beside each premise is the one the [Assessment](#assessment) below arrives at; the sections named on the right are where each is tested.*
+
 ### Unity of content need not be unity of vehicle
 
 Premise 2 moves from what an experience presents (its content) to what its physical carrier (its vehicle) must be. **Project inference:** a unified content can ride on a distributed vehicle, as one sentence is printed in many specks of ink. The proponent replies that the sentence is unified only for a reader, and the brain has no inner reader. That is James's point; neither side has a proof, so premise 2 is **Contested**.
@@ -80,6 +86,17 @@ Whether the entangled whole is one thing depends on what the quantum state is. I
 ### Entanglement depends on the division into parts
 
 "States that are entangled with respect to a given partition in subsystems can be separable with respect to another", and "Without further physical assumption, no partition has an ontologically superior status" ([Zanardi 2001](../appendix/references.md#zanardi2001)). In a hydrogen atom the electron and proton are entangled, but the center-of-mass and relative motions are not; so metaphysical conclusions require "first deciding which quantum systems are physical parts composing some physical whole" ([Healey and Gomes 2022](../appendix/references.md#healey2016)). Others argue that the dynamics can supply the missing assumption: a system's energy spectrum (its set of energy levels) "almost always encodes a unique description of local degrees of freedom when such a description exists" ([Cotler et al. 2019](../appendix/references.md#cotler2019); compare [Carroll and Singh 2021](../appendix/references.md#carroll2021c)). **Project inference:** either way, what a system does re-enters the account of what it is made of; computation and integrated information need a privileged division too ([Function or substrate](function-or-substrate.md)).
+
+> **One state, two ways of dividing it.** Take two spins, A and B, in the entangled state in which they always agree:
+>
+> $$ \lvert \Phi^{+} \rangle = \frac{1}{\sqrt{2}} \left( \lvert 0_A 0_B \rangle + \lvert 1_A 1_B \rangle \right) $$
+>
+> Divided into A and B the pair is entangled: neither spin has a state of its own. Now describe the same pair by two other yes-or-no quantities: C, the value of spin A, and D, whether the two spins differ. Nothing is lost, since A and B fix C and D and C and D fix A and B. In the new description the same state reads
+>
+> $$ \lvert \Phi^{+} \rangle = \frac{1}{\sqrt{2}} \left( \lvert 0_C \rangle + \lvert 1_C \rangle \right) \otimes \lvert 0_D \rangle $$
+>
+> which is a product. D has a definite value (the spins do not differ), and C has a state of its own. Nothing physical has changed, only which two quantities are counted as the parts. D is a joint property of the two spins and has no place of its own, which is the point of the quotations above: the mathematics allows both divisions, and something further must say which quantities are a whole's parts. This is the hydrogen atom's case in the smallest system that shows it. The relabeling is this site's illustration; the result it illustrates is **Established**.
+{: .example }
 
 ### Where one subject ends
 
@@ -131,6 +148,40 @@ The argument does not show that entanglement is necessary: classical recurrent o
 | Gaussian entanglement, the kind linear coupling makes from Gaussian inputs, has a classical model under Gaussian measurements in which the system is an aggregate with correlated uncertainty, so it does not by itself secure premise 4 | **Project inference** | [Bartlett et al. 2012](../appendix/references.md#bartlett2012), [Hillery et al. 1984](../appendix/references.md#hillery1984) |
 | Integrated information theory, a classical and itself contested theory, locates intrinsic unity in causal structure, and its authors state that entanglement is not required for integration | **Established** | [Tononi et al. 2016](../appendix/references.md#tononi2016), [Albantakis et al. 2023](../appendix/references.md#albantakis2023b) |
 | The unity argument is valid but three of its premises are contested, so it does not establish that consciousness requires entanglement | **Project inference** | This page |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m03_local_vs_interacting.py` and read part (c), "Three tiers". It gives the numbers behind the two-box example: the classical mixture shares 0.693 nats and the Bell state 1.386, and only the Bell state has a concurrence above zero and a CHSH value above 2.
+- Run `python3 models/m10_squeezed_pairs.py`. Part 1 shows an entangled pair made by a linear rule failing a test of separability: it scores 0.2707 at r = 1, where every unentangled quantum state scores at least 2. Part 3 moves 200,000 classical points by the same rule and gets the same two variances, 0.136 and 0.135 against an exact 0.135. That cloud of points is the aggregate model that [Which kind of entanglement?](#which-kind-of-entanglement) describes.
+- Run `python3 models/m11_monogamy_dilution.py` and read part (b). In its random states of 8 and 10 qubits every qubit is entangled with the rest and no two qubits with each other. Ask where, in such a state, the edge of one subject would be drawn.
+
+### Questions to take further
+{: .no_toc }
+
+- Premise 2 moves from the unity of what an experience presents to the unity of what carries it, and the page finds that neither side has a proof. What kind of evidence, if any, could bear on that step?
+- If the dynamics fix the division into parts, as some physicists argue, function has re-entered an argument about substrate. Could a defender accept that and keep the conclusion?
+- Integrated information theory and the unity argument both treat unity as intrinsic, one in classical causal structure and one in entanglement. Is there an observation on which they would differ?
+- A defender can say that a classical model of the statistics does not make the world classical. What, then, would show that a Gaussian entangled pair is one thing, if no position or momentum measurement can?
+
+### Sources to start with
+{: .no_toc }
+
+- [Bayne and Chalmers 2003](../appendix/references.md#bayne2003): the paper that states the unity thesis used here and sets the unity of one object's features apart from the unity of a whole experience.
+- [James 1890](../appendix/references.md#james1890) with [James 1909](../appendix/references.md#james1909): the twelve-men passage, the classic argument that unity cannot come from adding parts, and the later book in which James gave up its logic.
+- [Chalmers 2016](../appendix/references.md#chalmers2016): a book chapter on the combination problem for panpsychism, and the source of the judgment that quantum holism deserves "close examination" and of the worries about it quoted on this page.
+- [Healey and Gomes 2022](../appendix/references.md#healey2016): the Stanford Encyclopedia entry on holism and nonseparability in physics, used here for how holism depends on the interpretation and on the choice of parts.
+- [Bartlett et al. 2012](../appendix/references.md#bartlett2012): the classical reconstruction of Gaussian quantum mechanics behind the section on which kind of entanglement the argument needs.
+
+### Where this continues
+{: .no_toc }
+
+- What entanglement is, and why the amount depends on the division into parts: [Entanglement and entangled ensembles](../physics/entanglement.md).
+- The Gaussian case in full: [When entanglement has a classical model](../physics/linear-equivalence.md).
+- One subject from many parts, and many subjects from one whole: [How self-aware entities arise](../beyond/selves.md).
+- Where a defender who accepts the lifetimes ends up: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md).
 
 ---
 

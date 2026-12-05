@@ -10,6 +10,9 @@ description: "The property each scientific theory of consciousness treats as nec
 
 Every scientific theory of consciousness names something a system must have, and every requirement stated by these theories' main proponents is classical; some field theorists leave open whether a classical field suffices ([Poom 2026](../appendix/references.md#poom2026)). This page gives each requirement, its rung on the [ladder of regimes](../question/regimes.md), and each theory's verdict on strictly feedforward and strictly linear systems. Several theories rule out one-way wiring on their own terms; linear systems are ruled out mainly by this site's inference, except on integrated information theory, where loops of simple copying units can count.
 
+> [Physics](../physics/index.md) said what kinetic, linear and entangled systems can do. It could not say which of those abilities consciousness needs. That depends on the theory, so this page asks each in turn what a system must have, and on which rung that first exists.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -38,6 +41,14 @@ Two questions recur below: could a one-way chain be conscious, and could a linea
 Global neuronal workspace theory holds that a content becomes conscious when broadcast brain-wide: "a non-linear network ignition associated with recurrent processing amplifies and sustains a neural representation" ([Mashour et al. 2020](../appendix/references.md#mashour2020)). Ignition has a "dynamical threshold" and an "all-or-none" outcome ([Dehaene and Changeux 2011](../appendix/references.md#dehaene2011)).
 
 Feedforward systems are excluded by the theory's model, in which a weak stimulus makes a feedforward wave that "died out without triggering the late global activation" (same source). Read computationally, as in a 2023 report on consciousness in AI, its indicators call only for the weaker "algorithmic" recurrence described below ([Butlin et al. 2023](../appendix/references.md#butlin2023)). **Project inference**: that wave has an "amplitude and duration directly related to the initial input", as a linear response would, while ignition jumps to a self-sustaining state that does not scale with the input. A linear system has no second stable state, so it cannot ignite; the theory needs rung 3.
+
+> **A response that scales, and one that does not.** [Toy model m06](../appendix/toy-models.md#m06) follows one variable for 20 time units from six starting values, first in a linear system with loss and then in a system whose rule has one cubic term. Two of the starts, 0.01 and 2, are two hundred times apart.
+>
+> - Linear, with loss: the two starts end at 2.1 × 10⁻¹¹ and 4.1 × 10⁻⁹. Each has shrunk by the same factor, 2.1 × 10⁻⁹, so they are still two hundred to one. The response keeps the proportions of its input and then dies away.
+> - With the cubic term: both starts end at +1, and a start of −0.01 ends at −1. The end state records which side of zero the input fell on and nothing about its size, and the system stays there.
+>
+> The first behaves like the workspace model's feedforward wave, with an "amplitude and duration directly related to the initial input" ([Dehaene and Changeux 2011](../appendix/references.md#dehaene2011)); the second has the all-or-none shape of ignition. Reading ignition as a jump to a second stable state, which a linear system with finitely many variables does not have, is **Project inference**, as in the paragraph above. The model is a one-variable illustration, not a model of cortex.
+{: .example }
 
 ### Recurrent processing
 
@@ -88,6 +99,11 @@ Biological naturalism holds that life matters. Anil Seth makes consciousness "a 
 Enactivism starts from the same link. [Autopoiesis](../appendix/glossary.md#autopoiesis) is a network of processes that regenerates the components that make it and so constitutes itself as a unit ([Maturana and Varela 1980](../appendix/references.md#maturana1980)); Evan Thompson argues that mind is an enriched form of the organization that defines life ([Thompson 2007](../appendix/references.md#thompson2007)). **Project inference**: self-production is a closed loop, and sustaining it far from equilibrium needs nonlinear, driven dynamics ([Prigogine 1978](../appendix/references.md#prigogine1978); see [self-organization](../beyond/self-organization.md)), so both views need rung 3.
 
 ## The requirements side by side
+
+The rungs named in the table are those of the [ladder of regimes](../question/regimes.md), redrawn here.
+
+![A ladder of seven rungs, drawn from the top down, giving for each rung what it adds, examples, and the theories that need at least that rung. Rung 6, beyond physical mechanism: non-physical causes or principles; non-physicalist views that add to the dynamics. Rung 5, beyond unitary quantum mechanics: objective collapse; Orch OR and consciousness-collapse models. Rung 4, non-classical quantum: Bell-nonlocal correlations, contextuality and quantum computational advantage; Fisher's nuclear spins. Rung 3, nonlinear, closed-loop and driven: feedback, attractors, rhythms and self-organized patterns; global workspace in its brain model. Rung 2, nonlinear and open-loop: thresholds, collisions and logic gates in a chain; global workspace and recurrent processing on their computational readings. Rung 1, linear coupling: interaction whose effects add; integrated information and recurrent processing, if the coupling forms loops. Rung 0, free motion: nothing interacts; no theory reviewed. A line under rung 2 marks nonlinearity, the classical dividing line, and a line under rung 4 marks the quantum dividing line, a non-Gaussian ingredient. Rungs 0 and 1 are boxed as what kinetic and linear only covers.](../assets/figures/ladder.svg)
+*The ladder belongs to [A ladder of dynamical regimes](../question/regimes.md), which explains each rung. Its right-hand column places only the theories that page tabulates, each at the lowest rung where its essential ingredient can exist, on this site's reading. The table below does the same for all ten theories treated here and adds each one's verdict on feedforward and on linear systems.*
 
 Cells marked **Project inference** are this site's reading, not the theory's.
 
@@ -144,6 +160,40 @@ For entanglement the answer is plainer: every requirement these theories' main p
 | The first adversarial collaboration challenged both theories it tested and named no winner | **Established** | [Cogitate Consortium et al. 2025](../appendix/references.md#cogitate2025) |
 | Whether the failed predictions were core to either theory is disputed | **Contested** | [Cogitate Consortium et al. 2025](../appendix/references.md#cogitate2025), [Naccache et al. 2025](../appendix/references.md#naccache2025) |
 | Whether IIT's core claims are testable, and so scientific, is unresolved | **Contested** | [IIT-Concerned et al. 2025](../appendix/references.md#iitconcerned2025), [Tononi et al. 2025](../appendix/references.md#tononi2025) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m06_linear_limits.py` and read part (c), "Memory". A linear system with loss ends in one state from every start; with one cubic term there are two. That second stable state is what a linear system lacks, and what this page's reading of ignition turns on.
+- In that script, change `MEMORY_STARTS` to `[-3.0, -0.2, -0.001, 0.001, 0.2, 3.0]` and predict the last column of part (c) before running it. The cubic system should still end at −1 or +1 by the sign of the start alone, however small or large the start is.
+- Run `python3 models/m09_unfolding.py`. Part (c) compares a network that has a loop with its loop-free unfolding on all 1,024 input sequences. Part (e) makes every unit in both wirings linear, and then neither predicts parity better than a constant does. Loops and nonlinearity are separate ingredients, and the theories on this page differ in which one they ask for.
+
+### Questions to take further
+{: .no_toc }
+
+- Recurrent processing theory can be read as asking for physical loops or only for one operation applied repeatedly. If a loop-free network can compute the same function, what observation could tell which reading conscious seeing needs?
+- Integrated information theory credits a loop of simple copying units with a complex, and its critics count that prediction against it. Is the prediction a refutation of the theory, or a finding about what the theory measures?
+- Higher-order and attention schema theories do not address strictly linear systems. What would each have to add to its account before the question had an answer?
+- The adversarial collaboration tested where and when activity appears, because the core of each theory was hard to test directly. What experiment would test a core claim, such as the all-or-none threshold of ignition or the need for physical loops?
+
+### Sources to start with
+{: .no_toc }
+
+- [Seth and Bayne 2022](../appendix/references.md#seth2022): a review article, "Theories of consciousness", which this page uses for what higher-order theories hold.
+- [Butlin et al. 2023](../appendix/references.md#butlin2023): the report on consciousness in AI behind this page's computational readings of the theories, including Lamme's remark that his theory can be given the weaker algorithmic interpretation.
+- [Cogitate Consortium et al. 2025](../appendix/references.md#cogitate2025): the first adversarial collaboration, which set workspace theory against integrated information theory in 256 participants and named no winner.
+- [Albantakis et al. 2023](../appendix/references.md#albantakis2023): integrated information theory in its 4.0 form, with the copying cycle and the specialized lattice compared above.
+- [Aaronson 2014](../appendix/references.md#aaronson2014) with [Tononi 2014](../appendix/references.md#tononi2014): the blog post arguing that a large Φ cannot be sufficient for consciousness, and the reply that accepts its mathematics and the prediction about a simple grid.
+
+### Where this continues
+{: .no_toc }
+
+- Whether a loop-free copy of a looped system would be conscious: [Function or substrate](function-or-substrate.md).
+- What changes across the brain when anesthetics remove consciousness, read against these theories: [The brain under anesthesia](../evidence/anesthesia-brain.md).
+- What each theory implies for digital computers: [Implications for machines, transient observers and ethics](../synthesis/implications.md).
+- More to run: [Experiments with the toy models](../explore/lab.md).
 
 ---
 

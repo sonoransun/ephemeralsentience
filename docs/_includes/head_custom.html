@@ -1,7 +1,12 @@
-<!-- The site defaults to a dark color scheme (color_scheme in _config.yml). This tells the browser to draw its own
-     controls, scrollbars and the page background before the stylesheet loads in dark as well. If the scheme in
-     _config.yml is changed to light, change this to content="light" (or remove it). -->
+<!-- The site defaults to its dark color scheme (color_scheme: ephemeral in _config.yml). This tells the browser to
+     draw its own controls, scrollbars and the page background in dark too, before the stylesheet loads. If the scheme
+     in _config.yml is changed to ephemeral-light, change both lines below to "light" and "#f7f6f2". -->
 <meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#131312">
+
+<link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="icon" href="{{ '/assets/images/favicon-32.png' | relative_url }}" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
 
 <!-- MathJax renders the equations that kramdown emits for $$ ... $$ blocks. -->
 <script>
@@ -17,3 +22,7 @@
   };
 </script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+
+<!-- Reading aids: status labels, the "On this page" rail, citation and glossary previews, figure zoom.
+     Every page reads correctly without it. -->
+<script defer src="{{ '/assets/js/ephemeral.js' | relative_url }}"></script>

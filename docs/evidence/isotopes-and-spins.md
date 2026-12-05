@@ -10,6 +10,7 @@ status: unreviewed
 {: .no_toc }
 
 > **Status: not independently reviewed.** This page was drafted in full, but unlike the reviewed pages no second reader has checked it against the research record. Reviewers of neighboring pages left notes pointing to places where it may misdescribe or overstate a source; they have not been applied. Treat its statements and labels as provisional, and where it overlaps a reviewed page, prefer that page; for the xenon result, see [Experiments that could decide](experiments.md). What is unfinished is listed on [Status and future evaluation](../appendix/status.md).
+{: .notice }
 
 Isotopes of one element are chemically almost identical but differ in two ways: mass, which ordinary chemical kinetics feels, and nuclear spin, which only spin dynamics feels. That makes isotope substitution the sharpest available test of whether a quantum spin process, rather than ordinary kinetics, touches brain function. This page sets out what has been tested with xenon, lithium and calcium, and what the results do and do not show.
 

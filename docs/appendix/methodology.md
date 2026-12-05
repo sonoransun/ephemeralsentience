@@ -8,7 +8,7 @@ description: "How this site was made and checked with AI agents, what went wrong
 # Methodology
 {: .no_toc }
 
-This site was produced by AI agents in a single working session on 30 November 2026, at the direction of the repository's owner. This page says how it was made and checked, what went wrong, and what the process does and does not guarantee, so that a skeptical reader can decide how far to trust it.
+This site was produced by AI agents in a single working session on 30 November 2026, at the direction of the repository's owner. This page says how it was made and checked, what went wrong, and what the process does and does not guarantee, so that a skeptical reader can decide how far to trust it. A second, shorter session on 4 December 2026 revised the site's presentation and added the Explore part; it is described under [The presentation pass](#the-presentation-pass).
 
 ## Contents
 {: .no_toc .text-delta }
@@ -101,9 +101,26 @@ python3 tools/make_figures.py
 
 The first checks the pages: front matter, every internal link and anchor, every citation key against the reference list, the required sections of each content page, and syntax that breaks the site build, such as a stray vertical bar outside a table or math written with single dollar signs. Adding `--strict` treats its warnings as errors.
 
-The second runs all twelve toy models, each with its own self-checks, and reports pass or fail for each. The third redraws the figures: six from the output the models print with `--json`, and the seventh, on timescales, from values typed into the script from the research record.
+The second runs all twelve toy models, each with its own self-checks, and reports pass or fail for each. The third redraws the 26 figures: fourteen charts from the output the models print with `--json`; four charts from values typed into the script from the pages and the research record (timescales, perturbational complexity, the Werner-state thresholds and the microtubule time gap); and eight diagrams, whose wording is typed in beside a note of the page each one follows. The script's opening comment lists which figure is of which kind.
 
 The site was also test-built with the versions of Jekyll (3.10.0) and kramdown (2.4.0) that GitHub Pages uses, and with the version of the Just the Docs theme (0.12.0) that the site's configuration pins. None of these checks can tell whether a sentence on a page is true; they catch broken structure, not wrong claims.
+
+## The presentation pass
+
+**What it was.** On 4 December 2026 the owner asked for the site's narrative, graphics, examples and appearance to be improved and for more ways to explore its subjects. A further session with the same coding agent did that work. One orchestrating model, Claude Fable 5.2, made the visual design and the figures and revised the home page, the part index pages, the Question, Physics and Synthesis pages and the appendix, and wrote the Explore part. Three helper agents running the same model, working in parallel from a written brief and one finished page as the pattern, revised the Consciousness, Beyond mechanism and Evidence pages.
+
+**What it added.**
+
+- A design of the site's own: typography, a color scheme matched to the figures, boxed worked examples, colored labels for the five status words, a rail showing the sections of the page, and previews of citations, glossary terms and toy models when the pointer rests on a link.
+- Nineteen figures, making 26: charts drawn from the toy models, three charts of numbers already given on the pages, and eight diagrams that restate a page's argument as a picture.
+- On each content page, a short note placing the page in the argument, one or two worked examples, and a closing section, "Explore further", with things to run, questions, sources to start with and pages to go to next.
+- A new part, [Explore](../explore/index.md), of four pages: reading paths, experiments with the toy models, trails through the sources, and questions for discussion. A summary table was added at the head of [Open questions](../synthesis/open-questions.md).
+
+**What it did not change.** No source was added or removed: the pages cite the same 802 keys, and the reference list is unchanged byte for byte. On the content pages every existing sentence, number, status label, citation and table was left as it was; comparing each page with the copy published before the pass shows lines added and none removed or altered. Three kinds of page are exceptions. The home page was rearranged: each of its seven findings is now given first in the shorter wording that the repository's README already used, with the original, fuller statement folded beneath it. The part index pages had their lists of pages reformatted. One sentence on the toy models page, about how figures are drawn, was rewritten. The two provisional pages received only a marker that styles their notices; nothing was added to their content.
+
+**How the additions were checked.** A worked example uses only numbers already on its page, numbers printed by a toy model, or arithmetic shown in the example, and where it is the site's own reasoning it carries the Project inference label. Every suggested change to a model was run before it was written down, and the outcome described is the one observed. Each list of "Sources to start with" names only sources the page already cites and describes them in terms the page already uses. The orchestrating model read every addition made by the helper agents against the unrevised pages and recomputed their arithmetic. The mechanical checks pass, and the site was test-built with the same versions as before.
+
+**What that leaves.** The additions were not independently reviewed. No second agent audited them against the research record as the original pages were audited, and nobody else read the orchestrating model's own additions. The notes that open each page, the questions, the reading paths and the trails are this site's own framing of its material. A diagram compresses a page into a few words for each box, so where a diagram and a page differ, the page governs. [Status and future evaluation](status.md) lists this pass among the things a reviewer should check.
 
 ## What went wrong and what was limited
 

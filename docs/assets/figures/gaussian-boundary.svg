@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 432" width="760" height="432" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="fig-title">Where entanglement has a classical model, and where it does not</title>
+<desc id="fig-desc">Two columns and a row beneath. Left, inside the Gaussian regime (Gaussian states, energies at most quadratic, position and momentum measurements), a classical ensemble with a limit on knowledge reproduces: entanglement, in any amount; the original Einstein-Podolsky-Rosen correlations; teleportation, dense coding, key distribution; no-cloning. Right, outside it, that model does not give: violation of a Bell inequality; contextuality; exponential computational speed-up; interference, and quantized energy. Beneath, three ways across, each a non-Gaussian ingredient: a higher-order interaction (an energy term of third order or more); a non-gaussian source (single photons fed into linear optics); a non-gaussian measurement (counting photons, or their parity).</desc>
+<rect x="0.5" y="0.5" width="759" height="431" rx="8" fill="#1a1a19" stroke="#313130"/>
+<text x="24" y="32" font-size="15" fill="#f0efec" text-anchor="start" font-weight="600">Where entanglement has a classical model, and where it does not</text>
+<text x="24" y="52" font-size="12" fill="#c3c2b7" text-anchor="start" font-weight="400">Linear dynamics makes entanglement on the left. What is distinctive about entanglement lies on the right.</text>
+<rect x="24" y="92" width="322" height="214" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<rect x="38" y="108" width="4" height="34" rx="2" fill="#3987e5"/>
+<text x="52" y="122" font-size="13" fill="#f0efec" text-anchor="start" font-weight="600">Inside the Gaussian regime</text>
+<text x="52" y="139" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">Gaussian states, energies at most quadratic,</text>
+<text x="52" y="154.4" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">measurements of position and momentum</text>
+<text x="40" y="181.8" font-size="11" fill="#898781" text-anchor="start" font-weight="400">A classical ensemble with a limit on knowledge reproduces:</text>
+<circle cx="46" cy="199.8" r="3.5" fill="#3987e5" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="58" y="203.8" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">entanglement, in any amount</text>
+<circle cx="46" cy="220.9" r="3.5" fill="#3987e5" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="58" y="224.9" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">the original Einstein-Podolsky-Rosen</text>
+<text x="58" y="241" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">correlations</text>
+<circle cx="46" cy="258.1" r="3.5" fill="#3987e5" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="58" y="262.1" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">teleportation, dense coding, key distribution</text>
+<circle cx="46" cy="279.2" r="3.5" fill="#3987e5" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="58" y="283.2" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">no-cloning</text>
+<rect x="414" y="92" width="322" height="214" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<rect x="428" y="108" width="4" height="34" rx="2" fill="#199e70"/>
+<text x="442" y="122" font-size="13" fill="#f0efec" text-anchor="start" font-weight="600">Outside it</text>
+<text x="442" y="139" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">At least one non-Gaussian state, measurement or</text>
+<text x="442" y="154.4" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">interaction</text>
+<text x="430" y="181.8" font-size="11" fill="#898781" text-anchor="start" font-weight="400">That classical model does not give:</text>
+<circle cx="436" cy="199.8" r="3.5" fill="#199e70" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="448" y="203.8" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">violation of a Bell inequality</text>
+<circle cx="436" cy="220.9" r="3.5" fill="#199e70" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="448" y="224.9" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">contextuality</text>
+<circle cx="436" cy="242" r="3.5" fill="#199e70" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="448" y="246" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">exponential computational speed-up</text>
+<circle cx="436" cy="263.1" r="3.5" fill="#199e70" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="448" y="267.1" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">interference, and quantized energy</text>
+<line x1="350" y1="199" x2="403" y2="199" stroke="#898781" stroke-width="1.5" stroke-linecap="round"/><polygon points="410,199 403,195.64 403,202.36" fill="#898781"/>
+<text x="24" y="340" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">Three ways across, each a non-Gaussian ingredient (necessary, not sufficient)</text>
+<rect x="24" y="354" width="232" height="58" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<text x="38" y="377" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">A higher-order interaction</text>
+<text x="38" y="396" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">an energy term of third order or more</text>
+<rect x="264" y="354" width="232" height="58" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<text x="278" y="377" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">A non-Gaussian source</text>
+<text x="278" y="396" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">single photons fed into linear optics</text>
+<rect x="504" y="354" width="232" height="58" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<text x="518" y="377" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">A non-Gaussian measurement</text>
+<text x="518" y="396" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">counting photons, or their parity</text>
+</svg>

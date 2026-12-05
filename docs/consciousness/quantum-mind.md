@@ -10,6 +10,9 @@ description: "The main proposals that tie consciousness to quantum physics, whic
 
 Quantum theories of mind differ widely. Some place experience in the collapse of a quantum state, some in entangled spins, some in the formation of superpositions, and one field borrows quantum mathematics with no claim about the brain. None has a confirmed experimental foothold in neural tissue.
 
+> [Function or substrate](function-or-substrate.md) argued that behavior cannot support a quantum theory of mind; only evidence from inside a system could. This page maps the proposals themselves: which quantum ingredient each one needs, and how each has fared against the evidence so far.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -48,6 +51,14 @@ Entanglement plays two supporting parts. Among microtubules and neurons it "allo
 ### The theory's numbers
 
 The 2014 version ties one conscious moment to 25 ms, a cycle of the 40 Hz gamma rhythm, which needs about 2 × 10^10 tubulins in superposition. With about 10^9 tubulins per neuron and 0.1 percent of them taking part, that is about 20,000 neurons ([Hameroff and Penrose 2014](../appendix/references.md#hameroff2014)). The 1996 version, on other assumptions, took 500 ms and about 1,000 neurons ([Hameroff and Penrose 1996](../appendix/references.md#hameroff1996b)).
+
+> **From tubulins to neurons, and what a briefer event would take.** The 2014 figures chain together by two divisions.
+>
+> - Tubulins taking part in each neuron: about 10^9 tubulins × 0.1 percent = 10^6.
+> - Neurons needed for a 25 ms event: 2 × 10^10 tubulins ÷ 10^6 in each neuron = 2 × 10^4, the 20,000 quoted above.
+>
+> Penrose's rule makes the lifetime shorter as more mass is superposed, so a briefer event needs a larger superposition. The proponents' suggestion that events of about 10^-6 s might suffice, reported under [Shared challenges](#shared-challenges), comes with about 10^14 tubulins by their own figures: 10^14 ÷ 10^6 = 10^8 neurons, against 2 × 10^4 for the 25 ms event, about 5,000 times as many. On these figures, shortening the event so that it fits inside a shorter decoherence time moves the difficulty from protection (E2) to scale (E3). That last step is **Project inference**; the numbers are the theory's and its proponents'.
+{: .example }
 
 ### The Gödel argument and its reception
 
@@ -134,6 +145,9 @@ David Chalmers and Kelvin McQueen built a collapse model on integrated informati
 - **E5, specificity.** The anesthesia evidence is behavioral and mixed: one unreplicated xenon result, a negative calcium test, microtubule-drug effects in both directions.
 - **E6, individuation.** Proposals that give entanglement the job of binding do not say where one subject's entanglement ends.
 
+![A table of six requirements, each with what it demands and a mark for how far the evidence goes. E1, creation, an interaction that makes the entanglement at a known rate: met in chemistry by radical pairs, with no entangling step observed in neural tissue. E2, protection, lasting long enough to matter or being remade often enough: possible in principle only for nuclear spins prepared far from equilibrium. E3, scale, spanning enough of the system to account for unity: proposals only, since nerve impulses are classical signals and it would need quantum carriers. E4, coupling, a physical path from the entangled parts to neuronal firing: proposed for several candidates and shown for none. E5, specificity, differing between conscious and unconscious states: the leads are behavioral, unreplicated or mixed in sign. E6, individuation, something that marks which entangled system is one subject: answered only by postulate, with no evidence. E1 and E2 are marked as met elsewhere or possible in principle, the other four as proposed only, and none as shown in neural tissue. A bracket joins E2 and E4 as in tension.](../assets/figures/six-requirements.svg)
+*The six requirements at a glance. The figure is drawn from [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md), where "Six requirements" states each one and "Assessment" gives the marks across every candidate carrier; the list above says where the proposals on this page stand on each.*
+
 ## Where this leaves the question
 
 Quantum theories of mind fit the seed question's "entanglement alone" poorly. The most developed, Orch OR, puts consciousness in a collapse process beyond ordinary quantum mechanics; others need only brief spin correlations, ordered field states or a mental bias on outcomes; and IIT's quantum extension does not require entanglement. The proposals that give entanglement a central role, Simon's spin network, Neven and colleagues' conjecture and Fisher's spins as others have enlisted them, each leave the creation, survival, scale and coupling of that entanglement in the brain to be shown.
@@ -152,6 +166,39 @@ This does not show that consciousness is classical; it shows hypotheses with spe
 | Quantum integrated information theory does not require entanglement for integration, and the leading consciousness-collapse model needs no coherence in neurons | **Established** | [Albantakis et al. 2023](../appendix/references.md#albantakis2023b), [Chalmers and McQueen 2022](../appendix/references.md#chalmers2022) |
 | Quantum cognition makes no claim about quantum processes in the brain | **Established** | [Busemeyer and Bruza 2012](../appendix/references.md#busemeyer2012) |
 | No current proposal meets all of E1 to E6, and the conflict between protection and coupling is common to all | **Project inference** | This page, shared challenges |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m12_spin_ensembles.py`. Part (a) gives the thermal polarization of phosphorus-31, the nucleus in Fisher's proposal, at body temperature: 4.0 × 10^-6 at 3 tesla. Parts (b) and (e) show that two uncoupled proton spins in thermal equilibrium at body temperature are in a product state, far from the threshold for entanglement. An entangled pair has to be made, which is what step 2 of Fisher's chain proposes and what E1 asks for.
+- Run `python3 models/m05_ephemeral_entanglement.py` and read part (c), which counts what renewal would buy (it is bookkeeping, not a mechanism): a pair re-prepared every 20 lifetimes is entangled 5 percent of the time. Add `100.0` to `PERIODS_OVER_DEATH_TIME` and predict the new row before running it.
+
+### Questions to take further
+{: .no_toc }
+
+- Orch OR needs entanglement among tubulins and must avoid entanglement with everything around them. What physical difference between the two would let a cell arrange one without the other?
+- Fisher's paper concerns the signaling of neurons and makes no claim about consciousness. What would have to be added to turn a mechanism for correlated firing into a theory of experience?
+- Radical-pair models end at a changed reaction yield. What is the shortest chain of known steps from a reaction yield to a neuron's firing, and where could it be tested?
+- Quantum cognition predicts survey results without any claim about brains. Could any behavioral result ever support a claim about quantum processes in neurons, and if not, what kind of result could?
+
+### Sources to start with
+{: .no_toc }
+
+- [Hameroff and Penrose 2014](../appendix/references.md#hameroff2014): the authors' own review of Orch OR, and the source of the theory's statements and numbers quoted on this page.
+- [Tegmark 2000](../appendix/references.md#tegmark2000) with [Hagan et al. 2002](../appendix/references.md#hagan2002): the decoherence calculation and the proponents' reply, the two ends of the dispute over lifetimes.
+- [Fisher 2015](../appendix/references.md#fisher2015) with [Player and Hore 2018](../appendix/references.md#player2018): the nuclear-spin proposal, and the spin-dynamics study that puts an upper bound of 37 minutes on the lifetime of entanglement between two Posner molecules.
+- [Donadi et al. 2021](../appendix/references.md#donadi2021): the underground test of gravity-related collapse, the one direct test this page describes.
+- [Atmanspacher 2024](../appendix/references.md#atmanspacher2020): the Stanford Encyclopedia entry on quantum approaches to consciousness, cited here for its judgments on Beck and Eccles and on quantum brain dynamics.
+
+### Where this continues
+{: .no_toc }
+
+- Each experimental claim about microtubules, set out one by one: [Coherence in neuronal microtubules](../evidence/microtubules.md).
+- The tests that could confirm or refute each proposal: [Experiments that could decide](../evidence/experiments.md).
+- The six requirements in full, with every candidate carrier scored: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md).
+- What remains unsettled, in order of how much an answer would change the verdict: [Open questions](../synthesis/open-questions.md).
 
 ---
 

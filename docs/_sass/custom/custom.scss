@@ -1,0 +1,1522 @@
+// EphemeralSentience: the site's own styles, layered on the Just the Docs theme.
+//
+// Colors come from the active scheme in _sass/color_schemes/ (ephemeral, the dark default, or
+// ephemeral-light). The fallbacks below keep the site readable under the theme's stock schemes too.
+// Written for the Sass that GitHub Pages runs (Ruby Sass 3.7): no @use, no math.div, and no min(),
+// max() or clamp() with mixed units outside calc().
+//
+// Contents
+//   1. Tokens            5. Page furniture (lede, In brief, contents, pager)
+//   2. Base and layout   6. Tables and status labels
+//   3. Sidebar, header   7. Figures
+//   4. Prose             8. Callouts
+//                        9. Home page and section pages
+//                       10. Previews, progress, lightbox (need assets/js/ephemeral.js)
+//                       11. Print and reduced motion
+
+// ---------------------------------------------------------------------------------------------
+// 1. Tokens
+// ---------------------------------------------------------------------------------------------
+
+$es-serif: georgia, serif !default;
+$es-display: georgia, serif !default;
+$es-rail-width: 15rem !default;
+$es-surface: $table-background-color !default;
+$es-surface-2: $base-button-color !default;
+$es-border-strong: $border-color !default;
+$es-text-2: $nav-child-link-color !default;
+$es-text-3: $nav-child-link-color !default;
+$es-accent: $link-color !default;
+$es-accent-ink: $link-color !default;
+$es-shadow: rgba(0, 0, 0, 0.2) !default;
+$es-selection: rgba($link-color, 0.3) !default;
+$es-green: #199e70 !default;
+$es-green-ink: #199e70 !default;
+$es-blue: #3987e5 !default;
+$es-blue-ink: #3987e5 !default;
+$es-orange: #d95926 !default;
+$es-orange-ink: #d95926 !default;
+$es-violet: #8f7de8 !default;
+$es-violet-ink: #8f7de8 !default;
+$es-amber: #c98500 !default;
+$es-amber-ink: #c98500 !default;
+$es-tint: 0.14 !default;
+
+$es-measure: 43rem; // the widest a paragraph runs
+$es-rail-gap: 2rem;
+$es-rail-at: 90rem; // the "On this page" rail appears from this viewport width
+$es-trio: $nav-width + $content-width + $es-rail-width; // sidebar + reading column + rail
+
+:root {
+  --es-bg: #{$body-background-color};
+  --es-bg-side: #{$sidebar-color};
+  --es-surface: #{$es-surface};
+  --es-surface-2: #{$es-surface-2};
+  --es-border: #{$border-color};
+  --es-border-strong: #{$es-border-strong};
+  --es-ink: #{$body-heading-color};
+  --es-text: #{$body-text-color};
+  --es-text-2: #{$es-text-2};
+  --es-text-3: #{$es-text-3};
+  --es-link: #{$link-color};
+  --es-accent: #{$es-accent};
+  --es-accent-ink: #{$es-accent-ink};
+  --es-shadow: #{$es-shadow};
+}
+
+// A hex color as it must be written inside a data URI: "#f0efec" becomes "%23f0efec".
+@function es-uri-color($color) {
+  @return "%23" + str-slice(inspect($color), 2);
+}
+
+// The site's mark, drawn in the scheme's own colors: a whole ring and a broken one, overlapping.
+$es-mark: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke-width='2.3'%3E%3Ccircle cx='12.5' cy='16' r='8.5' stroke='#{es-uri-color($body-heading-color)}'/%3E%3Ccircle cx='19.5' cy='16' r='8.5' stroke='#{es-uri-color($es-accent)}' stroke-dasharray='2.7 3.234' stroke-linecap='round'/%3E%3C/svg%3E";
+
+@mixin es-sans {
+  font-family: $body-font-family;
+  font-feature-settings: "kern", "liga", "calt";
+}
+
+@mixin es-eyebrow {
+  @include es-sans;
+
+  font-size: 0.6875rem !important;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+@mixin es-card {
+  background-color: var(--es-surface);
+  border: 1px solid var(--es-border);
+  border-radius: 10px;
+}
+
+// ---------------------------------------------------------------------------------------------
+// 2. Base and layout
+// ---------------------------------------------------------------------------------------------
+
+html {
+  scroll-padding-top: 1.5rem;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  color: var(--es-ink);
+  background: $es-selection;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--es-accent);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+// On wide screens the page is three columns: navigation, reading column, and an "On this page" rail
+// that assets/js/ephemeral.js builds from the page's table of contents. The theme centers two columns;
+// this centers three. Without the script the rail is absent and the page's own contents list stays.
+@media (min-width: $es-rail-at) {
+  .side-bar {
+    width: calc((100% - #{$es-trio}) / 2 + #{$nav-width});
+  }
+
+  .side-bar + .main {
+    margin-left: calc((100% - #{$es-trio}) / 2 + #{$nav-width});
+  }
+}
+
+.main-content-wrap {
+  @include mq(md) {
+    padding-top: 2.25rem;
+    padding-bottom: 3rem;
+  }
+}
+
+.main-header {
+  border-bottom-color: var(--es-border);
+}
+
+// ---------------------------------------------------------------------------------------------
+// 3. Sidebar and header
+// ---------------------------------------------------------------------------------------------
+
+.side-bar {
+  @include mq(md) {
+    border-right-color: var(--es-border);
+  }
+}
+
+.site-header {
+  @include mq(md) {
+    border-bottom-color: var(--es-border);
+  }
+}
+
+.site-title {
+  @include es-sans;
+
+  gap: 0.6rem;
+  font-size: 1.0625rem !important;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  color: var(--es-ink);
+
+  // The mark: a whole ring and a broken one, overlapping.
+  &::before {
+    flex: 0 0 auto;
+    width: 1.5rem;
+    height: 1.5rem;
+    content: "";
+    background: url("#{$es-mark}") center / contain no-repeat;
+  }
+
+  &:hover {
+    background-image: none;
+    opacity: 0.88;
+  }
+}
+
+.site-nav {
+  @include mq(md) {
+    padding-top: 1.75rem;
+  }
+}
+
+.nav-list {
+  .nav-list-item {
+    .nav-list-link {
+      color: var(--es-text-2);
+      border-left: 2px solid transparent;
+      transition: color 120ms ease, background-color 120ms ease;
+
+      &:hover {
+        color: var(--es-ink);
+        background-color: var(--es-surface);
+        background-image: none;
+      }
+
+      &.active {
+        font-weight: 600;
+        color: var(--es-ink);
+        background-color: var(--es-surface);
+        background-image: none;
+        border-left-color: var(--es-accent);
+      }
+    }
+
+    .nav-list-expander {
+      color: var(--es-text-3);
+
+      &:hover {
+        color: var(--es-ink);
+        background-image: none;
+      }
+    }
+
+    > .nav-list {
+      padding-left: 0;
+
+      .nav-list-item .nav-list-link {
+        padding-left: 2.75rem;
+        font-size: 0.8125rem !important;
+        line-height: 1.35;
+        padding-top: 0.4rem;
+        padding-bottom: 0.4rem;
+        min-height: 0;
+        color: var(--es-text-3);
+
+        &:hover,
+        &.active {
+          color: var(--es-ink);
+        }
+      }
+    }
+
+    // A part that holds the current page keeps its own name bright.
+    &.active > .nav-list-link:not(.active) {
+      color: var(--es-ink);
+      background: none;
+    }
+  }
+}
+
+.site-footer {
+  color: var(--es-text-3);
+  line-height: 1.5;
+
+  a {
+    color: var(--es-text-2);
+  }
+}
+
+.search-input {
+  @include mq(md) {
+    background-color: transparent;
+  }
+}
+
+.search-result-title,
+.search-result-doc-title {
+  color: var(--es-ink);
+}
+
+.breadcrumb-nav-list-item {
+  @include es-eyebrow;
+
+  color: var(--es-text-3);
+
+  a {
+    color: var(--es-text-3);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--es-ink);
+    }
+  }
+
+  &::after {
+    color: var(--es-border-strong);
+  }
+}
+
+// ---------------------------------------------------------------------------------------------
+// 4. Prose
+// ---------------------------------------------------------------------------------------------
+
+.main-content {
+  font-family: $es-serif;
+  font-size: 1.0625rem;
+  font-variant-numeric: oldstyle-nums proportional-nums;
+  line-height: $content-line-height;
+  color: var(--es-text);
+
+  @include mq(sm) {
+    font-size: 1.09375rem;
+  }
+
+  // Hold running text to a readable measure; tables, figures and cards take the full column.
+  > main > p,
+  > main > ul,
+  > main > ol,
+  > main > dl,
+  > main > blockquote,
+  > main > details,
+  > main > h1,
+  > main > h2,
+  > main > h3,
+  > main > h4 {
+    max-width: $es-measure;
+  }
+
+  p,
+  li {
+    hanging-punctuation: first;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: $es-display;
+    font-variant-numeric: lining-nums;
+    color: var(--es-ink);
+    text-wrap: balance;
+  }
+
+  h1 {
+    margin-top: 0.25em !important;
+    margin-bottom: 0.45em;
+    font-size: 2.25rem !important;
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+
+    @include mq(sm) {
+      font-size: 2.875rem !important;
+    }
+  }
+
+  h2 {
+    margin-top: 2.6em;
+    margin-bottom: 0.45em;
+    font-size: 1.5rem !important;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.008em;
+
+    @include mq(sm) {
+      font-size: 1.6875rem !important;
+    }
+  }
+
+  h3 {
+    margin-top: 2em;
+    margin-bottom: 0.35em;
+    font-size: 1.1875rem !important;
+    font-weight: 600;
+    line-height: 1.3;
+
+    @include mq(sm) {
+      font-size: 1.25rem !important;
+    }
+  }
+
+  h4 {
+    @include es-eyebrow;
+
+    margin-top: 2.2em;
+    color: var(--es-text-3);
+  }
+
+  strong {
+    font-weight: 650;
+    color: var(--es-ink);
+  }
+
+  a:not([class]) {
+    color: var(--es-link);
+    text-decoration-color: rgba($link-color, 0.38);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+    transition: text-decoration-color 120ms ease;
+
+    &:hover {
+      text-decoration-color: currentColor;
+    }
+  }
+
+  // Lists: quieter markers than the theme's.
+  ul > li::before {
+    color: var(--es-text-3);
+  }
+
+  ol > li::before {
+    @include es-sans;
+
+    top: 0.32em;
+    font-size: 0.75rem !important;
+    font-weight: 600;
+    color: var(--es-text-3);
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+
+  li {
+    margin: 0.4em 0;
+  }
+
+  // A quotation: the seed question, mostly.
+  blockquote {
+    margin: 1.6em 0;
+    padding: 0.2em 0 0.2em 1.4rem;
+    font-size: 1.08em;
+    font-style: italic;
+    line-height: 1.6;
+    color: var(--es-ink);
+    border-left: 2px solid var(--es-accent);
+
+    strong {
+      font-style: normal;
+    }
+
+    > p:first-child {
+      margin-top: 0;
+    }
+
+    > p:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  hr {
+    margin: 3.25rem 0 2rem;
+    background-color: var(--es-border);
+  }
+
+  code {
+    padding: 0.12em 0.36em;
+    font-size: 0.8em;
+    font-variant-numeric: normal;
+    color: var(--es-ink);
+    background-color: var(--es-surface-2);
+    border: 0;
+    border-radius: 4px;
+  }
+
+  div.highlighter-rouge,
+  figure.highlight {
+    margin: 1.4em 0;
+    border: 1px solid var(--es-border);
+    border-radius: 10px;
+
+    code {
+      padding: 0;
+      font-size: 0.8125rem;
+      line-height: 1.6;
+      background: none;
+    }
+
+    pre.highlight {
+      padding: 1rem 1.15rem;
+    }
+  }
+
+  // Displayed equations scroll sideways on a phone rather than overflow the page.
+  mjx-container[display="true"] {
+    max-width: 100%;
+    padding: 0.35em 0;
+    margin: 1.2em 0 !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+
+  .anchor-heading svg {
+    color: var(--es-text-3);
+  }
+
+  details {
+    margin: 1em 0;
+
+    > summary {
+      @include es-sans;
+
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--es-link);
+      list-style-position: inside;
+    }
+
+    &[open] > summary {
+      margin-bottom: 0.4em;
+    }
+  }
+
+  .footnotes {
+    @include es-sans;
+
+    font-size: 0.875rem;
+    color: var(--es-text-2);
+  }
+}
+
+// ---------------------------------------------------------------------------------------------
+// 5. Page furniture: the lede, "In brief", the contents list, the reading-order line
+// ---------------------------------------------------------------------------------------------
+
+.main-content {
+  // The lede: the paragraph under the page title (or under a status notice that follows the title).
+  h1 + p,
+  h1 + blockquote.notice + p {
+    margin-top: 0;
+    font-size: 1.17em;
+    line-height: 1.56;
+    color: var(--es-ink);
+  }
+
+  // "In brief": the page's conclusions, set as a card.
+  h2#in-brief {
+    @include es-eyebrow;
+
+    max-width: none;
+    padding: 1.15rem 1.4rem 0;
+    margin: 2rem 0 0;
+    color: var(--es-accent-ink);
+    background-color: var(--es-surface);
+    border: 1px solid var(--es-border);
+    border-bottom: 0;
+    border-radius: 10px 10px 0 0;
+
+    .anchor-heading {
+      display: none;
+    }
+
+    + ul {
+      max-width: none;
+      padding: 0.5rem 1.4rem 1.05rem 2.75rem;
+      margin: 0 0 2rem;
+      font-size: 0.97em;
+      line-height: 1.58;
+      background-color: var(--es-surface);
+      border: 1px solid var(--es-border);
+      border-top: 0;
+      border-radius: 0 0 10px 10px;
+
+      > li {
+        margin: 0.55em 0;
+
+        &::before {
+          margin-left: -1.35em;
+          color: var(--es-accent);
+          content: "\2192"; // rightwards arrow
+        }
+      }
+    }
+  }
+
+  // The page's own contents list.
+  h2#contents {
+    @include es-eyebrow;
+
+    margin-top: 2rem;
+    color: var(--es-text-3);
+  }
+
+  ul#markdown-toc {
+    @include es-sans;
+
+    padding-left: 0;
+    margin-top: 0.6rem;
+    margin-bottom: 2.25rem;
+    font-size: 0.875rem;
+    line-height: 1.4;
+    column-gap: 2rem;
+
+    @include mq(sm) {
+      columns: 2;
+    }
+
+    li {
+      margin: 0;
+      break-inside: avoid;
+
+      &::before {
+        content: none;
+      }
+    }
+
+    ul {
+      padding-left: 1rem;
+      margin: 0;
+    }
+
+    a {
+      display: block;
+      padding: 0.28rem 0;
+      color: var(--es-text-2);
+      text-decoration: none;
+
+      &:hover {
+        color: var(--es-ink);
+      }
+    }
+  }
+}
+
+// The reading-order line ("Previous: ... · Next: ...") that closes each page, set as two cards.
+// The script adds .es-pager; without it the line stays a sentence.
+.main-content p.es-pager {
+  @include es-sans;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+  max-width: none;
+  margin: 0;
+  font-size: 0.9375rem;
+
+  a {
+    @include es-card;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: 0.9rem 1.1rem;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--es-ink);
+    text-decoration: none;
+    transition: border-color 120ms ease, background-color 120ms ease;
+
+    &:hover {
+      background-color: var(--es-surface-2);
+      border-color: var(--es-border-strong);
+    }
+
+    > span {
+      @include es-eyebrow;
+
+      color: var(--es-text-3);
+    }
+  }
+
+  a.es-pager-next {
+    grid-column: 2;
+    align-items: flex-end;
+    text-align: right;
+  }
+
+  a.es-pager-prev {
+    grid-column: 1;
+  }
+}
+
+footer {
+  @include es-sans;
+
+  color: var(--es-text-3);
+
+  p {
+    max-width: $es-measure;
+  }
+
+  a:not([class]),
+  #back-to-top {
+    color: var(--es-text-2);
+  }
+}
+
+// ---------------------------------------------------------------------------------------------
+// 6. Tables and status labels
+// ---------------------------------------------------------------------------------------------
+
+.main-content table {
+  border-spacing: 0;
+}
+
+.table-wrapper {
+  margin: 1.5em 0 2em;
+  border: 1px solid var(--es-border);
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+.main-content {
+  th,
+  td {
+    @include es-sans;
+
+    padding: 0.65rem 0.9rem;
+    font-size: 0.84375rem !important;
+    font-variant-numeric: tabular-nums lining-nums;
+    line-height: 1.5;
+    vertical-align: top;
+    background-color: var(--es-surface);
+    border-bottom: 1px solid var(--es-border);
+    border-left: 0;
+  }
+
+  thead th {
+    @include es-eyebrow;
+
+    padding-top: 0.7rem;
+    padding-bottom: 0.7rem;
+    color: var(--es-text-3);
+    vertical-align: bottom;
+    background-color: var(--es-surface-2);
+    border-bottom: 1px solid var(--es-border);
+  }
+
+  tbody tr:last-of-type td {
+    padding-bottom: 0.65rem;
+  }
+
+  // The first column names the row.
+  tbody td:first-child {
+    color: var(--es-ink);
+  }
+
+  td code {
+    font-size: 0.92em;
+  }
+
+  // Tables of numbers set tight columns.
+  td[style*="text-align: right"],
+  th[style*="text-align: right"] {
+    white-space: nowrap;
+  }
+}
+
+// The five status labels. The script wraps each bold label in .es-status; the text is always
+// present, so the hue never carries the meaning alone.
+@mixin es-status($hue, $ink) {
+  color: $ink;
+  background-color: rgba($hue, $es-tint);
+  box-shadow: inset 0 0 0 1px rgba($hue, 0.34);
+}
+
+.es-status {
+  @include es-sans;
+
+  display: inline-block;
+  padding: 0.08em 0.5em 0.1em;
+  font-size: 0.78em;
+  font-weight: 650;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  vertical-align: 0.06em;
+  border-radius: 999px;
+
+  td & {
+    font-size: 0.75rem;
+  }
+}
+
+.main-content strong.es-status-established {
+  @include es-status($es-green, $es-green-ink);
+}
+
+.main-content strong.es-status-supported {
+  @include es-status($es-blue, $es-blue-ink);
+}
+
+.main-content strong.es-status-contested {
+  @include es-status($es-orange, $es-orange-ink);
+}
+
+.main-content strong.es-status-speculative {
+  @include es-status($es-violet, $es-violet-ink);
+}
+
+.main-content strong.es-status-inference {
+  @include es-status($es-amber, $es-amber-ink);
+}
+
+// The legend of the five labels (a list with class .es-legend).
+.main-content ul.es-legend {
+  @include es-sans;
+
+  max-width: none;
+  padding: 0;
+  margin: 1.2em 0 1.6em;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--es-text-2);
+
+  > li {
+    display: grid;
+    grid-template-columns: 9.5rem 1fr;
+    gap: 0.75rem;
+    align-items: baseline;
+    padding: 0.5rem 0;
+    margin: 0;
+    border-top: 1px solid var(--es-border);
+
+    &:last-child {
+      border-bottom: 1px solid var(--es-border);
+    }
+
+    &::before {
+      content: none;
+    }
+  }
+}
+
+// ---------------------------------------------------------------------------------------------
+// 7. Figures
+// ---------------------------------------------------------------------------------------------
+
+.main-content {
+  // A figure is an image followed, in the same paragraph, by its caption in italics.
+  p > img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 9px;
+  }
+
+  p.es-figure {
+    max-width: none;
+    margin: 2.2em 0 2.4em;
+  }
+
+  // kramdown puts a line break between the image and the caption that follows it on the next line.
+  p > img + br {
+    display: none;
+  }
+
+  p > img ~ em,
+  p.es-figure > em {
+    @include es-sans;
+
+    display: block;
+    max-width: $es-measure;
+    padding-left: 0.85rem;
+    margin-top: 0.85rem;
+    font-size: 0.84375rem;
+    font-style: normal;
+    line-height: 1.55;
+    color: var(--es-text-2);
+    border-left: 2px solid var(--es-border-strong);
+  }
+
+  p.es-figure > img {
+    cursor: zoom-in;
+  }
+}
+
+// ---------------------------------------------------------------------------------------------
+// 8. Callouts
+// ---------------------------------------------------------------------------------------------
+//
+// A callout is a blockquote with a class, written in Markdown as
+//
+//   > **Worked example: why no weighted sum computes exclusive-or.** Text ...
+//   {: .example }
+//
+// Kinds: .example (a worked example), .try (something to run), .thread (how the page connects to the
+// argument), .ask (questions to think about), .note, and .notice (a status notice on a provisional page).
+
+@mixin es-callout($hue, $ink, $label) {
+  border-left-color: $hue;
+  background-color: rgba($hue, $es-tint * 0.55);
+
+  &::before {
+    color: $ink;
+    content: $label;
+  }
+}
+
+.main-content blockquote.example,
+.main-content blockquote.try,
+.main-content blockquote.thread,
+.main-content blockquote.ask,
+.main-content blockquote.note,
+.main-content blockquote.notice {
+  max-width: none;
+  padding: 1rem 1.35rem 1.1rem;
+  margin: 1.9em 0;
+  font-size: 0.96em;
+  font-style: normal;
+  line-height: 1.62;
+  color: var(--es-text);
+  border: 1px solid var(--es-border);
+  border-left: 3px solid var(--es-border-strong);
+  border-radius: 4px 10px 10px 4px;
+
+  &::before {
+    @include es-eyebrow;
+
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  > p,
+  > ul,
+  > ol {
+    max-width: $es-measure;
+  }
+
+  > p:first-of-type {
+    margin-top: 0;
+  }
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+
+  .table-wrapper {
+    margin: 1em 0;
+  }
+}
+
+.main-content blockquote.example {
+  @include es-callout($es-blue, $es-blue-ink, "Worked example");
+}
+
+.main-content blockquote.try {
+  @include es-callout($es-green, $es-green-ink, "Try it");
+}
+
+.main-content blockquote.thread {
+  @include es-callout($es-accent, $es-accent-ink, "The thread so far");
+}
+
+.main-content blockquote.ask {
+  @include es-callout($es-violet, $es-violet-ink, "Questions to take further");
+}
+
+.main-content blockquote.note {
+  @include es-callout($es-text-3, $es-text-2, "Note");
+}
+
+.main-content blockquote.notice {
+  @include es-callout($es-orange, $es-orange-ink, "Provisional page");
+}
+
+// ---------------------------------------------------------------------------------------------
+// 9. Home page and section pages
+// ---------------------------------------------------------------------------------------------
+
+// The opening of the home page.
+.es-hero {
+  position: relative;
+  padding: 0.5rem 0 0.25rem;
+  margin-bottom: 1.5rem;
+
+  .es-hero-kicker {
+    @include es-eyebrow;
+
+    margin: 0 0 1rem;
+    color: var(--es-accent-ink);
+  }
+
+  h1 {
+    max-width: 46rem;
+    margin: 0 0 1.1rem !important;
+    font-size: 2.375rem !important;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+
+    @include mq(sm) {
+      font-size: 3.5rem !important;
+    }
+  }
+
+  .es-hero-question {
+    max-width: 41rem;
+    margin: 0 0 1rem;
+    font-size: 1.32em;
+    line-height: 1.5;
+    color: var(--es-ink);
+  }
+
+  .es-hero-sub {
+    max-width: 39rem;
+    margin: 0;
+    color: var(--es-text-2);
+  }
+
+  img.es-hero-art {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 2rem 0 0;
+    border-radius: 10px;
+  }
+
+  .es-hero-art-note {
+    @include es-sans;
+
+    max-width: $es-measure;
+    margin: 0.7rem 0 0;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    color: var(--es-text-3);
+  }
+}
+
+// Buttons in the hero and elsewhere.
+.es-actions {
+  @include es-sans;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin: 1.6rem 0 0;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.6rem 1.05rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--es-ink);
+    text-decoration: none;
+    background-color: var(--es-surface);
+    border: 1px solid var(--es-border-strong);
+    border-radius: 999px;
+    transition: background-color 120ms ease, border-color 120ms ease;
+
+    &:hover {
+      background-color: var(--es-surface-2);
+    }
+  }
+
+  a.es-primary {
+    color: #14110a;
+    background-color: var(--es-accent);
+    border-color: var(--es-accent);
+
+    &:hover {
+      filter: brightness(1.08);
+    }
+  }
+}
+
+// A grid of cards. Each card is a list item whose first link is its title.
+.main-content ul.es-cards,
+.main-content ol.es-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
+  gap: 0.9rem;
+  max-width: none;
+  padding: 0;
+  margin: 1.4em 0 2.2em;
+  counter-reset: es-card;
+
+  > li {
+    @include es-card;
+    @include es-sans;
+
+    position: relative;
+    padding: 1.05rem 1.2rem 1.15rem;
+    margin: 0;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: var(--es-text-2);
+    counter-increment: es-card;
+    transition: border-color 120ms ease, background-color 120ms ease;
+
+    &::before {
+      content: none;
+    }
+
+    &:hover {
+      background-color: var(--es-surface-2);
+      border-color: var(--es-border-strong);
+    }
+
+    > a:first-child,
+    > strong:first-child > a {
+      display: block;
+      margin-bottom: 0.3rem;
+      font-family: $es-display;
+      font-size: 1.1875rem;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--es-ink);
+      text-decoration: none;
+
+      // The whole card is the link's target.
+      &::after {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        content: "";
+        border-radius: 10px;
+      }
+    }
+
+    // Links other than the title stay clickable above the stretched title link.
+    a:not(:first-child) {
+      position: relative;
+      z-index: 1;
+    }
+  }
+}
+
+// Numbered cards: the page's number within its part, or (with .es-parts) the part's number, in the corner.
+.main-content ol.es-cards > li {
+  padding-top: 2.5rem;
+
+  &::before {
+    @include es-eyebrow;
+
+    position: absolute;
+    top: 1.05rem;
+    left: 1.2rem;
+    color: var(--es-accent-ink);
+    content: counter(es-card, decimal-leading-zero);
+  }
+}
+
+.main-content ol.es-cards.es-parts > li::before {
+  content: "Part " counter(es-card, upper-roman);
+}
+
+// A card's title and its description are written on two lines joined by a line break; the title is
+// already set as a block, so the break itself is not needed.
+.main-content .es-cards > li > br {
+  display: none;
+}
+
+// The short answer on the home page: numbered findings, each with its full statement folded away.
+.main-content ol.es-findings {
+  max-width: none;
+  padding: 0;
+  margin: 1.5em 0 2.5em;
+  counter-reset: es-finding;
+
+  > li {
+    position: relative;
+    padding: 1.15rem 0 1.15rem 3.4rem;
+    margin: 0;
+    border-top: 1px solid var(--es-border);
+    counter-increment: es-finding;
+
+    &:last-child {
+      border-bottom: 1px solid var(--es-border);
+    }
+
+    &::before {
+      position: absolute;
+      top: 1.05rem;
+      left: 0;
+      width: 2.2rem;
+      font-family: $es-display;
+      font-size: 1.75rem !important;
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--es-accent-ink);
+      text-align: left;
+      content: counter(es-finding);
+      font-variant-numeric: lining-nums;
+    }
+
+    > p {
+      max-width: $es-measure;
+      margin: 0.35em 0;
+    }
+
+    > p:first-child {
+      margin-top: 0;
+      font-family: $es-display;
+      font-size: 1.3125rem;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--es-ink);
+    }
+
+    > details {
+      max-width: $es-measure;
+      margin: 0.6em 0 0;
+
+      > p {
+        font-size: 0.95em;
+        color: var(--es-text);
+      }
+    }
+  }
+}
+
+// A row of headline figures.
+.es-stats {
+  @include es-sans;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 0;
+  padding: 0;
+  margin: 1.6em 0 2.2em;
+  list-style: none;
+  border-top: 1px solid var(--es-border);
+  border-bottom: 1px solid var(--es-border);
+
+  > li {
+    padding: 1rem 1rem 1.05rem 0;
+    margin: 0;
+    font-size: 0.8125rem;
+    line-height: 1.4;
+    color: var(--es-text-2);
+
+    &::before {
+      content: none !important;
+    }
+
+    > strong {
+      display: block;
+      margin-bottom: 0.15rem;
+      font-size: 1.75rem;
+      font-weight: 600;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--es-ink);
+      font-variant-numeric: lining-nums proportional-nums;
+    }
+  }
+}
+
+// Reading paths: a definition list of "if you are ..." and "read ...".
+.main-content dl.es-paths {
+  @include es-sans;
+
+  display: grid;
+  grid-template: auto / 1fr;
+  gap: 0;
+  max-width: none;
+  margin: 1.4em 0 2.2em;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+
+  @include mq(md) {
+    grid-template: auto / 13.5rem 1fr;
+  }
+
+  dt,
+  dd {
+    padding: 0.85rem 0;
+    margin: 0;
+    border-top: 1px solid var(--es-border);
+  }
+
+  dt {
+    grid-column: 1;
+    padding-bottom: 0;
+    font-weight: 650;
+    color: var(--es-ink);
+    text-align: left;
+
+    @include mq(md) {
+      padding-right: 1.25rem;
+      padding-bottom: 0.85rem;
+    }
+
+    &::after {
+      content: none;
+    }
+  }
+
+  dd {
+    grid-column: 1;
+    padding-top: 0.25rem;
+    color: var(--es-text-2);
+    border-top: 0;
+
+    @include mq(md) {
+      grid-column: 2;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--es-border);
+    }
+  }
+}
+
+// A part's opening question, under its title.
+.main-content p.es-part-question {
+  max-width: 40rem;
+  margin: 0 0 1.4rem;
+  font-family: $es-display;
+  font-size: 1.5rem;
+  font-style: italic;
+  line-height: 1.35;
+  color: var(--es-accent-ink);
+}
+
+// "Explore further" sections: sub-headings set as labels.
+.main-content h2#explore-further {
+  padding-top: 2.2rem;
+  margin-top: 3rem;
+  border-top: 1px solid var(--es-border);
+
+  ~ h3 {
+    @include es-eyebrow;
+
+    margin-top: 1.9rem;
+    margin-bottom: 0.5rem;
+    color: var(--es-accent-ink);
+  }
+}
+
+// ---------------------------------------------------------------------------------------------
+// 10. Previews, progress, lightbox (all built by assets/js/ephemeral.js)
+// ---------------------------------------------------------------------------------------------
+
+// A thin line under the top edge showing how far down the page the reader is.
+.es-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 60;
+  width: 100%;
+  height: 2px;
+  pointer-events: none;
+  background: var(--es-accent);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+// The "On this page" rail.
+.es-rail {
+  display: none;
+}
+
+@media (min-width: $es-rail-at) {
+  .es-rail {
+    @include es-sans;
+
+    position: fixed;
+    top: 6.25rem;
+    bottom: 2rem;
+    left: calc((100% - #{$es-trio}) / 2 + #{$nav-width + $content-width + $es-rail-gap});
+    display: block;
+    width: $es-rail-width - $es-rail-gap;
+    padding-right: 0.5rem;
+    overflow-y: auto;
+    font-size: 0.8125rem;
+    line-height: 1.35;
+    scrollbar-width: thin;
+
+    .es-rail-title {
+      @include es-eyebrow;
+
+      margin: 0 0 0.7rem;
+      color: var(--es-text-3);
+    }
+
+    ul {
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    ul ul a {
+      padding-left: 1.6rem;
+    }
+
+    a {
+      display: block;
+      padding: 0.32rem 0 0.32rem 0.8rem;
+      color: var(--es-text-3);
+      text-decoration: none;
+      border-left: 1px solid var(--es-border);
+      transition: color 120ms ease, border-color 120ms ease;
+
+      &:hover {
+        color: var(--es-ink);
+      }
+
+      &.es-current {
+        color: var(--es-ink);
+        border-left-color: var(--es-accent);
+      }
+    }
+  }
+
+  // With the rail showing, the page's own contents list is redundant.
+  .es-has-rail .main-content h2#contents,
+  .es-has-rail .main-content ul#markdown-toc {
+    display: none;
+  }
+}
+
+// Hover and focus previews of citations and glossary terms.
+.es-preview {
+  @include es-sans;
+
+  position: absolute;
+  z-index: 70;
+  width: 23rem;
+  max-width: calc(100vw - 2rem);
+  padding: 0.85rem 1rem 0.9rem;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--es-text);
+  background-color: var(--es-surface-2);
+  border: 1px solid var(--es-border-strong);
+  border-radius: 10px;
+  box-shadow: 0 10px 30px var(--es-shadow), 0 2px 6px var(--es-shadow);
+  opacity: 0;
+  transition: opacity 110ms ease;
+  pointer-events: none;
+
+  &.es-open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .es-preview-kind {
+    @include es-eyebrow;
+
+    margin: 0 0 0.35rem;
+    color: var(--es-accent-ink);
+  }
+
+  .es-preview-title {
+    margin: 0 0 0.3rem;
+    font-size: 0.9375rem;
+    font-weight: 650;
+    color: var(--es-ink);
+  }
+
+  p {
+    margin: 0;
+  }
+
+  a {
+    color: var(--es-link);
+  }
+}
+
+// A figure opened large.
+dialog.es-lightbox {
+  width: calc(100vw - 2rem);
+  max-width: 76rem;
+  max-height: calc(100vh - 2rem);
+  padding: 0.75rem;
+  overflow: auto;
+  color: var(--es-text);
+  background: var(--es-bg);
+  border: 1px solid var(--es-border-strong);
+  border-radius: 12px;
+
+  &::backdrop {
+    background: rgba(0, 0, 0, 0.72);
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    min-width: 44rem; // keeps a figure's text legible on a phone: scroll sideways instead of shrinking
+    height: auto;
+    border-radius: 8px;
+  }
+
+  form {
+    position: sticky;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: flex-end;
+    margin: 0 0 0.5rem;
+  }
+
+  button {
+    @include es-sans;
+
+    padding: 0.4rem 0.85rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--es-ink);
+    cursor: pointer;
+    background: var(--es-surface-2);
+    border: 1px solid var(--es-border-strong);
+    border-radius: 999px;
+  }
+}
+
+// ---------------------------------------------------------------------------------------------
+// 11. Print and reduced motion
+// ---------------------------------------------------------------------------------------------
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+}
+
+@media print {
+  .es-progress,
+  .es-rail,
+  .es-preview,
+  .es-actions {
+    display: none !important;
+  }
+
+  .main-content {
+    font-size: 11pt;
+  }
+
+  .main-content h2#in-brief,
+  .main-content h2#in-brief + ul,
+  .table-wrapper,
+  .main-content blockquote {
+    break-inside: avoid;
+  }
+}

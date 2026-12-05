@@ -10,6 +10,9 @@ description: "What brain imaging has and has not shown about entanglement, what 
 
 MRI works by steering the spins of atomic nuclei, and every PET scan creates photon pairs, most of them entangled from birth. This page keeps apart three things often run together: a 2022 claim that MRI may have witnessed entanglement in the living brain, what nuclear spins in warm tissue can hold, and the entanglement that PET produces but does not use. None shows entanglement doing anything for experience.
 
+> [Entanglement and entangled ensembles](../physics/entanglement.md) set the standard of proof: a correlation is not enough, and a witness must beat a bound that every unentangled state obeys. This page applies that standard to MRI, to PET, and to nuclear spins in warm tissue.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -71,6 +74,15 @@ $$ P = \tanh\left(\frac{\hbar \omega_0}{2 k T}\right) \approx \frac{\hbar \omega
 
 where ω₀ is 2π times the spins' precession frequency ν, so that ħω₀ = hν. For protons at 3 T, ν is 127.7 MHz, so hν = 6.63 × 10⁻³⁴ × 1.277 × 10⁸ ≈ 8.5 × 10⁻²⁶ J, against kT = 1.38 × 10⁻²³ × 310 ≈ 4.3 × 10⁻²¹ J at body temperature. Half their ratio gives P ≈ 9.9 × 10⁻⁶ ([toy model m12](../appendix/toy-models.md#m12)): of a million water protons, about 500,005 point one way and 499,995 the other.
 
+> **The same arithmetic outside the scanner.** Polarization is proportional to the field, so the calculation above can be repeated for other magnets, as [toy model m12](../appendix/toy-models.md#m12) does for protons at 310 K:
+>
+> - At 7 T: 2.3 × 10⁻⁵, an excess of about 23 protons in a million.
+> - At 3 T: 9.9 × 10⁻⁶, the excess of 10 in a million described above.
+> - At 50 µT, the strength of Earth's field: 1.6 × 10⁻¹⁰, an excess of fewer than 2 in ten billion.
+>
+> A head that is not in a scanner sits on the last line, where the thermal excess that MRI reads is 60,000 times smaller (3 T ÷ 50 µT). In Earth's field, then, thermal equilibrium leaves almost no nuclear-spin order at all; the sections below ask what other kinds of preparation can supply (**Project inference**).
+{: .example }
+
 ### Why thermal spin ensembles are not entangled
 
 For bulk water, the equilibrium state in a strong field is a [product state](../appendix/glossary.md#product-state) of single spins, and weak couplings between distant molecules create no significant terms that would break its separability ([Warren 2023](../appendix/references.md#kerskenscritiques)). For the few coupled spins in one molecule, [Braunstein et al. 1999](../appendix/references.md#braunstein1999) proved that any state of N spins within a distance ε of complete disorder is separable if
@@ -78,6 +90,16 @@ For bulk water, the equilibrium state in a strong field is a [product state](../
 $$ \varepsilon \le \frac{1}{1 + 2^{2N-1}} $$
 
 which is 1/9 for two spins, while thermal NMR has ε near 10⁻⁵; hence "NMR experiments performed to date have not produced genuinely entangled density matrices." The bound shrinks fast with N, so it does not alone settle a macroscopic sample, and its authors do not claim NMR cannot in principle produce entanglement. In toy model m12, two uncoupled protons in thermal equilibrium at 3 T and 310 K have a singlet fraction of 1/4 minus 2.4 × 10⁻¹¹, against an entanglement threshold of 1/2. That thermal nuclear spins in tissue are not entangled is **Established**.
+
+> **How fast the safe zone shrinks.** The bound above is 1 divided by one plus 2 raised to the power 2N − 1, and each added spin multiplies that power of 2 by four.
+>
+> - N = 2: 1 ÷ (1 + 8) = 1/9, about 0.11. Thermal NMR, near 10⁻⁵, is some ten thousand times inside it.
+> - N = 5: 1 ÷ (1 + 512), about 0.002.
+> - N = 10: 1 ÷ (1 + 524,288), about 2 × 10⁻⁶.
+> - N = 20: 1 ÷ (1 + 2³⁹), about 2 × 10⁻¹².
+>
+> For two spins the theorem settles the matter with room to spare. For larger groups the guaranteed region shrinks about fourfold with each spin, and a state that falls outside it is not thereby entangled: the bound guarantees separability where it applies and is no test for entanglement where it does not. That is why the bulk case above rests on a different argument, the product form of the equilibrium state, and why the bound "does not alone settle a macroscopic sample". The arithmetic is this site's.
+{: .example }
 
 ### Measured relaxation times
 
@@ -179,6 +201,39 @@ For the ephemeral sentience hypothesis the spin results cut both ways (**Project
 | The presence of entanglement inside a brain says nothing by itself about experience. | **Project inference** | This page, from the PET case and requirements E4 to E6 |
 | A credible in-vivo witness needs named subsystems, a derived separable bound, a classical control model, independent replication and dependence on conscious state. | **Project inference** | [Gärttner et al. 2018](../appendix/references.md#garttner2018), [Arias-Carrión et al. 2026](../appendix/references.md#ariascarrion2026) |
 | PET and MRI have contributed classical measurements that track loss of connectedness under anesthesia, and none of the studies cited presents its findings as suggesting a quantum mechanism. | **Supported** | [Alkire et al. 1995](../appendix/references.md#alkire1995), [Scheinin et al. 2021](../appendix/references.md#scheinin2021), [Boveroux et al. 2010](../appendix/references.md#boveroux2010), [Mashour 2024](../appendix/references.md#mashour2024) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m12_spin_ensembles.py`. Part (a) of its report is this page's polarization arithmetic for three nuclei at three fields; part (c) finds the singlet fraction of one half above which a noisy two-spin state is entangled; part (d) gives the parahydrogen fractions of the figure and its table.
+- In that script, change `PAIR_FIELD = 3.0` to `7.0` and predict part (e) before running it: does a stronger magnet bring two thermal spins closer to entanglement? It takes them further away. The singlet fraction goes from 2.4 × 10⁻¹¹ below one quarter to 1.3 × 10⁻¹⁰ below it, because lining two spins up along the field makes them less of a singlet, not more. All the model's checks still pass.
+
+### Questions to take further
+{: .no_toc }
+
+- Neither side of the MRI dispute has published a classical simulation of the sequence in tissue. What would such a simulation have to include for its failure to reproduce the bursts, or its success, to count?
+- The mediator argument was built for two named probes. Which two systems in a brain would play that part, and what correlation between them would be measured?
+- Parahydrogen made cold keeps its order when warmed and dissolved. What in a cell could do the work of the cold source, and how would one look for it?
+- On one hypothesis a PET scan makes hundreds of billions of entangled pairs inside the body, many of them in the brain when the head is scanned, and nobody supposes they alter experience. Which of the conditions at the end of [What entanglement in a brain does and does not show](#what-entanglement-in-a-brain-does-and-does-not-show) does each proposal on [Quantum theories of mind](../consciousness/quantum-mind.md) claim to meet?
+
+### Sources to start with
+{: .no_toc }
+
+- [Kerskens and López Pérez 2022](../appendix/references.md#kerskens2022), [Warren 2023](../appendix/references.md#kerskenscritiques) and [Kerskens and López Pérez 2023](../appendix/references.md#kerskens2023): the claim, the comment by the originator of the imaging method, and the authors' reply, all in one journal. Read the three together.
+- [Braunstein et al. 1999](../appendix/references.md#braunstein1999): the theorem that very noisy states of a few spins are separable, with its authors' own caution about what it does not show.
+- [Stevanato et al. 2015](../appendix/references.md#stevanato2015) and [Anwar et al. 2004](../appendix/references.md#anwar2004): the hour-long singlet lifetime, which claims no entanglement, and the parahydrogen experiment, which reports it. The difference between the two is the point of this page's section on singlets.
+- [Watts et al. 2021](../appendix/references.md#watts2021): the measurement of polarization entanglement in PET photons, and the estimate of how many annihilations a scan involves.
+- [Arias-Carrión et al. 2026](../appendix/references.md#ariascarrion2026): a review that treats the MRI observations as anomalies, not demonstrations, and asks for replication at several sites with blinded acquisition.
+
+### Where this continues
+{: .no_toc }
+
+- The experiments that separate nuclear spin from mass: [Isotopes, spins and radical pairs](isotopes-and-spins.md), which is not yet independently reviewed.
+- Why spin order lasts, and what that costs: [Decoherence and ephemerality](../physics/ephemerality.md).
+- The proposed in-vivo tests, set beside the others: [Experiments that could decide](experiments.md).
+- What news would change the standing of the MRI claim: the watch list on [Status and future evaluation](../appendix/status.md#watch-list).
 
 ---
 

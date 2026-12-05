@@ -10,6 +10,9 @@ description: "The site's answer to the seed question, reading by reading and fam
 
 This page answers the seed question. Read strictly, "kinetic and linear only" describes parts that never interact; physics shows that such dynamics creates no correlation, computation or entanglement between its parts, and no theory of consciousness reviewed here finds anything in it to work with. On broader readings the answer depends on which sense is meant and on which theory of consciousness is right. Of the three kinds of "more" that remain, classical nonlinear organization is the field's working assumption and has the best evidence; entanglement is not sufficient, and as a requirement it is a claim about substrate, about what counts as the same computation, or about speed, which present evidence neither supports nor excludes; views beyond mechanism are constrained in proportion to what they add to physics.
 
+> Five parts have done the work: the question was made precise, the physics settled what it can, the theories of consciousness stated their requirements, the views beyond mechanism were sorted by what they add, and the evidence was weighed. This page collects the result.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -25,6 +28,9 @@ This page answers the seed question. Read strictly, "kinetic and linear only" de
 
 - TOC
 {:toc}
+
+![A flow diagram. The seed question divides into two readings. Read strictly, nothing interacts: free motion creates no correlation, computation or entanglement between its parts, and the answer is no on every theory reviewed. Read broadly, effects only add: weighted sums only, and entanglement with an exact classical model; not on threshold theories, open on two. So the real choice is among three kinds of more: classical nonlinear organization, which has the evidence; quantum entanglement, which is not enough by itself and as a requirement is a claim about substrate, sameness of computation or speed; and something beyond physical mechanism, constrained in proportion to what it adds to physics. From entanglement an arrow leads to the ephemeral sentience hypothesis, examined and not endorsed.](../assets/figures/argument-map.svg)
+*The verdict as a map. The two tables below give it reading by reading and family by family, with the status of each step.*
 
 ## The verdict by reading
 
@@ -154,6 +160,39 @@ If entanglement did matter, warm matter would make most of it brief and in need 
 | Entanglement is not sufficient for consciousness; within standard quantum mechanics, requiring it is a claim about substrate, about what counts as the same algorithm, or about speed, not about what can be computed | **Project inference** | [Deutsch 1985](../appendix/references.md#deutsch1985), [Bernstein and Vazirani 1997](../appendix/references.md#bernstein1997), [Zanardi et al. 2004](../appendix/references.md#zanardi2004), [Function or substrate](../consciousness/function-or-substrate.md) |
 | No study has demonstrated entanglement, long-lived coherence or collapse dynamics in neural tissue, and the hints offered are unreplicated, disputed or of mixed sign | **Supported** | [Arias-Carrión et al. 2026](../appendix/references.md#ariascarrion2026), [Li et al. 2018](../appendix/references.md#li2018), [Warren 2023](../appendix/references.md#warren2023), [Khan et al. 2024](../appendix/references.md#khan2024), [Li et al. 2025](../appendix/references.md#li2025) |
 | Views beyond mechanism that add a force on ordinary matter or a bias on quantum outcomes meet tight bounds or null results, a consciousness-collapse law is untested, and views that add nothing are consistent with physics and predict little | **Supported** | [Lee et al. 2020](../appendix/references.md#lee2020), [Maier et al. 2018](../appendix/references.md#maier2018), [Chalmers and McQueen 2022](../appendix/references.md#chalmers2022), [Consciousness as fundamental, without a force](../beyond/consciousness-as-fundamental.md) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- The physics half of this verdict rests on results you can run: `python3 models/run_all.py` executes all twelve toy models and their 240 self-checks in about ten seconds.
+- The other half rests on this site's own reasoning. `python3 tools/claims_register.py --page synthesis/verdict.md` lists this page's claims with their labels, and `python3 tools/claims_register.py --status "Project inference"` lists every claim on the site that no published author stands behind in this form. Those are the ones to test first.
+
+### Questions to take further
+{: .no_toc }
+
+- Of the findings listed under [What would change this assessment](#what-would-change-this-assessment), which one would move you furthest, and is it the one most likely to be attempted?
+- The verdict rejects entanglement sufficiency partly because entanglement is common. Does that argument work against every sufficiency thesis, or only against those that fail to say which entanglement counts?
+- "Nothing found so far requires a quantum mechanism" is a judgment partly about absence. What would it take to turn an absence of evidence here into evidence of absence?
+- The site takes no position on the hard problem. Is a verdict on the seed question possible without one?
+
+### Sources to start with
+{: .no_toc }
+
+- [Arias-Carrión et al. 2026](../appendix/references.md#ariascarrion2026): the review that finds no demonstration of entanglement, long-lived coherence or collapse dynamics in neural tissue.
+- [Sarasso et al. 2015](../appendix/references.md#sarasso2015): the experiment with three anesthetics in which the complexity of the brain's response went with later reports of experience.
+- [Butlin et al. 2023](../appendix/references.md#butlin2023): the assessment that adopts computational functionalism as a working hypothesis and says why.
+- [Bartlett et al. 2012](../appendix/references.md#bartlett2012): the classical reconstruction behind the claim that Gaussian entanglement adds nothing a classical ensemble cannot match.
+- [Li et al. 2018](../appendix/references.md#li2018) with [Chen et al. 2020](../appendix/references.md#chen2021): the xenon isotope result that is the strongest hint of a spin mechanism, and a calcium isotope test that found no difference.
+
+### Where this continues
+{: .no_toc }
+
+- The conditional this site is named for: [The ephemeral sentience hypothesis](ephemeral-sentience.md).
+- What stays unsettled, in order of importance: [Open questions](open-questions.md).
+- The strongest objections to this verdict, from four directions: [Objections and replies](../appendix/objections.md).
+- The findings to watch, and what news would change each: the watch list on [Status and future evaluation](../appendix/status.md#watch-list).
 
 ---
 

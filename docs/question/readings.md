@@ -10,6 +10,9 @@ description: "Takes the seed sentence apart word by word, separates the senses o
 
 The seed sentence asks whether "kinetic and linear only" dynamics can produce consciousness in a way that quantum entanglement might. Its key words each have several technical meanings, and the answer changes with the reading. This page separates the readings, defines each, and says which ones the rest of the site uses.
 
+> The inquiry starts with one sentence. Before physics or philosophy can say anything about it, its words have to mean one thing at a time, and five of them do not. This page does that sorting; every later page relies on it.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -51,6 +54,14 @@ Example: two photons crossing empty space. Each evolves on its own, and the enta
 The Schrödinger equation is linear in the quantum state, but every closed quantum system obeys it, quantum computers included, so in that sense "linear only" would rule nothing out. This site calls it **Hilbert-space linearity**, never L1.
 
 **L2, causally linear.** Causes run in a chain: open-loop, feedforward, no feedback. Example: falling dominoes. The founders of cybernetics defined non-feedback (open-loop) behavior as behavior "in which there are no signals from the goal which modify the activity of the object in the course of the behavior" ([Rosenblueth et al. 1943](../appendix/references.md#rosenblueth1943)). The contrast is circular causation: "When this circularity of action exists between the parts of a dynamic system, feedback may be said to be present" ([Ashby 1956](../appendix/references.md#ashby1956)). Example: a thermostat. Rosenblueth and colleagues treated "linear (i.e., output proportional to input)" as an axis separate from feedback, so a feedback loop can be linear.
+
+> **Is a row of dominoes linear?** It depends on the sense, which is the reason for separating them.
+>
+> - In sense L2, yes. Each domino is knocked over by the one before it and nothing comes back: a chain.
+> - In sense L1, no. A domino falls only if it is pushed hard enough. Half a push does not give half a fall, and two half-pushes at different times do not add up to one: the response is a threshold, and a threshold is not a sum.
+>
+> Now take a thermostat whose heater responds in proportion to the temperature error. In sense L2 it is not linear, because the room's temperature feeds back to the heater. In sense L1 it is, because its response is proportional. So one system is linear only in the causal sense and the other only in the dynamical sense, and a sentence that calls either of them "linear" has not yet said anything definite. The examples are this site's.
+{: .example }
 
 **L3, linear algebra as the base-level description.** Levin writes: "Thinking we understand AIs ... because we know linear algebra is like thinking we understand cognition because we know the rules of chemistry" ([Levin 2026](../appendix/references.md#levin2026)). On this reading, "kinetic and linear only" means the chemistry of brains and the linear algebra of machines, and the point is that knowing the low-level rules is not understanding the system. Researchers who dissect such networks point out the nonlinear steps inside them ([Elhage et al. 2021](../appendix/references.md#elhage2021)), so L3 is a claim about the level of description, not about L1.
 
@@ -120,6 +131,37 @@ On the strict reading, physics answers part of the seed question: parts that nev
 | In current philosophy of science a mechanism can contain feedback loops and cycles | **Established** | [Craver et al. 2024](../appendix/references.md#craver2015) |
 | The paradigm room-temperature entangled ensemble is entangled only in collective variables, in a Gaussian state | **Established** | [Julsgaard et al. 2001](../appendix/references.md#julsgaard2001) |
 | The necessity and sufficiency readings of "entanglement alone" are logically independent, and Orch OR, which places the conscious event in collapse, fits neither cleanly | **Project inference** | [Hameroff and Penrose 2014](../appendix/references.md#hameroff2014); [Four families of answer](answers.md) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m01_free_particles.py`. It is the strict reading in numbers: two particles whose energy has no coupling term, a wave packet that spreads twentyfold, and entanglement that stays at zero; then one spring, and entanglement that rises and falls.
+- Before reading on, sort five systems by the senses above: a gas in a box, a laser beam crossing a room, a neuron, a thermostat, a weather system. For each, ask in which of the three senses it is kinetic and in which of the four it is linear. Most land on both sides of at least one line.
+
+### Questions to take further
+{: .no_toc }
+
+- The Schrödinger equation is linear in the quantum state, and this site sets that linearity aside because every closed quantum system obeys it. Is that the right call? What would the seed question become if Hilbert-space linearity were the sense intended?
+- The site reads "entanglement alone" in two ways, necessity and sufficiency. Is there a third reading on which entanglement is neither required nor enough but still does some of the work, and which page would have to answer it?
+- The mapping from phrases to formal objects is labeled as this site's own. Where is it most open to challenge?
+
+### Sources to start with
+{: .no_toc }
+
+- [Leibniz 1714](../appendix/references.md#leibniz1714): the mill argument, the classic statement of the mechanical picture and of the doubt that parts pushing on parts could explain a perception.
+- [Rosenblueth et al. 1943](../appendix/references.md#rosenblueth1943) and [Ashby 1956](../appendix/references.md#ashby1956): the founding texts of cybernetics, used here for the difference between a chain of causes and a loop.
+- [Strogatz 2015](../appendix/references.md#strogatz2015): the textbook statement that a linear system is the sum of its parts.
+- [Julsgaard et al. 2001](../appendix/references.md#julsgaard2001): the paradigm "entangled ensemble", two room-temperature vapor cells entangled in their collective spins.
+- [Levin 2026](../appendix/references.md#levin2026) with [Wolchover 2026](../appendix/references.md#wolchover2026): the paper and the column that the inquiry started from.
+
+### Where this continues
+{: .no_toc }
+
+- The readings arranged by what each lets the parts do to one another: [A ladder of dynamical regimes](regimes.md).
+- What each reading implies for consciousness, row by row: the first table of the [Verdict](../synthesis/verdict.md).
+- The terms themselves, in plain words: [kinetic](../appendix/glossary.md#kinetic) and [linear](../appendix/glossary.md#linear) in the glossary.
 
 ---
 

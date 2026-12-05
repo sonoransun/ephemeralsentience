@@ -1,0 +1,48 @@
+// EphemeralSentience, light. Use with: color_scheme: ephemeral-light in _config.yml, the color-scheme
+// meta tag in _includes/head_custom.html set to "light", and figures redrawn with
+//   python3 tools/make_figures.py --theme light
+// The figures' light surface is #fcfcfb; the page is a slightly warmer paper so they read as cards.
+
+$color-scheme: light;
+
+// What the theme reads
+$body-background-color: #f7f6f2;
+$sidebar-color: #f1f0eb;
+$body-heading-color: #0b0b0b;
+$body-text-color: #2b2a27;
+$link-color: #1c5cab;
+$nav-child-link-color: #52514e;
+$base-button-color: #efeee9;
+$btn-primary-color: #2a78d6;
+$code-background-color: #fcfcfb;
+$code-linenumber-color: #6f6d68;
+$feedback-color: #e9e8e2;
+$table-background-color: #fcfcfb;
+$search-background-color: #fcfcfb;
+$search-result-preview-color: #52514e;
+$border-color: #e1e0d9;
+
+// What custom.scss reads
+$es-surface: #fcfcfb;
+$es-surface-2: #f1f0eb;
+$es-border-strong: #c9c8c0;
+$es-text-2: #52514e;
+$es-text-3: #6f6d68;
+$es-accent: #b87400;
+$es-accent-ink: #8a5600;
+$es-shadow: rgba(40, 38, 30, 0.12);
+$es-selection: rgba(42, 120, 214, 0.22);
+
+$es-green: #1baf7a;
+$es-green-ink: #0b6b49;
+$es-blue: #2a78d6;
+$es-blue-ink: #1c5cab;
+$es-orange: #eb6834;
+$es-orange-ink: #a5401a;
+$es-violet: #6a4ce2;
+$es-violet-ink: #4c33b8;
+$es-amber: #eda100;
+$es-amber-ink: #7a5300;
+$es-tint: 0.12;
+
+@import "./vendor/accessible-pygments/github-light";

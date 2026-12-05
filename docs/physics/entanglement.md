@@ -10,6 +10,9 @@ description: "What entanglement is, how it differs from ordinary correlation, ho
 
 Entanglement is a precise property of a joint quantum state, not a loose word for connection. This page says what it is, what it can and cannot do, and what laboratory "entangled ensembles" are. Some entanglement is common, though how common depends on how a system is divided into parts, so, this project infers, whatever might matter for a mind would be a particular, usable kind of it.
 
+> [The last page](kinetic-and-linear.md) found the classical limit in linearity, not in motion. The seed question sets that regime against entanglement, so before the two can be compared this page says exactly what entanglement is, and what it is not.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -62,6 +65,24 @@ Mutual information counts all correlation; the coin-toss state shares one bit, l
 
 Some entangled correlations cannot be reproduced by any model in which each particle carries its own instructions and nothing passes between them. [Clauser et al. 1969](../appendix/references.md#clauser1969) turned Bell's theorem into a test for real experiments, called CHSH: each of two parties picks one of two measurements, each result is plus or minus one, and a combination S of four averaged products is formed. Local hidden-variable models keep S between −2 and 2; quantum mechanics allows up to 2√2 ≈ 2.83, a limit known as Tsirelson's bound ([Brunner et al. 2014](../appendix/references.md#brunner2014)). In [toy model m07](../appendix/toy-models.md#m07), all 16 deterministic local strategies give exactly ±2, random mixtures of them never exceed 2.000, and the singlet reaches 2.828.
 
+> **Why 2 is the limit for any local model.** Give each particle its own instruction sheet, fixed in advance: Alice's will answer A to her first measurement and A′ to her second, Bob's will answer B or B′, and every answer is +1 or −1. For that pair the CHSH quantity is
+>
+> $$ S = AB + AB' + A'B - A'B' = A\,(B + B') + A'\,(B - B') $$
+>
+> B and B′ are either equal or opposite. If equal, the second bracket is 0 and the first is ±2; if opposite, the first is 0 and the second is ±2. Either way S is +2 or −2 for every pair, so its average over any mixture of instruction sheets lies between −2 and 2. That is the whole bound.
+>
+> The singlet's correlation for directions an angle θ apart is −cos θ. With settings at 0°, 90°, 45° and −45°, three of the four pairs of directions are 45° apart and the fourth is 135° apart, so S = −0.7071 − 0.7071 − 0.7071 − 0.7071 = −2.828. The bound is **Established** ([Clauser et al. 1969](../appendix/references.md#clauser1969)); the derivation is the standard one, and the numbers are those of toy model m07.
+{: .example }
+
+![Two line charts against angle from 0 to 180 degrees. Left: the correlation of two spin measurements. A local model with a shared hidden direction gives a straight line from −1 to 1; the entangled singlet gives minus the cosine. They agree at 0, 90 and 180 degrees and differ between: at 45 degrees the local model gives −0.5 and the singlet −0.707. Right: the CHSH combination of four such correlations. The local model stays between −2 and 2; the singlet reaches −2.828 at 45 degrees and 2.828 at 135 degrees.](../assets/figures/bell-correlations.svg)
+*A local model can match the entangled pair at a few angles and nowhere between. The difference looks small in one correlation (left) and becomes a broken bound when four are combined (right) (toy model m07).*
+
+| Quantity | Local model | Singlet | Model key |
+|:--|--:|--:|:--|
+| Correlation for directions 45° apart | −0.5 | −0.7071 | `series.E_shared_vector`, `series.E_singlet` |
+| S at the settings 0°, 90°, 45°, −45° | −2.000 | −2.828 | `shared_vector_reference_S`, `singlet_reference_S` |
+| Largest size of S over all settings tried | 2.000 | 2.828 | `shared_vector_grid_max_abs_S`, `singlet_grid_max_abs_S` |
+
 Three experiments in 2015 agreed with quantum mechanics while closing the main loopholes together: electron spins 1.3 km apart gave S = 2.42 ± 0.20 from 245 trials, a probability of at most 0.039 under local realism ([Hensen et al. 2015](../appendix/references.md#hensen2015)); two photon experiments gave probabilities of 3.74 × 10⁻³¹ ([Giustina et al. 2015](../appendix/references.md#giustina2015)) and an adjusted 2.3 × 10⁻⁷ ([Shalm et al. 2015](../appendix/references.md#shalm2015)).
 
 What these results exclude is local hidden-variable theories (**Established**). They do not show a controllable faster-than-light influence, and no experiment can exclude a correlation between hidden variables and the experimenters' choice of settings; that minority view, superdeterminism, is defended by [Hossenfelder and Palmer 2020](../appendix/references.md#hossenfelder2020).
@@ -79,6 +100,9 @@ Entanglement, steering and Bell nonlocality are successively stronger, and for m
 | Above 1/√2 ≈ 0.707 | Violates the CHSH inequality |
 
 Sources: [Wiseman et al. 2007](../appendix/references.md#wiseman2007), [Quintino et al. 2015](../appendix/references.md#quintino2015), [Renner 2024](../appendix/references.md#renner2024), [Designolle et al. 2023](../appendix/references.md#designolle2023). For pure states the three notions coincide. Below the ladder lies quantum discord, a non-classical correlation that even separable states can carry ([Modi et al. 2012](../appendix/references.md#modi2012)). So "non-classical", "entangled" and "nonlocal" are three different claims.
+
+![A band from p = 0 to p = 1 divided into five parts, with the stretch from 0.66 to 0.74 enlarged beneath it. Up to one third the state is separable. From one third to one half it is entangled but cannot steer. From one half to at least 0.6875 it steers, yet a local model covers all projective measurements. The threshold for Bell nonlocality lies between 0.6875 and 0.6960. Above it the state is Bell-nonlocal, and above 1 over root 2, about 0.7071, it violates the CHSH inequality.](../assets/figures/correlation-ladder.svg)
+*The table above as a picture. Adding noise to a singlet takes away its abilities one at a time: first the violation of the standard Bell test, then Bell nonlocality of any kind, then steering, and only at one third the entanglement itself.*
 
 ## Measuring entanglement
 
@@ -103,6 +127,20 @@ $$ \tau_{AB} + \tau_{AC} \le \tau_{A(BC)} $$
 [Osborne and Verstraete 2006](../appendix/references.md#osborne2006) extended it to any number of qubits. This **[monogamy](../appendix/glossary.md#monogamy-of-entanglement)** depends on the measure: entanglement of formation is not monogamous ([Horodecki et al. 2009](../appendix/references.md#horodecki2009)).
 
 [Toy model m11](../appendix/toy-models.md#m11) gives the extremes. In the GHZ state, a superposition of 000 and 111, every pair has concurrence 0 while each qubit has tangle 1.000 with the other two. In the W state, one excitation shared three ways, each pair has concurrence 0.6667, and the pairwise tangles add to 0.4444 + 0.4444 = 0.8889, the qubit's whole tangle. In random pure states the share of qubit pairs entangled with each other falls from 100% for 3 qubits to 18.0% for 5 and 0% for 8 and 10, while each qubit's entanglement with the rest nears its maximum. [Kendon et al. 2002](../appendix/references.md#kendon2002b) found the same: "Above six qubits very few states have any pairwise entanglement". This concerns typical states; special states such as the W state, one excitation shared among the qubits, keep pairwise entanglement ([Dür et al. 2000](../appendix/references.md#dur2000)). [Entanglement from the beginning](../beyond/cosmic-entanglement.md) draws the cosmic consequences.
+
+![Two charts against the number of qubits, 3 to 10. Left: the share of qubit pairs entangled with each other falls from 100 percent for 3 qubits to 77.5 percent for 4, 18 percent for 5, under 1 percent for 6 and none for 8 and 10. Right: the mean entanglement of one qubit with all the rest rises from 0.504 to 0.692 nats, approaching the maximum ln 2 = 0.693.](../assets/figures/monogamy-random.svg)
+*Monogamy at work in random states: as more qubits share one state, each becomes more entangled with the rest taken together and less with any single partner (toy model m11; 20 random states of each size).*
+
+| Qubits | Pairs entangled with each other | One qubit with the rest (nats) |
+|--:|--:|--:|
+| 3 | 100% | 0.504 |
+| 4 | 77.5% | 0.598 |
+| 5 | 18.0% | 0.649 |
+| 6 | 0.67% | 0.666 |
+| 8 | 0% | 0.687 |
+| 10 | 0% | 0.692 |
+
+The most one qubit can share is ln 2 = 0.693 nats. Values from `series.random_entangled_fraction` and `series.random_mean_entropy`.
 
 ## Entangled ensembles in the laboratory
 
@@ -154,6 +192,41 @@ For the seed question, entanglement is a joint state that no local preparation p
 | The largest laboratory entangled ensembles found hold collective, spin-squeezed or single-excitation entanglement, not a cat state of the whole | **Supported** | [Julsgaard et al. 2001](../appendix/references.md#julsgaard2001), [Kong et al. 2020](../appendix/references.md#kong2020), [Fröwis et al. 2017](../appendix/references.md#frowis2017) |
 | Whether, and how much, a state is entangled depends on the division into subsystems | **Established** | [Zanardi et al. 2004](../appendix/references.md#zanardi2004), [Ding et al. 2023](../appendix/references.md#ding2023) |
 | Entanglement is cheap, while private, structured, long-lived and functional entanglement is expensive | **Project inference** | This page, from the sources above |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m07_chsh.py`. Its first table gives the largest S found for each kind of model: 2 for all 16 instruction sheets, for 10,000 random mixtures of them and for a model with a shared hidden direction, and 2.828 for the singlet. Run it with `--json` and look at `deterministic_S`: eight sheets give +2 and eight give −2, as the worked example says they must.
+- In that script, raise `MIXTURES = 10000` to `50000` and predict the largest S that any random mixture of local strategies reaches. More tries do not help: the bound is a ceiling, not an average.
+- Run `python3 models/m03_local_vs_interacting.py` and find the three-state table. Then change `SEED = 3` to any other number: the random rotations differ, and the entanglement of the Bell state still does not move.
+- In `models/m11_monogamy_dilution.py`, change `RANDOM_QUBIT_COUNTS = [3, 4, 5, 6, 8, 10]` to `[3, 4, 5, 6, 7, 8]` and predict the share of entangled pairs at 7 qubits before you run it.
+
+### Questions to take further
+{: .no_toc }
+
+- Whether a state is entangled depends on how the system is divided into parts. For a brain, what would fix the division: its anatomy, its dynamics, or the theory of consciousness one starts from?
+- Entanglement, steering and Bell nonlocality are different strengths of correlation. When a theory of mind appeals to "non-classical correlation", which strength does it need, and does it say?
+- The largest laboratory ensembles hold collective, squeezed or single-excitation entanglement. What would "private, structured, long-lived" entanglement in a tissue have to look like for a witness to certify it?
+
+### Sources to start with
+{: .no_toc }
+
+- [Horodecki et al. 2009](../appendix/references.md#horodecki2009): the standard review of entanglement, used throughout this page.
+- [Brunner et al. 2014](../appendix/references.md#brunner2014): a review of Bell nonlocality, including the limits 2 and 2√2.
+- [Hensen et al. 2015](../appendix/references.md#hensen2015): one of the three loophole-free Bell experiments of 2015, with electron spins 1.3 km apart.
+- [Coffman et al. 2000](../appendix/references.md#coffman2000): the proof that entanglement among three qubits cannot be freely shared.
+- [Julsgaard et al. 2001](../appendix/references.md#julsgaard2001) with [Kong et al. 2020](../appendix/references.md#kong2020): two entangled ensembles of about a trillion atoms or more, one Gaussian at room temperature and one hot and strongly interacting.
+- [Zanardi et al. 2004](../appendix/references.md#zanardi2004): why entanglement is relative to the choice of subsystems.
+
+### Where this continues
+{: .no_toc }
+
+- Where entanglement comes from and where it goes: [Interactions create, kinetics carries, environments dilute](create-carry-dilute.md).
+- The entanglement that a classical ensemble reproduces: [When entanglement has a classical model](linear-equivalence.md).
+- The argument that a unified experience needs an entangled basis: [The unity argument for entanglement](../consciousness/unity-argument.md).
+- "Everything is entangled", weighed: [Entanglement from the beginning](../beyond/cosmic-entanglement.md).
 
 ---
 

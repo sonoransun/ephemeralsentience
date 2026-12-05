@@ -10,6 +10,9 @@ description: "Why motion alone never entangles separate systems, how interaction
 
 This page is the quantum half of the site's claim about "kinetic and linear only" dynamics. Motion alone, however far it spreads a wave packet, never entangles distinguishable systems that do not interact. Entanglement is made by interactions, carried best by free motion, and diluted by the surroundings through the same kind of coupling that lets a system act.
 
+> [The last page](entanglement.md) said what entanglement is. This one follows a single piece of it through its life: where it comes from, how it travels, and where it goes. The answers decide what "kinetic only" can and cannot contribute.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -24,6 +27,9 @@ This page is the quantum half of the site's claim about "kinetic and linear only
 
 - TOC
 {:toc}
+
+![Three panels. First, two systems A and B joined by a coupling, with a link of entanglement between them: an interaction creates entanglement. Second, A and B far apart and moving away from each other, the link unchanged: free motion carries it. Third, A and B each surrounded by many small bodies, with links from each to its surroundings and only a faint link left between them: the surroundings dilute it.](../assets/figures/create-carry-dilute.svg)
+*The page in one picture. Only the first step makes entanglement between A and B; the second moves it without changing it; the third spreads it among so many partners that the pair keeps almost none.*
 
 ## Motion alone never entangles
 
@@ -72,6 +78,18 @@ A beam splitter, such as a half-silvered mirror, couples two light beams passive
 
 [Toy model m02](../appendix/toy-models.md#m02) shows what gets through, in Rényi-2 entanglement entropy. Laser-like inputs give zero to rounding. One photon in one port gives ln 2 = 0.6931 nats. A [squeezed state](../appendix/glossary.md#squeezed-state), light whose noise is pushed below the vacuum level in one variable, gives 0.4338 nats at squeezing r = 1, while laser light of the same brightness gives zero. The device turns nonclassicality already present in one beam into entanglement between two.
 
+![Horizontal bar chart of the entanglement between the two output beams of a beam splitter for six inputs. Classical inputs give zero: laser light with nothing in the other port, and two laser beams. Nonclassical inputs give more: squeezed light and nothing, 0.434 nats; one photon and nothing, 0.693 nats; one photon in each port, 0.693 nats; two photons in one port, 0.981 nats.](../assets/figures/beam-splitter.svg)
+*A passive linear device gives back, as entanglement, only the nonclassicality it was fed. Brightness does not help: the two laser inputs are the brightest here and yield nothing (toy model m02).*
+
+| Input to the beam splitter | Entanglement of the outputs (nats) | Model key |
+|:--|--:|:--|
+| Laser light in one port, nothing in the other | 0 | `renyi2_i_coherent_vacuum` |
+| Laser light in both ports | 0 | `renyi2_vi_coherent_coherent` |
+| Squeezed light (r = 1) in one port | 0.4338 | `renyi2_v_squeezed_vacuum` |
+| One photon in one port | 0.6931 | `renyi2_ii_fock_1_0` |
+| One photon in each port | 0.6931 | `renyi2_iii_fock_1_1` |
+| Two photons in one port | 0.9808 | `renyi2_iv_fock_2_0` |
+
 This does not mean linear coupling never entangles. A spring between two oscillators is just as linear in the sense L1, but it is not passive, and it entangles two uncoupled ground states, as m01 shows; in a chain of oscillators the entanglement appears when the coupling is switched on and then propagates ([Plenio et al. 2004](../appendix/references.md#plenio2004)). In quantum mechanics, then, interaction decides whether entanglement can be made. Whether it has an exact classical model is a separate question: entanglement made by linear couplings from Gaussian states, and probed only by Gaussian measurements such as position and momentum, has one, and escaping that model takes a non-Gaussian ingredient somewhere (a nonlinearity, a single photon, a photon-counting measurement), as the [classical-model page](linear-equivalence.md) explains.
 
 ## Free motion carries
@@ -115,6 +133,9 @@ Brain tissue gives a case: "Polarization-entangled photons traveling through bra
 
 The second dilution is [monogamy](../appendix/glossary.md#monogamy-of-entanglement): entanglement shared with many is thin for each. For qubits it holds exactly when measured by squared concurrence ([Coffman et al. 2000](../appendix/references.md#coffman2000); [Osborne and Verstraete 2006](../appendix/references.md#osborne2006)), as the [entanglement page](entanglement.md) explains. For random states, "Above six qubits very few states have any pairwise entanglement" ([Kendon et al. 2002](../appendix/references.md#kendon2002b)). In [toy model m11](../appendix/toy-models.md#m11) the share of entangled qubit pairs in random states falls from 100% for 3 qubits to 0% for 8 and 10, while each qubit's entanglement with the rest nears its maximum. A typical system whose parts have interacted widely ends up with each part entangled with the rest and with no other single part, though special states such as the W state keep pairwise entanglement (see the [cosmic-entanglement page](../beyond/cosmic-entanglement.md)).
 
+![Two line charts against circuit layer, 1 to 12, for 8 qubits. Left: the number of qubit pairs entangled with each other rises to 7 of 28 after layer 2, then falls to zero from layer 7 on. Right: the mean entanglement of one qubit with the other seven rises from 0.488 to 0.681 nats, close to the maximum ln 2 = 0.693.](../assets/figures/dilution.svg)
+*Dilution as it happens: eight qubits start unentangled and interact in pairs. Pairwise entanglement appears, peaks and is gone within a few rounds, while each qubit's entanglement with all the others climbs toward its maximum (toy model m11; the numbers are tabulated on the [toy models page](../appendix/toy-models.md#m11)).*
+
 ## The trade-off between keeping and using
 
 **Project inference:** the interactions that let a system act are the interactions that dilute its entanglement. The satellite photons kept theirs over 1,203 km because they touched almost nothing, and for the same reason they did nothing on the way. A coupling strong enough to let entangled degrees of freedom change a neuron's firing also lets the tissue learn their state. This is the tension between protecting entanglement and coupling it to neuronal firing, two of the six requirements (E2 and E4) of the [ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md).
@@ -141,6 +162,42 @@ The question becomes one of rates and lifetimes. If the answer is "briefly, over
 | Fisher's proposed molecular carrier between neurons, the Posner molecule, has no direct observation of the required entanglement, and its calculated lifetime is disputed | **Supported** | [Fisher 2015](../appendix/references.md#fisher2015), [Player and Hore 2018](../appendix/references.md#player2018), [Agarwal et al. 2023](../appendix/references.md#agarwal2023), [Ma and Wang 2026](../appendix/references.md#ma2026) |
 | Monogamy dilutes entanglement among many parts, so typical states of many widely interacting parts have little pairwise entanglement | **Established** | [Coffman et al. 2000](../appendix/references.md#coffman2000), [Osborne and Verstraete 2006](../appendix/references.md#osborne2006), [Kendon et al. 2002](../appendix/references.md#kendon2002b), [toy model m11](../appendix/toy-models.md#m11) |
 | The couplings that let entangled degrees of freedom act are the couplings that dilute them | **Project inference** | [Julsgaard et al. 2001](../appendix/references.md#julsgaard2001), [Krauter et al. 2011](../appendix/references.md#krauter2011), [Kong et al. 2020](../appendix/references.md#kong2020) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Create: `python3 models/m03_local_vs_interacting.py` switches on an interaction between two qubits and watches the concurrence climb from 0 to 1, while a local field of the same strength leaves it at zero.
+- Carry: in `models/m01_free_particles.py`, change `TRAP_W2 = 1.7` to `3.0`. The two particles now sit in very different traps; predict the entanglement between them before you run it.
+- Convert: in `models/m02_beam_splitter.py`, change `SQUEEZE_R = 1.0` to `0.5` and predict the entanglement of the outputs. The rule is ln cosh r.
+- Spread: in `models/m04_free_fermion_quench.py`, change `BLOCK_SITES = 16` to `8`. The ceiling halves, and the growth levels off sooner; one self-check, written for the 16-site block, will tell you it no longer applies.
+- Dilute: in `models/m11_monogamy_dilution.py`, change `CIRCUIT_LAYERS = 12` to `20`. Does pairwise entanglement ever come back?
+
+### Questions to take further
+{: .no_toc }
+
+- Free hopping creates entanglement between regions of sites and none between momentum modes. If a claim says "entanglement was created", what must it also say for the claim to be definite?
+- The hot rubidium vapor keeps its entanglement because of collisions, not in spite of them. Does that weaken the "warm, wet and noisy" objection to quantum effects in tissue, or only show that the objection is about something other than temperature?
+- This page infers that entanglement spanning a brain would need quantum carriers. What would count as observing such a carrier at work, as opposed to observing that it could exist?
+
+### Sources to start with
+{: .no_toc }
+
+- [Horodecki et al. 2009](../appendix/references.md#horodecki2009): the standard review, used here for what local operations can and cannot do to entanglement.
+- [Wang 2002](../appendix/references.md#wang2002): the theorem that a beam splitter cannot entangle classical light.
+- [Yin et al. 2017](../appendix/references.md#yin2017): entangled photons sent from a satellite to stations 1,203 km apart, the cleanest case of carrying.
+- [Calabrese and Cardy 2005](../appendix/references.md#calabrese2005): how entanglement between regions grows after a sudden change, and the picture of pairs flying apart.
+- [Tegmark 2000](../appendix/references.md#tegmark2000) with [Hagan et al. 2002](../appendix/references.md#hagan2002): the calculation that nerve impulses and microtubule states decohere quickly, and the reply from proponents of a quantum role for microtubules.
+- [Kong et al. 2020](../appendix/references.md#kong2020): the hot, strongly interacting vapor that this page records as a counterexample.
+
+### Where this continues
+{: .no_toc }
+
+- The numbers for how fast the surroundings act: [Decoherence and ephemerality](ephemerality.md).
+- The carriers that quantum theories of mind propose: [Quantum theories of mind](../consciousness/quantum-mind.md).
+- Protection against coupling, as two of six requirements: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md).
+- The entangled photon pairs in every PET scan: [MRI, PET and nuclear spins](../evidence/imaging.md).
 
 ---
 

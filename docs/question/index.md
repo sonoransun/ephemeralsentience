@@ -7,15 +7,22 @@ description: "Part I. Turns the seed sentence into precise questions and lays ou
 
 # The question
 
+What, exactly, is being asked?
+{: .es-part-question }
+
 The seed sentence is short, and almost every word in it can be read in more than one way. This part pins the words down and lays out the answers that the rest of the site weighs.
 
 "Kinetic" can mean matter in motion, or the bookkeeping of the kinetic theory of gases, or a system whose energy has no interaction terms. "Linear" can mean that effects add up, or that causes run in a chain with no feedback, or that the bottom-level description is linear algebra, or that a system sits near equilibrium, where flows are proportional to the forces that drive them. "Alone" can mean that only entanglement will do, or that entanglement by itself will do. The answer depends on the reading, and for several readings physics gives a definite one.
 
 ## Pages in this part
 
-1. [Reading the seed question](readings.md) takes the sentence apart word by word and fixes the definitions used everywhere else.
-2. [A ladder of dynamical regimes](regimes.md) arranges physical systems on seven rungs, from free motion to proposals that go beyond physics, says what each rung adds, and asks which rung each theory of mind needs.
-3. [Four families of answer](answers.md) names the positions, shows how they constrain one another, and says what would count as evidence for each.
+1. [Reading the seed question](readings.md)\
+   Takes the sentence apart word by word and fixes the definitions used everywhere else.
+2. [A ladder of dynamical regimes](regimes.md)\
+   Arranges physical systems on seven rungs, from free motion to proposals that go beyond physics, says what each rung adds, and asks which rung each theory of mind needs.
+3. [Four families of answer](answers.md)\
+   Names the positions, shows how they constrain one another, and says what would count as evidence for each.
+{: .es-cards }
 
 ## What this part establishes
 

@@ -10,6 +10,9 @@ description: "What any self-aware entity needs on any metaphysics, why those nee
 
 Whatever consciousness is made of, a self-aware entity needs more than experience: a boundary it maintains, a model of itself, and a memory that ties its moments together. This page argues that maintaining oneself and steering by a self-model need closed causal loops, that a robust memory also needs nonlinearity, and that entanglement as such supplies neither the self-model nor the memory. Carving separate selves out of a cosmic whole is unsolved in philosophy and in physics alike.
 
+> The pages before this one kept arriving at the same question, most sharply on [Entanglement from the beginning](cosmic-entanglement.md): what marks off one subject from the whole? This page asks what any self-aware entity needs, whatever consciousness is made of.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -58,7 +61,24 @@ Self-maintenance means correcting deviations from a goal, what Rosenblueth, Wien
 
 Loops are not enough for a robust memory, which also needs [nonlinearity](../appendix/glossary.md#nonlinearity). In a linear system with finitely many variables the fixed points form either a single point or a whole continuum, such as a line, never several isolated ones, and "Limit cycles are inherently nonlinear phenomena" [Strogatz 2015](../appendix/references.md#strogatz2015). So a linear loop can store a value only on such a continuum, which needs exact tuning: nothing pulls a disturbed state back, and any loss makes it drift. A robust choice among several separate states needs nonlinearity. In the site's toy model a linear system with loss keeps 2.1 × 10⁻⁹ of its starting value after 20 time units and always ends in the same state, while one added cubic term gives two possible end states, −1 and +1: the simplest memory [toy model m06](../appendix/toy-models.md#m06). In the strict kinetic-linear regime, where nothing interacts, there are no loops at all ([What kinetic, linear dynamics can and cannot do](../physics/kinetic-and-linear.md)).
 
+> **A memory that needs perfect tuning.** The simplest linear loop feeds a value back to itself: at each step the new value is the old one times a gain g.
+>
+> - With g exactly 1 the loop holds whatever it was given, 0.3 or 7 or anything else, and it holds a disturbed value just as faithfully as the original.
+> - With g = 0.99, one percent too low, the value shrinks to 0.99¹⁰⁰ = 0.37 of itself after 100 steps.
+> - With g = 1.01, one percent too high, it grows to 1.01¹⁰⁰ = 2.7 times itself in the same number of steps.
+>
+> A linear loop remembers only while its gain is exact, and then it remembers its errors too. The cubic system of [toy model m06](../appendix/toy-models.md#m06) behaves differently: starts at 0.5 and at 2 both end at +1, to within rounding, so a disturbance is corrected and the stored value survives it. The arithmetic is shown here; the conclusion is the **Established** result stated above.
+{: .example }
+
 One objection limits this. Over a bounded time a recurrent network can be unfolded into a loop-free copy with identical behavior: in the site's model a four-node network with a loop and its 41-node unfolded copy agree on all 1,024 input sequences of ten steps [toy model m09](../appendix/toy-models.md#m09). So the claim that a chain cannot maintain or steer itself concerns causal organization, not behavior; [Function or substrate](../consciousness/function-or-substrate.md) asks whether that difference matters.
+
+> **What it costs to remove the loop.** The looped network of [toy model m09](../appendix/toy-models.md#m09) has four nodes: an input and three threshold units, one of which holds the running result and feeds it back to the other two.
+>
+> - Unfolded over 10 steps, it needs a fresh copy of the three units for every step, 30 in all, plus the 10 input bits and one starting value: 41 nodes, with 60 connections where the loop had 6.
+> - Each further step adds four nodes and six connections, so a copy good for T steps has 4T + 1 nodes.
+>
+> The looped network is the same size however long it runs. The loop-free copy has to be built for a length chosen in advance, and it grows with that length. Over the chosen length the two cannot be told apart from outside: they agree on all 1,024 input sequences of ten steps. The counts are the model's; reading them as a difference of causal organization and not of behavior is **Project inference**, as the paragraph above says.
+{: .example }
 
 ## Entanglement holds no self-model
 
@@ -128,6 +148,41 @@ That leaves a coherent version of the ephemeral sentience hypothesis: experience
 | The decombination problem has no accepted solution | **Supported** | [Miller 2018](../appendix/references.md#miller2018), [Chalmers 2020](../appendix/references.md#chalmers2020), [Shani 2022](../appendix/references.md#shani2022) |
 | How a universal quantum state divides into subsystems is an open problem, with recent results pointing to non-uniqueness | **Contested** | [Tegmark 2015](../appendix/references.md#tegmark2015), [Cotler et al. 2019](../appendix/references.md#cotler2019), [Stoica 2022](../appendix/references.md#stoica2022), [Adil et al. 2026](../appendix/references.md#adil2026) |
 | None of these traditions of momentary selves derives the length of a moment from a lifetime of entanglement; Orch OR fits its 25 ms to the gamma rhythm | **Project inference** | [Ronkin 2026](../appendix/references.md#ronkin2026), [James 1890](../appendix/references.md#james1890), [Strawson 1997](../appendix/references.md#strawson1997), [Hameroff and Penrose 2014](../appendix/references.md#hameroff2014) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m09_unfolding.py` and read part (c). The looped network and its loop-free copy agree on all 10,240 output bits. In the control, one connection of the copy is cut, one of those that carry forward what the loop carried, and 1,280 bits come out wrong.
+- In that script, change `EXAMPLE_INPUT` to any ten bits, for instance ten ones. The two networks still print the same line, here the running parity 1 0 1 0 1 0 1 0 1 0.
+- Set `T_UNFOLD = 6` and shorten `EXAMPLE_INPUT` to six bits. The loop-free copy shrinks to 25 nodes and the looped network is still 4. Work out from the two sizes what each further step costs.
+- Run `python3 models/m06_linear_limits.py` and read part (c) for the memory claim of [Which ingredients need closed loops](#which-ingredients-need-closed-loops): one end state without the cubic term, two with it.
+
+### Questions to take further
+{: .no_toc }
+
+- A loop-free copy can match a looped system over any length fixed in advance. Does a self do anything that has no such length, so that the loop is needed in fact and not only in the wiring?
+- Does a list that every cell reads and changes close a loop at the level of the whole array? What would count as that system's own output returning as its own input?
+- If experience rode on brief entangled episodes while a classical loop kept the memory, which of the two would be the subject, and does the question have an answer?
+- The decombination problem and the factorization problem both ask what draws the line around one subject. Would solving the physical one narrow the answers to the philosophical one?
+
+### Sources to start with
+{: .no_toc }
+
+- [Metzinger 2003](../appendix/references.md#metzinger2003): *Being No One*, the self-model theory, on which what exists is not a self but the content of a transparent self-model.
+- [Maturana and Varela 1980](../appendix/references.md#maturana1980): the definition of an autopoietic system, and this page's source for the boundary and for self-maintenance.
+- [Friston 2018](../appendix/references.md#friston2018): the account of when self-evidencing becomes mind, with its suggestion that viruses are not conscious.
+- [Seth and Tsakiris 2018](../appendix/references.md#seth2018): selfhood grounded in the brain's prediction and control of the body's internal state.
+- [Tegmark 2015](../appendix/references.md#tegmark2015): the paper that asks why observers perceive one particular division of the world, and concludes that the factorization problem is not solved.
+
+### Where this continues
+{: .no_toc }
+
+- Whether a loop-free copy of a looped system would share its experience: [Function or substrate](../consciousness/function-or-substrate.md).
+- Individuation as the sixth requirement of the hypothesis the site is named for: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md).
+- What follows for machines and for short-lived observers: [Implications for machines, transient observers and ethics](../synthesis/implications.md).
+- More to run on loops and on memory: [Experiments with the toy models](../explore/lab.md).
 
 ---
 

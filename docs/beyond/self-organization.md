@@ -10,6 +10,9 @@ description: "Whether nature organizes itself toward life and mind, what self-or
 
 Matter organizes itself: convection cells, chemical stripes, living cells and brains build and keep order that no outside hand imposes. This page asks what that requires of the dynamics, whether any further drive points the process toward mind, and what "realization" could mean. The short answer is that self-organization is real, that it needs what kinetic, linear dynamics lacks, and that none of the modern scientific proposals for a law of increasing complexity names mind as its destination.
 
+> The last two pages weighed a force of consciousness and views that make consciousness fundamental without one. This page takes a third idea, that nature tends toward mind, and tests it against [what kinetic, linear dynamics can and cannot do](../physics/kinetic-and-linear.md).
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -46,6 +49,18 @@ Self-organization means order that arises from a system's own dynamics while ene
 **Requirement one: a through-flow of energy.** These are [dissipative structures](../appendix/glossary.md#dissipative-structure), ordered states kept up by a flow of energy that they degrade. Prigogine's theorem of minimum entropy production says that in "a 'strictly' linear theory" of irreversible processes, close to equilibrium, the steady states "are automatically stable" ([Prigogine 1978](../appendix/references.md#prigogine1978)). The instabilities that create dissipative structures therefore cannot occur there. Distance from equilibrium is not enough on its own: for chemical systems "autocatalytic steps are necessary (but not sufficient)". The theorem's reach is disputed. Jaynes reduced it to two lines and wrote "This is the entire content of his theorem" ([Jaynes 1980](../appendix/references.md#jaynes1980)), Landauer showed linear circuits whose steady state is not one of minimum entropy production ([Landauer 1975](../appendix/references.md#landauer1975)), and Anderson and Stein are summarized as asserting that there is "no developed theory of dissipative structures" ([Anderson and Stein 1987](../appendix/references.md#anderson1987)). Nobody disputes that the patterns form; the dispute is over how much the theory explains. Nor does any of this say order cannot exist near equilibrium: crystals do.
 
 **Requirements two and three: interaction and nonlinearity.** A dynamically [linear](../appendix/glossary.md#linear) system, in a sense distinct from Prigogine's near-equilibrium one, obeys superposition, and "a linear system is precisely equal to the sum of its parts" ([Strogatz 2015](../appendix/references.md#strogatz2015)). A finite-dimensional linear system has either one fixed point or a whole continuum of them, never several separate ones, and "Limit cycles are inherently nonlinear phenomena". In plain terms, it cannot choose between two stable states or sustain a rhythm whose size it sets for itself. A linear system with friction shrinks to 2.1 × 10⁻⁹ of its starting size by time 20 and always ends in the same single state; adding one cubic term gives two end states, −1 and +1, a one-bit memory. A van der Pol oscillator, a simple nonlinear circuit, reaches amplitude 2.009 from two starting points 40 times apart, while every linear oscillator keeps the 40:1 ratio forever ([toy model m06](../appendix/toy-models.md#m06)). Scanned over 601 parameter values, the linear map x → r x never settles into a repeating cycle longer than one step, whereas the logistic and sine maps, both with a quadratic maximum, run through a period-doubling cascade whose ratio converges to 4.669 ([toy model m08](../appendix/toy-models.md#m08)).
+
+![Four line charts in two rows. Top row, a state against time from six starting values between −2 and 2: in the linear system with friction every start decays to 0; with one cubic term added the negative starts end at −1 and the positive starts at +1. Bottom row, an oscillation against time from starts of 0.1 and 4: the linear oscillator keeps amplitudes 0.1 and 4, forty to one; the van der Pol oscillator settles at amplitude 2.009 from both.](../assets/figures/linear-limits.svg)
+*What the third requirement buys. With one nonlinear term a system can settle into one of two states, or find a rhythm whose size it sets for itself; a linear system does neither (toy model m06). The numbers are tabulated on [What kinetic, linear dynamics can and cannot do](../physics/kinetic-and-linear.md#what-linear-systems-cannot-do).*
+
+> **The smallest choice a system can make.** Take one variable x and three rules for how fast it changes.
+>
+> - Loss only: x shrinks at a rate equal to x. Every start decays toward zero, and after 20 time units a fraction e⁻²⁰ = 2.1 × 10⁻⁹ of it is left. One end state, whatever the start.
+> - Gain only: x grows at a rate equal to x. Every start runs away, multiplied by e²⁰ = 4.9 × 10⁸ in the same time. No end state.
+> - Gain with one cubic term: x changes at the rate x − x³. That rate is zero at three places, x = −1, 0 and +1. A little to either side of −1 or +1 the rate points back toward it, so those two states hold. A little to either side of 0 it points away, so the balance point between them does not.
+>
+> The third rule is the first that can end in one of two places, and which one depends on the sign of the start: a stored bit, and the simplest broken symmetry. No rule in which x enters only to the first power has two separate end states. The mathematics is standard and **Established**; the numbers are those of [toy model m06](../appendix/toy-models.md#m06).
+{: .example }
 
 Two subtleties matter. Turing's own analysis was linear, an assumption he called "justifiable in the case of a system just beginning to leave a homogeneous condition" ([Turing 1952](../appendix/references.md#turing1952)); pattern-formation theory starts from equations that are "typically ... nonlinear" ([Cross and Hohenberg 1993](../appendix/references.md#cross1993)). Linear analysis says which patterns start to grow; nonlinear terms decide which one survives. And a feedback loop can be linear: cybernetics treated linear versus nonlinear as a separate axis from feedback versus none ([Rosenblueth et al. 1943](../appendix/references.md#rosenblueth1943)). Linear negative feedback can hold a system at one set point. It cannot break a symmetry, store more than one state or keep its own rhythm.
 
@@ -104,6 +119,14 @@ There is a deflationary rival to most arguments for a drive toward mind: a selec
 
 Carter also stated a strong principle, that the universe "must be such as to admit the creation of observers within it at some stage" ([Carter 1974](../appendix/references.md#carter1974)). Barrow and Tipler went further with a Final Anthropic Principle: "Intelligent information-processing must come into existence in the Universe, and, once it comes into existence, it will never die out", flagged in their own index as speculative ([Barrow and Tipler 1986](../appendix/references.md#barrow1986)). Gardner called it "CRAP, the Completely Ridiculous Anthropic Principle" ([Gardner 1986](../appendix/references.md#gardner1986)). **Project inference:** the final principle is a teleological law in anthropic dress, while the weak principle undercuts an argument for a drive toward mind that starts from the bare fact that minds exist here, provided there are many places or histories in which they could have failed to arise; without such an ensemble the selection effect explains where we find ourselves, not why minds arose at all. Where there is such an ensemble, an argument for a drive needs a measured rate or direction that selection does not already explain.
 
+> **Why "minds exist here" cannot show a drive.** Picture two universes, each with very many planets on which minds might or might not arise.
+>
+> - In the first there is no drive, and minds arise on a few planets among a vast number.
+> - In the second a drive is at work, and minds arise on most planets.
+>
+> Now ask an observer in each universe what they find at home. Both give the same answer: a planet with minds on it, since an observer can only be on such a planet. The observation is certain under both stories, so it favors neither. What differs between the two universes is the share of planets without minds, and that is a rate, to be measured by looking elsewhere. With one known biosphere that rate is not in hand. This restates the weak anthropic principle as an example, and it is **Project inference**.
+{: .example }
+
 ## Where this leaves the question
 
 The seed question asks whether kinetic and linear dynamics can engender consciousness in a way entanglement alone might. Self-organization sharpens the answer. Every known way that matter builds order for itself, from convection to cells to whatever brains do, needs interactions, nonlinearity and a flow of energy. Strictly kinetic dynamics lacks the first and linear dynamics the second, so neither can build such order, let alone a mind; each can only carry organization made elsewhere. Entanglement offers no way round this: the only demonstrated "self-organized" entanglement is held in place by driven dissipation through a reservoir built for the purpose.
@@ -121,6 +144,40 @@ The seed question asks whether kinetic and linear dynamics can engender consciou
 | Self-organization does not by itself entail consciousness, on the free-energy principle's own account | **Supported** | [Friston 2018](../appendix/references.md#friston2018), [Kirchhoff and Froese 2017](../appendix/references.md#kirchhoff2017) |
 | A literal vital force has no empirical support | **Supported** | [O'Connor 2020](../appendix/references.md#oconnor2020), [McLaughlin 1992](../appendix/references.md#mclaughlin1992) |
 | A drive toward mind is not required by the evidence and not excluded as a principle about histories or boundary conditions | **Project inference** | This page; [Carter 1974](../appendix/references.md#carter1974), [Leiter and Weisberg 2012](../appendix/references.md#leiter2012) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m06_linear_limits.py` and read parts (c) and (d) against [What self-organization is and what it needs](#what-self-organization-is-and-what-it-needs): one end state or two, a borrowed amplitude or one the system sets for itself.
+- In that script, change `MU = 1.0` to `MU = 0.5` and predict the result before running it. The linear oscillators with loss and with gain now decay and grow at half the rate. The van der Pol oscillator still reaches one amplitude from both starts, 2.002 where it was 2.009: its size comes from the balance of gain and loss and hardly at all from their strength.
+- Run `python3 models/m08_feigenbaum.py` and read part (c). Over 601 values of r the linear map decays, grows or, at two special values, repeats whatever it was given; no cycle longer than one step attracts.
+
+### Questions to take further
+{: .no_toc }
+
+- Engineered dissipation makes an entangled state the place a system settles. What would a reservoir built by evolution, and not by an engineer, look like, and how would it be recognized in tissue?
+- With one known biosphere there is no frequency of outcomes to set against what physics alone predicts. What observations, of other worlds or of repeated origins in the laboratory, could supply one?
+- McShea's test separates a pushed trend from a spreading one by watching the minimum as well as the mean. What measurable quantity would stand in for body size in a test of a trend toward mind?
+- Friston ties mind to "temporal thickness or counterfactual depth". Can that depth be measured in a given system, so that the suggestion about viruses could be checked?
+
+### Sources to start with
+{: .no_toc }
+
+- [Prigogine 1978](../appendix/references.md#prigogine1978): the Nobel lecture on order beyond an instability, and the source of the theorem that steady states close to equilibrium are stable.
+- [Kraus et al. 2008](../appendix/references.md#kraus2008): the derivation of a dissipative process whose unique stationary state is a chosen entangled state.
+- [Wong et al. 2023](../appendix/references.md#wong2023): the proposal that functional information increases when many configurations of a system undergo selection for function. Its authors' reply to critics disclaims any goal.
+- [Friston 2018](../appendix/references.md#friston2018): the paper whose title asks whether self-organization entails self-consciousness, and whose answer is not in general.
+- [Carter 1974](../appendix/references.md#carter1974): the source of the weak and the strong anthropic principles.
+
+### Where this continues
+{: .no_toc }
+
+- The limits of linear dynamics, with the numbers behind the figure above: [What kinetic, linear dynamics can and cannot do](../physics/kinetic-and-linear.md).
+- Entanglement held steady by drive and dissipation, and what renewal would have to do in tissue: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md#regeneration).
+- Whether there are laws of increasing complexity that single out mind, as an open question: [Open questions](../synthesis/open-questions.md#are-there-laws-of-increasing-complexity-and-do-they-single-out-mind).
+- More to run: [Experiments with the toy models](../explore/lab.md).
 
 ---
 

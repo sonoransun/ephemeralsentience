@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 522" width="760" height="522" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="fig-title">Six requirements, and how far any candidate gets</title>
+<desc id="fig-desc">A table of six requirements with a mark for how far each is met. E1, creation: An interaction that makes the entanglement, at a known rate. Met in chemistry by radical pairs; no entangling step observed in neural tissue (met elsewhere or possible in principle). E2, protection: It lasts long enough to matter, or is remade often enough. Possible in principle only for nuclear spins prepared far from equilibrium (met elsewhere or possible in principle). E3, scale: It spans enough of the system to account for unity. Proposals only; nerve impulses are classical signals, so it would need quantum carriers (proposed only). E4, coupling: A physical path from the entangled parts to neuronal firing. Proposed for several candidates, shown for none (proposed only). E5, specificity: It differs between conscious and unconscious states. The leads are behavioral, unreplicated or mixed in sign (proposed only). E6, individuation: Something marks which entangled system is one subject. Answered only by postulate; no evidence (proposed only). None is shown in neural tissue. A bracket joins E2 and E4: isolation protects entanglement and disconnects it from neurons.</desc>
+<rect x="0.5" y="0.5" width="759" height="521" rx="8" fill="#1a1a19" stroke="#313130"/>
+<text x="24" y="32" font-size="15" fill="#f0efec" text-anchor="start" font-weight="600">Six requirements, and how far any candidate gets</text>
+<text x="24" y="52" font-size="12" fill="#c3c2b7" text-anchor="start" font-weight="400">What a version of the ephemeral sentience hypothesis would have to show.</text>
+<circle cx="31" cy="84" r="6.5" fill="#1a1a19" stroke="#199e70" stroke-width="1.5"/><circle cx="31" cy="84" r="6.5" fill="#199e70"/>
+<text x="44" y="88" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">shown in neural tissue: none so far</text>
+<circle cx="302.4" cy="84" r="6.5" fill="#1a1a19" stroke="#199e70" stroke-width="1.5"/><path d="M302.4 77.5a6.5 6.5 0 0 0 0 13z" fill="#199e70"/>
+<text x="315.4" y="88" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">met elsewhere, or possible in principle</text>
+<circle cx="599.56" cy="84" r="6.5" fill="#1a1a19" stroke="#199e70" stroke-width="1.5"/>
+<text x="612.56" y="88" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">proposed only</text>
+<text x="24" y="120" font-size="11" fill="#898781" text-anchor="start" font-weight="400">Requirement</text>
+<text x="168" y="120" font-size="11" fill="#898781" text-anchor="start" font-weight="400">What it demands</text>
+<text x="402" y="120" font-size="11" fill="#898781" text-anchor="start" font-weight="400">Where the evidence stands</text>
+<line x1="24" y1="132" x2="664" y2="132" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<text x="24" y="154" font-size="12.5" fill="#898781" text-anchor="start" font-weight="600">E1</text>
+<text x="52" y="154" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Creation</text>
+<text x="168" y="153" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">An interaction that makes the</text>
+<text x="168" y="169.1" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">entanglement, at a known rate</text>
+<text x="432" y="153" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Met in chemistry by radical pairs; no</text>
+<text x="432" y="169.1" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">entangling step observed in neural</text>
+<text x="432" y="185.2" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">tissue</text>
+<circle cx="410" cy="150" r="6.5" fill="#1a1a19" stroke="#199e70" stroke-width="1.5"/><path d="M410 143.5a6.5 6.5 0 0 0 0 13z" fill="#199e70"/>
+<line x1="24" y1="197.3" x2="664" y2="197.3" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<text x="24" y="219.3" font-size="12.5" fill="#898781" text-anchor="start" font-weight="600">E2</text>
+<text x="52" y="219.3" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Protection</text>
+<text x="168" y="218.3" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">It lasts long enough to matter, or is</text>
+<text x="168" y="234.4" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">remade often enough</text>
+<text x="432" y="218.3" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Possible in principle only for nuclear</text>
+<text x="432" y="234.4" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">spins prepared far from equilibrium</text>
+<circle cx="410" cy="215.3" r="6.5" fill="#1a1a19" stroke="#199e70" stroke-width="1.5"/><path d="M410 208.8a6.5 6.5 0 0 0 0 13z" fill="#199e70"/>
+<line x1="24" y1="247.3" x2="664" y2="247.3" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<text x="24" y="269.3" font-size="12.5" fill="#898781" text-anchor="start" font-weight="600">E3</text>
+<text x="52" y="269.3" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Scale</text>
+<text x="168" y="268.3" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">It spans enough of the system to</text>
+<text x="168" y="284.4" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">account for unity</text>
+<text x="432" y="268.3" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Proposals only; nerve impulses are</text>
+<text x="432" y="284.4" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">classical signals, so it would need</text>
+<text x="432" y="300.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">quantum carriers</text>
+<circle cx="410" cy="265.3" r="6.5" fill="#1a1a19" stroke="#199e70" stroke-width="1.5"/>
+<line x1="24" y1="312.6" x2="664" y2="312.6" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<text x="24" y="334.6" font-size="12.5" fill="#898781" text-anchor="start" font-weight="600">E4</text>
+<text x="52" y="334.6" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Coupling</text>
+<text x="168" y="333.6" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">A physical path from the entangled</text>
+<text x="168" y="349.7" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">parts to neuronal firing</text>
+<text x="432" y="333.6" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Proposed for several candidates, shown</text>
+<text x="432" y="349.7" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">for none</text>
+<circle cx="410" cy="330.6" r="6.5" fill="#1a1a19" stroke="#199e70" stroke-width="1.5"/>
+<line x1="24" y1="362.6" x2="664" y2="362.6" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<text x="24" y="384.6" font-size="12.5" fill="#898781" text-anchor="start" font-weight="600">E5</text>
+<text x="52" y="384.6" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Specificity</text>
+<text x="168" y="383.6" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">It differs between conscious and</text>
+<text x="168" y="399.7" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">unconscious states</text>
+<text x="432" y="383.6" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">The leads are behavioral, unreplicated</text>
+<text x="432" y="399.7" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">or mixed in sign</text>
+<circle cx="410" cy="380.6" r="6.5" fill="#1a1a19" stroke="#199e70" stroke-width="1.5"/>
+<line x1="24" y1="412.6" x2="664" y2="412.6" stroke="#2c2c2a" stroke-width="1" stroke-linecap="butt"/>
+<text x="24" y="434.6" font-size="12.5" fill="#898781" text-anchor="start" font-weight="600">E6</text>
+<text x="52" y="434.6" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">Individuation</text>
+<text x="168" y="433.6" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">Something marks which entangled</text>
+<text x="168" y="449.7" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">system is one subject</text>
+<text x="432" y="433.6" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Answered only by postulate; no</text>
+<text x="432" y="449.7" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">evidence</text>
+<circle cx="410" cy="430.6" r="6.5" fill="#1a1a19" stroke="#199e70" stroke-width="1.5"/>
+<path d="M672 222.3h10v115.3h-10" fill="none" stroke="#898781" stroke-width="1.5"/>
+<text x="690" y="276.95" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">in</text>
+<text x="690" y="291.95" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">tension</text>
+<text x="24" y="486.6" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">E2 and E4 pull against each other: the isolation that protects entanglement also cuts it off from the</text>
+<text x="24" y="502.7" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">neurons it would have to act on.</text>
+</svg>

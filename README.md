@@ -8,7 +8,7 @@ EphemeralSentience is an inquiry into one question:
 
 In plain terms: can matter that only moves, and whose effects only add up, give rise to consciousness? Or does consciousness need what quantum entanglement seems to offer and nothing else does: a state of the whole that is not built from states of the parts?
 
-The answer is written as a website, published at <https://sonoransun.github.io/ephemeralsentience/> from the [`docs/`](docs/) folder of this repository. It has 43 pages, about 118,000 words (not counting the reference list), and cites 798 sources, each matched to an authoritative record of the publication; how fully each source's claims were checked varies, as the status section below explains. This README says what the site concludes, how it was made and checked, and what is known to be unfinished, which the site itself records on [Status and future evaluation](https://sonoransun.github.io/ephemeralsentience/appendix/status.html).
+The answer is written as a website, published at <https://sonoransun.github.io/ephemeralsentience/> from the [`docs/`](docs/) folder of this repository. It has 47 pages, about 150,000 words (not counting the reference list) and 26 figures, and cites 798 sources, each matched to an authoritative record of the publication; how fully each source's claims were checked varies, as the status section below explains. This README says what the site concludes, how it was made and checked, and what is known to be unfinished, which the site itself records on [Status and future evaluation](https://sonoransun.github.io/ephemeralsentience/appendix/status.html).
 
 ## The short answer
 
@@ -26,9 +26,9 @@ The full argument, with sources and status labels, starts at the [home page](htt
 
 | Path | What it is |
 |:--|:--|
-| `docs/` | The source of the site: 43 Markdown pages in six parts plus an appendix, the GitHub Pages configuration (dark color scheme), and seven figures |
+| `docs/` | The source of the site: 47 Markdown pages in six parts, an Explore part and an appendix; the GitHub Pages configuration; the site's own design (`_sass/`, with a dark and a light color scheme, and a small script of reading aids in `assets/js/`); and 26 figures |
 | `models/` | Twelve short Python programs (standard library only) that make the physics claims concrete; each checks itself, 240 checks in all |
-| `tools/` | `check_docs.py` (links, anchors, citations, build-breaking syntax), `build_references.py` (rebuilds the reference list from the research record), `make_figures.py` (redraws the figures, six from model output and one from values typed in from the dossiers; dark by default), `reading_order.py` (rewrites the Previous/Next lines), `claims_register.py` (lists every claim in the claims tables by status label), `preview.sh` (builds or serves the site locally) |
+| `tools/` | `check_docs.py` (links, anchors, citations, build-breaking syntax), `build_references.py` (rebuilds the reference list from the research record), `make_figures.py` (redraws the 26 figures: fourteen charts from model output, four charts from values typed in from the pages and the dossiers, and eight diagrams that restate pages; dark by default), `reading_order.py` (rewrites the Previous/Next lines), `claims_register.py` (lists every claim in the claims tables by status label), `preview.sh` (builds or serves the site locally) |
 | `research/` | The working record behind the site: the plan and its corrections, the 29 research dossiers with how each source was verified, the original candidate lists, the item-level lists of what review left open (`open-items/`), and digests of the two source articles the inquiry started from |
 
 The site's parts, each linked to its page on the published site:
@@ -41,11 +41,12 @@ The site's parts, each linked to its page on the published site:
 | [Beyond mechanism](https://sonoransun.github.io/ephemeralsentience/beyond/) | Levin's "Platonic space" hypothesis, a fundamental force of consciousness, consciousness as fundamental without a force, self-organization to realization, entanglement from the Big Bang, how self-aware entities arise |
 | [Evidence](https://sonoransun.github.io/ephemeralsentience/evidence/) | Quantum biology, anesthesia (molecular and brain-wide), microtubule coherence, MRI and PET and nuclear spins, isotope and spin effects, the experiments that could decide |
 | [Synthesis](https://sonoransun.github.io/ephemeralsentience/synthesis/) | The verdict, the ephemeral sentience hypothesis, implications for machines and ethics, open questions |
+| [Explore](https://sonoransun.github.io/ephemeralsentience/explore/) | Reading paths, experiments to run with the toy models, trails through the sources, questions for discussion |
 | [Appendix](https://sonoransun.github.io/ephemeralsentience/appendix/) | Methodology, toy models, objections and replies, status and future evaluation, glossary, references |
 
 ## Methodology and approach
 
-The site was produced on 30 November 2026 in one working session with an AI coding agent (Claude Code), at the direction of the repository's owner. An orchestrating model (Claude Fable 5.2) wrote the plan and the checking tools and coordinated subagents that did the research, model building, drafting and review in parallel. Part-way through, at the owner's request, the subagents were switched to Claude Opus 5.5, and for the final wrap-up (step 10) the whole session was switched to Claude Sonnet 5.5. The full account, including what went wrong, is on the [Methodology page](https://sonoransun.github.io/ephemeralsentience/appendix/methodology.html). In outline:
+The site was produced on 30 November 2026 in one working session with an AI coding agent (Claude Code), at the direction of the repository's owner; a second session on 4 December 2026 revised its presentation (step 11). An orchestrating model (Claude Fable 5.2) wrote the plan and the checking tools and coordinated subagents that did the research, model building, drafting and review in parallel. Part-way through, at the owner's request, the subagents were switched to Claude Opus 5.5, and for the final wrap-up (step 10) the whole session was switched to Claude Sonnet 5.5. The full account, including what went wrong, is on the [Methodology page](https://sonoransun.github.io/ephemeralsentience/appendix/methodology.html). In outline:
 
 1. **Read the question.** The seed sentence was taken apart word by word and each ambiguous word given several precise readings.
 2. **Write a shared plan.** One document fixed the vocabulary, a ladder of regimes, a table of 22 physics results, five status labels, a page map and the writing rules, so that pages written in parallel would read as one work (`research/plan/SPINE.md`).
@@ -57,6 +58,8 @@ The site was produced on 30 November 2026 in one working session with an AI codi
 8. **Reconcile and review across pages.** Reviewers' notes on inconsistencies between pages were applied page by page. The synthesis pages were then written and reviewed. Six read-only reviewers then read across the site by subject and reported 91 findings. Per-page editors weighed each against the record, applied most in whole or in part, and declined the rest with reasons.
 9. **Check mechanically.** Every link, anchor and citation key is checked by script, and the site was test-built with the versions of Jekyll (3.10.0) and kramdown (2.4.0) that GitHub Pages uses and the pinned version of the Just the Docs theme (0.12.0). These checks catch broken structure, not wrong claims.
 10. **Wrap up.** The notes that review had left open (134 from the page reviewers and 87 from the final editing stages) were triaged, the last matching edits were checked by a further reader, and the page *Status and future evaluation* was written and independently reviewed. Two pages that earlier stages could not finish or review carry notices.
+
+11. **Revise the presentation (4 December 2026).** A later session, directed by Claude Fable 5.2 with three helper agents on the same model, added the site's visual design, 19 figures, worked examples, an "Explore further" section on each content page and the four-page Explore part. No source was added, and on the content pages no existing sentence, number, label or citation was changed. The additions were checked by the directing model and mechanically, and were not independently reviewed.
 
 Every principal claim on a content page carries one of five labels, and each content page ends with a table of its main claims (the incomplete anesthesia page has no such table): **Established**, **Supported**, **Contested**, **Speculative** or **Project inference**. The last marks the site's own reasoning, which readers should check before relying on it.
 
@@ -70,6 +73,7 @@ Every principal claim on a content page carries one of five labels, and each con
 - **Where to look first.** 53 of the 213 rows in the claims tables are labeled Project inference, the site's own reasoning. `python3 tools/claims_register.py --status "Project inference"` lists them for an outside reviewer.
 - **Web search ran out part-way through the research.** After that, the search for critiques and recent work relied on citation databases, so it is incomplete in places. Each dossier says where.
 - **Many sources were read at abstract level only**, because full texts were paywalled or blocked. Each dossier records which, and 82 claims attributed to 72 cited sources were left unchecked because too little of the source could be read.
+- **The presentation pass was not independently reviewed.** The worked examples, figures, "Explore further" sections and Explore pages added on 4 December 2026 were checked by the model that directed the pass and by the mechanical checks only. The status page says what to check and lists a few inconsistencies in the earlier text that the pass noticed and left alone.
 - **No new experiments and no peer review.** The site organizes published work and its own reasoning. Nobody outside this process has reviewed it.
 - **Left for the owner.** No license has been chosen; add one before inviting reuse. The site tells readers to report errors by opening an issue on the repository but gives no link to it.
 
@@ -85,7 +89,7 @@ Each page's address is its path under `docs/` with `.md` replaced by `.html`, fo
 
 ### Color scheme
 
-The site opens in the dark color scheme of the Just the Docs theme: `color_scheme: dark` in `docs/_config.yml`, a matching `color-scheme` meta tag in `docs/_includes/head_custom.html`, and figures drawn on a dark surface. To switch to the light scheme, set `color_scheme: light`, change the meta tag to `content="light"`, and redraw the figures with `python3 tools/make_figures.py --theme light`.
+The site opens in its own dark color scheme, layered on the Just the Docs theme: `color_scheme: ephemeral` in `docs/_config.yml` (defined in `docs/_sass/color_schemes/ephemeral.scss`), matching `color-scheme` and `theme-color` meta tags in `docs/_includes/head_custom.html`, and figures drawn on a dark surface. To switch to the light scheme, set `color_scheme: ephemeral-light`, change the two meta tags as the comment beside them says, and redraw the figures with `python3 tools/make_figures.py --theme light`. The site's own styles are in `docs/_sass/custom/custom.scss`, written for the version of Sass that GitHub Pages runs. The reading aids in `docs/assets/js/ephemeral.js` (status labels, the "On this page" rail, previews of citations and glossary terms, figure zoom) are optional: every page reads correctly without them.
 
 ### Preview locally
 
@@ -103,7 +107,7 @@ The script installs the gems into `docs/vendor/` on first run (not tracked by gi
 ```
 python3 tools/check_docs.py           # links, anchors, citations, build-breaking syntax
 python3 models/run_all.py             # run all twelve models and their 240 checks
-python3 tools/make_figures.py         # redraw the figures: six from the models' output, one from typed-in values (dark; --theme light for light)
+python3 tools/make_figures.py         # redraw the 26 figures (dark; --theme light for light; --out DIR to write elsewhere)
 python3 tools/build_references.py audit   # report cited sources missing from the dossiers or not verified, and the second-check counts (changes nothing)
 python3 tools/build_references.py build   # rebuild docs/appendix/references.md from research/dossiers
 python3 tools/reading_order.py        # rewrite the Previous/Next line on every page

@@ -10,6 +10,9 @@ description: "Seven rungs of physical dynamics, from free motion to proposals be
 
 Physical systems can be ranked on a ladder of seven rungs by what their dynamics lets the parts do to one another. Nonlinearity marks the key boundary twice, among classical systems and among quantum ones.
 
+> [Reading the seed question](readings.md) left "kinetic and linear only" with a strict reading and a broad one. This page gives the two readings an address, the bottom two rungs of a ladder, so that every later claim can say which rung it is about.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -28,6 +31,9 @@ Physical systems can be ranked on a ladder of seven rungs by what their dynamics
 
 Each rung adds one ingredient to those below.
 
+![A ladder of seven rungs, drawn from the top down. Rung 6, beyond physical mechanism, adds non-physical causes or principles. Rung 5, beyond unitary quantum mechanics, adds objective collapse. Rung 4, non-classical quantum, adds Bell-nonlocal correlations, contextuality and quantum computational advantage. Rung 3, nonlinear, closed-loop and driven, adds feedback, attractors, rhythms and self-organized patterns. Rung 2, nonlinear and open-loop, adds thresholds, collisions and logic gates in a chain. Rung 1, linear coupling, adds interaction whose effects add. Rung 0, free motion: nothing interacts. A line between rungs 1 and 2 marks nonlinearity, the classical dividing line; a line between rungs 3 and 4 marks a non-Gaussian ingredient, the quantum dividing line. Rungs 0 and 1 are boxed as what "kinetic and linear only" covers. A last column names the theories whose essential ingredient can first exist at each rung.](../assets/figures/ladder.svg)
+*The ladder, with the two dividing lines and the seed question's own regime boxed. The right-hand column is this site's reading of the lowest rung at which each theory's essential ingredient can exist; the table at the end of this page gives the detail.*
+
 | Rung | Name | What it adds |
 |:--|:--|:--|
 | 0 | Free motion | Nothing interacts |
@@ -39,6 +45,16 @@ Each rung adds one ingredient to those below.
 | 6 | Beyond physical mechanism | Non-physical causes or principles |
 
 The seed question asks whether rungs 0 and 1 can do what rung 4 is hypothesized to do.
+
+> **Placing a system on the ladder.** Ask four questions in order and stop at the first "no".
+>
+> 1. Do the parts act on one another at all? If not, rung 0: an ideal gas between collisions.
+> 2. Does anything respond out of proportion, with a threshold, a collision or a switch? If not, rung 1: masses on springs, light in a beam splitter.
+> 3. Does any output come back as an input, with energy flowing through to keep it going? If not, rung 2: a row of dominoes, a calculation run once through a chain of gates.
+> 4. Does describing what it does need quantum states that no classical model reproduces? If not, rung 3: a pendulum clock, a living cell, a brain as neuroscience models it.
+>
+> A pendulum clock answers yes, yes, yes, no: its escapement is a switch, the swing regulates the escapement that drives it, and a falling weight supplies the energy. So it sits on rung 3, which is why it settles into the same swing from many different pushes. A laser beam crossing an empty room answers no at the first question. The procedure is this site's summary of the rungs, not a classification found in the literature (**Project inference**).
+{: .example }
 
 ## The seven rungs
 
@@ -129,6 +145,39 @@ Except on integrated information theory, which accepts a loop of simple units, a
 | Orch OR places the conscious event in objective collapse (rung 5), with entanglement in a supporting role | **Established** | [Hameroff and Penrose 2014](../appendix/references.md#hameroff2014) |
 | Nonlinearity marks the boundary twice, classically and quantum mechanically (exact for continuous variables, an analogy for qubits) | **Project inference** | [Strogatz 2015](../appendix/references.md#strogatz2015), [Bartlett et al. 2012](../appendix/references.md#bartlett2012), [Gottesman 1998](../appendix/references.md#gottesman1998) |
 | The rung each theory needs, and its verdict on strictly linear systems where the theory is silent | **Project inference** | [Butlin et al. 2023](../appendix/references.md#butlin2023), [Oizumi et al. 2014](../appendix/references.md#oizumi2014) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Rung 0 against rung 1: `python3 models/m01_free_particles.py` shows free flight creating no entanglement and a spring creating some.
+- Rung 1 against rungs 2 and 3: `python3 models/m06_linear_limits.py` shows what one nonlinear term adds: exclusive-or, a stored bit, a rhythm with its own amplitude.
+- Rung 1 against rung 4: `python3 models/m10_squeezed_pairs.py` makes as much entanglement as you like with a linear (quadratic) Hamiltonian, then fails to beat the classical bound of 2 on a Bell test using position and momentum measurements.
+- All twelve at once: `python3 models/run_all.py`.
+
+### Questions to take further
+{: .no_toc }
+
+- The ladder orders regimes by what the dynamics lets the parts do. Rung 6 views that add nothing to the dynamics "sit beside every rung". Does that make them compatible with every answer, or untouched by the question?
+- Where does a present-day digital computer sit: on the rung of its hardware, or on the rung of the computation it runs? [Function or substrate](../consciousness/function-or-substrate.md) argues that theories disagree about which matters.
+- The quantum dividing line is exact for continuous variables and only an analogy for qubits. What would a single statement covering both look like, and is one available?
+
+### Sources to start with
+{: .no_toc }
+
+- [Strogatz 2015](../appendix/references.md#strogatz2015): what linear systems lack, the ground for the line between rungs 1 and 2.
+- [Fredkin and Toffoli 1982](../appendix/references.md#fredkin1982): computation from colliding balls, which shows that motion is not what limits the lower rungs.
+- [Bartlett et al. 2012](../appendix/references.md#bartlett2012): the classical reconstruction of Gaussian quantum mechanics, the ground for the quantum line.
+- [Bassi et al. 2013](../appendix/references.md#bassi2013): a review of collapse models, the content of rung 5.
+- [Butlin et al. 2023](../appendix/references.md#butlin2023): an assessment of what the scientific theories of consciousness require, used here for the computational readings of workspace and recurrent processing theories.
+
+### Where this continues
+{: .no_toc }
+
+- Rungs 0 and 1 examined in full: [What kinetic, linear dynamics can and cannot do](../physics/kinetic-and-linear.md) and [When entanglement has a classical model](../physics/linear-equivalence.md).
+- Each theory's requirement, and its verdict on linear and feedforward systems: [What each theory requires](../consciousness/theories.md).
+- The positions that the rungs make possible: [Four families of answer](answers.md).
 
 ---
 

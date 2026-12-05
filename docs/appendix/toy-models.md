@@ -22,7 +22,7 @@ python3 models/m05_ephemeral_entanglement.py --json
 python3 tools/make_figures.py
 ```
 
-The first command runs all twelve models and reports pass or fail for each. A model passes only if every one of its self-checks passes; all twelve do, 240 checks in total. The second prints one model's report, and adding `--json` gives the same results in machine-readable form. The last redraws the site's figures from the models' output (all but the timescales figure, which is drawn from values typed into the script from the research record). Random choices use fixed seeds, so every run gives the same numbers.
+The first command runs all twelve models and reports pass or fail for each. A model passes only if every one of its self-checks passes; all twelve do, 240 checks in total. The second prints one model's report, and adding `--json` gives the same results in machine-readable form. The last redraws the site's figures. The charts on this page are drawn from the models' output; a few other figures on the site are drawn from values typed into the script from the pages and the research record, and the diagrams restate the pages in pictures (the script's opening comment lists which is which). Random choices use fixed seeds, so every run gives the same numbers. To learn from the models by changing them, see [Experiments with the toy models](../explore/lab.md).
 
 Each table names, in a column or a note beneath it, the key under which a model's `--json` output reports the number, inside `results` unless the key begins with `series`. The reduced Planck constant ħ and most other constants are set to 1, so times are in each model's own units; m12 alone works in SI units. Entropies are in nats, the natural-logarithm unit of information (one bit is ln 2 = 0.6931 nats). Numbers are given to three or four significant figures, except where m08 needs more to show an agreement. A computer rounds at about one part in 10¹⁶, so a result such as 10⁻¹⁴ where theory says zero is zero to rounding.
 
@@ -85,6 +85,9 @@ A beam splitter, such as a half-silvered mirror, mixes two light beams without a
 | Sweep: coherent inputs of the same brightness, largest value | 6.7 × 10⁻¹⁶ | `sweep_max_abs_renyi2_coherent` |
 
 With one photon in each port, the chance that one leaves by each output is exactly 0 (`prob_iii_1_1`): the photons always leave together, the Hong-Ou-Mandel effect. Entanglement follows the input's nonclassicality, not its brightness.
+
+![Horizontal bar chart of the entanglement between the two output beams of a beam splitter for six inputs. Classical inputs give zero: laser light with nothing in the other port, and two laser beams. Nonclassical inputs give more: squeezed light and nothing, 0.434 nats; one photon and nothing, 0.693 nats; one photon in each port, 0.693 nats; two photons in one port, 0.981 nats.](../assets/figures/beam-splitter.svg)
+*The six inputs of the table, drawn. Classical light, however bright, leaves the two outputs unentangled; each nonclassical input comes out as entanglement (toy model m02).*
 
 **What it does not show:** thermal light, which the theorem covers but the model does not compute; lossy or unequal couplers; how the entanglement would be detected. Nonclassical input is necessary, not sufficient: two equally squeezed inputs leave as the same product state, a case the model states but does not compute.
 
@@ -188,6 +191,9 @@ Values from `series.decay_concurrence_a_*` (first point) and `death_Gt_formula_a
 
 The re-preparation rows feed the [ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md): once the interval between renewals is longer than the lifetime, the average entanglement falls in inverse proportion to that interval.
 
+![Two charts. Left: the concurrence of a pair of qubits against time. It starts at 0.667, falls to exactly zero after one lifetime, stays at zero for a second lifetime, and is then re-prepared; the saw-tooth repeats three times, so the pair is entangled half the time. Right: the share of time the pair is entangled against the interval between re-preparations: 100 percent at half a lifetime and at one lifetime, 50 percent at two, 20 percent at five and 5 percent at twenty.](../assets/figures/regeneration.svg)
+*Part (c) of the model: the bookkeeping of renewal for the a = 1 pair. The same data, at three renewal rates, make the picture at the top of the [home page](../index.md) (toy model m05).*
+
 **What it does not show:** any mechanism that could regenerate entanglement, since re-preparation is assumed ideal and instantaneous; thermal, correlated or memory-bearing noise; more than two qubits; how fast entanglement is lost in any real system, since the rates are set to 1.
 
 <a id="m06"></a>
@@ -215,6 +221,9 @@ A [linear](glossary.md#linear) system obeys superposition: its response to two i
 | Linear oscillators: ratio of final amplitudes | 40, as at the start | `rhythm_final_amplitude_ratio` |
 
 A single threshold unit is nonlinear yet still misses XOR, because its output depends on the inputs only through one weighted sum; two such units in a layer get it. The count of 14 of 16 truth tables matches [Minsky and Papert 1969](references.md#minsky1969).
+
+![Four line charts in two rows. Top row, a state against time from six starting values between −2 and 2: in the linear system with friction every start decays to 0; with one cubic term added the negative starts end at −1 and the positive starts at +1. Bottom row, an oscillation against time from starts of 0.1 and 4: the linear oscillator keeps amplitudes 0.1 and 4, forty to one; the van der Pol oscillator settles at amplitude 2.009 from both.](../assets/figures/linear-limits.svg)
+*Parts (c) and (d) of the model. A linear system has one end state and borrows the amplitude of its rhythm from its start; one nonlinear term gives two end states, and a rhythm with an amplitude of its own (toy model m06).*
 
 **What it does not show:** proofs, since these illustrate theorems; that brains are nonlinear, or that nonlinearity suffices for anything further. A linear system can keep a value in a neutral mode, as the lossless oscillator keeps any amplitude it is given, but that is not an attractor. A linear map acting on a code with one slot per input pair can realize any truth table, so nothing here limits quantum dynamics, which is linear in the state vector.
 
@@ -244,6 +253,9 @@ Every local model, in which each side's outcome depends only on its own setting 
 
 [No-signaling](glossary.md#no-signaling) means neither side's outcome statistics depend on the other's choice of setting. That dependence is at most 1.1 × 10⁻¹⁶ for the singlet (`singlet_signalling`) and 0 for the box (`pr_box_signalling`), which exceeds the quantum maximum without signaling, as [Popescu and Rohrlich 1994](references.md#popescu1994) found. The rule that is told the other setting shifts an outcome probability by 1 (`communicating_rule_signalling`): it signals.
 
+![Two line charts against angle from 0 to 180 degrees. Left: the correlation of two spin measurements. A local model with a shared hidden direction gives a straight line from −1 to 1; the entangled singlet gives minus the cosine. They agree at 0, 90 and 180 degrees and differ between: at 45 degrees the local model gives −0.5 and the singlet −0.707. Right: the CHSH combination of four such correlations. The local model stays between −2 and 2; the singlet reaches −2.828 at 45 degrees and 2.828 at 135 degrees.](../assets/figures/bell-correlations.svg)
+*The model's two sweeps. A local model matches the entangled pair at a few angles and nowhere between, and the combination of four correlations turns that gap into a broken bound (toy model m07).*
+
 **What it does not show:** any experiment or its loopholes; settings outside one plane or off the grid. A value of S between −2 and 2 does not show that a state is unentangled.
 
 <a id="m08"></a>
@@ -269,6 +281,9 @@ As a parameter r is raised, a simple nonlinear map, a rule that sends a number x
 
 The two maps double at quite different parameter values, as their cascade ends show, yet agree on δ to six figures. The linear map's orbits only shrink, grow, or, at r = 1 and r = −1, repeat with whatever size they started with.
 
+![Two charts. Left: the long-run values of the logistic map against its parameter r from 2.8 to 3.7. One value below r = 3, then two, four and eight, the doublings crowding together until the cascade ends at r = 3.570, beyond which the values fill bands. Right: the ratio of successive gaps between doublings, for doubling numbers 2 to 10, in the logistic map and in a sine map. Both converge on Feigenbaum's constant, 4.6692.](../assets/figures/period-doubling.svg)
+*The cascade in the logistic map, and the ratios of the table for both maps. The left panel is computed from the map itself by the figure script; the marked end of the cascade and the right panel are the model's numbers (toy model m08).*
+
 **What it does not show:** why the ratio is universal, which is the job of the renormalization-group argument; anything about systems with more than one variable or in continuous time. Two maps, both with a quadratic maximum, are an illustration, not a proof.
 
 <a id="m09"></a>
@@ -293,6 +308,9 @@ A small network with a loop keeps track of whether it has seen an odd or even nu
 | 200 random linear networks: how many beat that bound | 0; smallest error 0.2597 | `linear_twins_below_least_squares_bound`, `linear_twins_smallest_mse` |
 
 An error of 0.25 is what always guessing one half gives: the best linear predictor learns nothing from the input.
+
+![Two network diagrams. Left, with a loop: an input bit x feeds two threshold units, h1 and h2, which feed a unit s that holds the running parity, and s feeds back to h1 and h2. It has 4 nodes and 6 connections. Right, unfolded over 10 steps with no loop: each step has its own copy of x, h1, h2 and s, and each copy of s feeds the next step's h1 and h2, carrying forward what the loop carried. It has 41 nodes and 60 connections, and gives the same outputs on all 1,024 input sequences of 10 bits.](../assets/figures/unfolding.svg)
+*The two networks the model compares, drawn from its own lists of connections (toy model m09).*
 
 **What it does not show:** whether consciousness depends on causal structure, which stays open; anything beyond the 10 steps built, since the unfolded copy needs three more units for each further step; real neurons, since the units are abstract 0 or 1 gates. The zero result is for bits that are 0 or 1 with equal odds. Nothing here limits dynamics that is linear on a larger space, such as a quantum state vector.
 
@@ -371,6 +389,9 @@ The 0.67% for six qubits is 2 entangled pairs among 300 tested (20 states × 15 
 | 12 | 0 | 0.6806 |
 
 Maximum for one qubit: ln 2 = 0.6931. Average for a random 8-qubit state (Page): 0.6873. Values from `series.circuit_entangled_pairs`, `series.circuit_mean_entropy` and `circuit_page_value`.
+
+![Two charts against the number of qubits, 3 to 10. Left: the share of qubit pairs entangled with each other falls from 100 percent for 3 qubits to 77.5 percent for 4, 18 percent for 5, under 1 percent for 6 and none for 8 and 10. Right: the mean entanglement of one qubit with all the rest rises from 0.504 to 0.692 nats, approaching the maximum ln 2 = 0.693.](../assets/figures/monogamy-random.svg)
+*Part (b) of the model: random states of growing size. Pairwise entanglement disappears while each qubit's entanglement with the rest approaches its maximum (toy model m11).*
 
 **What it does not show:** the actual state of the universe or of any physical system, since random states and circuits only stand in for many parts that have interacted; anything beyond qubits and pure overall states; how useful the overall entanglement is.
 

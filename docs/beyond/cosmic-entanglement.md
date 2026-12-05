@@ -10,6 +10,9 @@ description: "What cosmology says about entanglement since the Big Bang, and wha
 
 A widely shared picture holds that everything came from one primordial unity, that everything is still entangled because of it, and that a universal consciousness behind that unity gives rise to individual minds as its parts. Against cosmology and quantum theory it fares unevenly. The universe as a whole may well be entangled, but if its state is typical almost no two things in it are entangled with each other, and the entanglement that standard inflationary theory says inflation left behind has an exact classical model for position and momentum measurements. None of it offers a channel through which a cosmic mind could act, and universal entanglement does not by itself mark out individual minds; proposals that draw a subject's boundary with entanglement, discussed below, add postulates of their own.
 
+> [Self-organization to realization](self-organization.md) found that no known case of self-organization needs a drive toward mind, and left one opening: a principle about the universe's history as a whole. This page asks whether entanglement left by the Big Bang makes the universe such a whole.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -55,6 +58,14 @@ In words: whenever wave k holds n quanta, its partner holds exactly n too, and t
 
 The numbers are extreme. Each mode on its own is in a thermal state holding on average sinh² r quanta ([Martin and Vennin 2016](../appendix/references.md#martin2016)), which at r = 50 is about e^100/4, or 7 × 10^42. The entanglement entropy of one pair grows like 2r + 1 − 2 ln 2 nats ([toy model m10](../appendix/toy-models.md#m10)), about 99.6 nats at r = 50. The entangled parties are Fourier modes, waves spread over all of space, not particles that once touched.
 
+> **How much entanglement is r = 50?** Two lines of arithmetic, with the formulas of the paragraph above.
+>
+> - Quanta in each mode: sinh² r. For large r, sinh r is close to e^r/2, so sinh² 50 is close to e^100/4. Since e^100 = 2.7 × 10^43, that is about 7 × 10^42 quanta.
+> - Entanglement of the pair: 2r + 1 − 2 ln 2 = 100 + 1 − 1.386 = 99.6 nats. A fully entangled pair of qubits carries ln 2 = 0.693 nats, so one pair of primordial modes carries as much as 99.6 ÷ 0.693 ≈ 144 such pairs.
+>
+> One pair of waves, then, holds as much entanglement as 144 fully entangled pairs of qubits, and the next paragraph explains why the amount is not what matters. The formulas are those cited above, [toy model m10](../appendix/toy-models.md#m10) prints 99.61 nats at r = 50, and the comparison with qubit pairs is arithmetic.
+{: .example }
+
 The kind of entanglement matters more than the amount. On the k and −k split the idealized state carries large quantum correlations ([Martin and Vennin 2016](../appendix/references.md#martin2016)), but it is [Gaussian](../appendix/glossary.md#gaussian-state) (its position and momentum statistics follow bell curves), produced by linear dynamics, and its [Wigner function](../appendix/glossary.md#wigner-function), the quantum analog of a probability distribution over positions and momenta, is everywhere positive ([Martin 2019](../appendix/references.md#martin2019)). That puts it on rung 1 of the [ladder of regimes](../question/regimes.md), linear coupling, which has an exact classical model for position and momentum measurements; Bell violation remains possible in principle with suitable non-Gaussian observables. A classical random field reproduces every large-scale two-point correlation "regardless of the squeezing" ([Martin and Vennin 2016](../appendix/references.md#martin2016)); Polarski and Starobinsky concluded that "if primordial perturbations are measurable at all, they are always classical" ([Polarski and Starobinsky 1996](../appendix/references.md#polarski1996)). In the toy model, at r = 1 the pair carries 1.620 nats of entanglement, yet sign-binned position and momentum measurements reach a Bell-test score (CHSH value) of only 1.910, below the bound of 2 that every local classical model obeys ([toy model m10](../appendix/toy-models.md#m10)). The reason is the subject of [When entanglement has a classical model](../physics/linear-equivalence.md).
 
 What this means is disputed. On the decoherence account, gravitational interactions alone decohere the fluctuations, entangling them with unobserved degrees of freedom so that they behave classically, on microwave-background scales if inflation took place above about 5 × 10^9 GeV ([Burgess et al. 2023](../appendix/references.md#burgess2023)). Critics answer that a squeezed closed system does not decohere by itself ([Hsiang and Hu 2022](../appendix/references.md#hsiang2022)), that a symmetric initial state cannot evolve unitarily into an inhomogeneous universe, so "new physics is required" ([Perez et al. 2006](../appendix/references.md#perez2006)). Agullo and colleagues argue that whether expansion squeezes and entangles these modes at all depends on how the modes are defined; with the symmetries of the inflating universe the answer is no, though the state is no less quantum ([Agullo et al. 2022](../appendix/references.md#agullo2022)).
@@ -66,6 +77,22 @@ None of it has been observed. Green and Porto conclude that "current cosmologica
 The careful version of "everything is entangled since the Big Bang" is Buniy and Hsu's. If the early universe was in thermal equilibrium, its state was typical, like one picked at random, and in a typical state any small part is nearly maximally entangled with the rest. Hence "a typical particle is entangled with many particles far outside our horizon". The same argument gives the other half: "the reduced density matrix describing any pair is likely to be separable", that is, unentangled, and "Even the classical correlations must be small" ([Buniy and Hsu 2012](../appendix/references.md#buniy2012)). The mechanism is equilibrium plus inflationary stretching, not contact at a point. Two cautions apply. Typicality is inferred from equilibrium, not observed, and the inflationary fluctuations are not typical: their entropy "cannot exceed half of the maximal entropy" ([Kiefer and Polarski 2009](../appendix/references.md#kiefer2009)). And the argument covers matter fields; its authors leave gravity open. **Project inference:** the equilibrium that the microwave background and the light elements show dates from after inflation, so partners far outside our horizon need a typical state before inflation, which is assumed, not observed.
 
 The pairwise half reflects [monogamy](../appendix/glossary.md#monogamy-of-entanglement): for qubits, measured by squared concurrence, entanglement with one partner limits entanglement with others ([Coffman et al. 2000](../appendix/references.md#coffman2000); [Osborne and Verstraete 2006](../appendix/references.md#osborne2006)). For random states of many qubits, "Above six qubits very few states have any pairwise entanglement" ([Kendon et al. 2002](../appendix/references.md#kendon2002b)). In [toy model m11](../appendix/toy-models.md#m11) the share of qubit pairs entangled with each other in random states falls from 77.5% with 4 qubits to 0.67% with 6 and 0% with 8 or 10, while each qubit's entanglement with the rest reaches 0.6918 nats against a maximum of 0.6931.
+
+![Two charts against the number of qubits, 3 to 10. Left: the share of qubit pairs entangled with each other falls from 100 percent for 3 qubits to 77.5 percent for 4, 18 percent for 5, under 1 percent for 6 and none for 8 and 10. Right: the mean entanglement of one qubit with all the rest rises from 0.504 to 0.692 nats, approaching the maximum ln 2 = 0.693.](../assets/figures/monogamy-random.svg)
+*Random pure states, standing in for a typical state. As parts are added, the pairs that are entangled with each other vanish, while each part's entanglement with all the rest approaches the most it can hold (toy model m11; 20 random states of each size).*
+
+| Qubits | Pairs entangled with each other | One qubit with the rest (nats) | Model keys |
+|--:|--:|--:|:--|
+| 3 | 100% | 0.5037 | `random_N3_entangled_fraction`, `random_N3_mean_entropy` |
+| 4 | 77.5% | 0.5984 | `random_N4_entangled_fraction`, `random_N4_mean_entropy` |
+| 5 | 18.0% | 0.6489 | `random_N5_entangled_fraction`, `random_N5_mean_entropy` |
+| 6 | 0.67% | 0.6661 | `random_N6_entangled_fraction`, `random_N6_mean_entropy` |
+| 8 | 0% | 0.6867 | `random_N8_entangled_fraction`, `random_N8_mean_entropy` |
+| 10 | 0% | 0.6918 | `random_N10_entangled_fraction`, `random_N10_mean_entropy` |
+
+Maximum for one qubit: ln 2 = 0.6931. Each size uses 20 random states, so the pairs examined number 60, 120, 200, 300, 560 and 900.
+
+How a set of parts gets that way can be watched step by step. The same model starts eight qubits with no entanglement at all and lets random interactions act on neighbors, layer after layer.
 
 ![Two line charts against circuit layer, 1 to 12, for 8 qubits. Left: the number of qubit pairs entangled with each other rises to 7 of 28 after layer 2, then falls to zero from layer 7 on. Right: the entanglement of one qubit with the rest rises from 0.488 to 0.681 nats, close to the maximum ln 2 = 0.693.](../assets/figures/dilution.svg)
 *Random two-qubit interactions first entangle neighbors in pairs; as they continue, every qubit becomes almost maximally entangled with the rest while no two qubits stay entangled with each other (toy model m11).*
@@ -150,6 +177,41 @@ The seed question asks whether kinetic, linear dynamics can do what entanglement
 | Within standard quantum theory universal entanglement provides no signaling channel, and it is defined only relative to a division into parts | **Established** | [Peres and Terno 2004](../appendix/references.md#peres2004), [Zanardi et al. 2004](../appendix/references.md#zanardi2004) |
 | Cosmopsychism adds cosmic consciousness to priority monism as a postulate and faces a decombination problem with no accepted solution | **Supported** | [Nagasawa and Wager 2016](../appendix/references.md#nagasawa2016), [Chalmers 2020](../appendix/references.md#chalmers2020), [Miller 2018](../appendix/references.md#miller2018) |
 | If causes precede their effects, a collapse that seeded cosmic structure was not caused by the observers that structure later produced | **Project inference** | [Perez et al. 2006](../appendix/references.md#perez2006), [Wheeler 1983](../appendix/references.md#wheeler1983) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m11_monogamy_dilution.py`. Part (b) is the first table of [Everything entangled, almost nothing pairwise](#everything-entangled-almost-nothing-pairwise) and part (c) the second. Part (a) gives the two extremes for three qubits: a state in which no pair is entangled although each qubit is fully entangled with the other two, and a state in which the pairs keep a share.
+- In that script, add `7` to `RANDOM_QUBIT_COUNTS` and predict the new row before running it. It falls where the trend says: no entangled pair among 420, and 0.681 nats for one qubit with the rest.
+- Change `SEED = 11` to `SEED = 12`. Every random state is now a different one and the counts shift (91 of 120 pairs for four qubits, where there were 93), yet the pattern holds and so do all the self-checks. It does not hang on one draw.
+- Run `python3 models/m10_squeezed_pairs.py` and find the row for r = 50 in section 2, the squeezing this page quotes for the primordial modes. Then read section 4: measured in position and momentum, the pair never exceeds the bound of 2 that every local classical model obeys.
+
+### Questions to take further
+{: .no_toc }
+
+- No observation has shown that the primordial fluctuations were quantum, and their large-scale two-point statistics have a classical model. What measurement on the sky could show it, and are the obstacles to a Bell test there matters of principle or of practice?
+- Entanglement is defined only relative to a division into parts, and the universal state does not come labeled with one. What picks out the division in which observers appear, or is the question badly posed?
+- If a real collapse made the primordial fluctuations definite, what brought it about before there were observers? This page lists a physical law, proto-mental events, or a mind that structure did not produce. Is there a fourth option?
+- Typicality is inferred from equilibrium, not observed, and the inflationary fluctuations are not typical. How much of "true globally and false pairwise" survives if the cosmic state is far from typical?
+
+### Sources to start with
+{: .no_toc }
+
+- [Martin and Vennin 2016](../appendix/references.md#martin2016): the paper that asks whether the microwave background's fluctuations can be shown to be quantum in origin, and this page's source for the squeezed state of each pair of modes.
+- [Buniy and Hsu 2012](../appendix/references.md#buniy2012): "Everything is entangled", the careful version of the slogan, with its other half, that almost every pair is likely to be separable.
+- [Polarski and Starobinsky 1996](../appendix/references.md#polarski1996): the argument that primordial perturbations, if measurable at all, are always classical.
+- [Schaffer 2010](../appendix/references.md#schaffer2010): the philosophical argument from an entangled cosmos to the priority of the whole, in which consciousness plays no part.
+- [Zurek 2022](../appendix/references.md#zurek2022): the account of how decoherence and quantum Darwinism let many observers agree on one classical-seeming world.
+
+### Where this continues
+{: .no_toc }
+
+- Why entanglement made by linear dynamics has a classical model: [When entanglement has a classical model](../physics/linear-equivalence.md).
+- Monogamy and no-signaling in full: [Entanglement and entangled ensembles](../physics/entanglement.md).
+- If entanglement is not inherited, it would have to be made again and again: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md).
+- Whether the quantum origin of the primordial fluctuations can be shown, as an open question: [Open questions](../synthesis/open-questions.md#can-the-quantum-origin-of-primordial-fluctuations-be-demonstrated).
 
 ---
 

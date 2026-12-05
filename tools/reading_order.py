@@ -24,12 +24,15 @@ ORDER = [
  ("evidence/isotopes-and-spins.md", "Isotopes, spins and radical pairs"), ("evidence/experiments.md", "Experiments that could decide"),
  ("synthesis/index.md", "Synthesis"), ("synthesis/verdict.md", "Verdict"), ("synthesis/ephemeral-sentience.md", "The ephemeral sentience hypothesis"),
  ("synthesis/implications.md", "Implications for machines, transient observers and ethics"), ("synthesis/open-questions.md", "Open questions"),
+ ("explore/index.md", "Explore"), ("explore/lab.md", "Experiments with the toy models"),
+ ("explore/trails.md", "Trails through the sources"), ("explore/questions.md", "Questions for discussion"),
  ("appendix/index.md", "Appendix"), ("appendix/methodology.md", "Methodology"), ("appendix/toy-models.md", "Toy models"),
  ("appendix/objections.md", "Objections and replies"), ("appendix/status.md", "Status and future evaluation"),
  ("appendix/glossary.md", "Glossary"), ("appendix/references.md", "References"),
 ]
 NAV = {"evidence/quantum-biology.md": 1, "evidence/anesthesia.md": 2, "evidence/anesthesia-brain.md": 3, "evidence/microtubules.md": 4,
        "evidence/imaging.md": 5, "evidence/isotopes-and-spins.md": 6, "evidence/experiments.md": 7,
+       "explore/lab.md": 1, "explore/trails.md": 2, "explore/questions.md": 3,
        "appendix/methodology.md": 1, "appendix/toy-models.md": 2, "appendix/objections.md": 3, "appendix/status.md": 4,
        "appendix/glossary.md": 5, "appendix/references.md": 6}
 import os

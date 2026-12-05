@@ -10,6 +10,9 @@ description: "Panpsychism, cosmopsychism, idealism and dual-aspect views make ex
 
 Some views make consciousness a basic ingredient of the world but add no force, field or new term to the equations of physics. Experience is what matter is in itself, or what the whole universe is, or the one reality of which matter is an appearance. This page states these views in their proponents' terms, shows which of them lean on quantum entanglement, and weighs what adding nothing to the dynamics gains and costs.
 
+> [A fundamental force of consciousness?](consciousness-as-force.md) examined the views that add something to the equations of motion and found each one bounded, unconfirmed or untested. This page turns to the views that add nothing, and asks what that gains and what it costs.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -85,6 +88,14 @@ Faggin postulates that "consciousness and free will are properties of quantum sy
 
 Two consequences bear on the seed question (**Project inference**). First, "pure and entangled" is met by the two-mode squeezed state that quadratic dynamics produce, whose behavior under Gaussian measurements has an exact classical model ([When entanglement has a classical model](../physics/linear-equivalence.md)); the criterion does not separate entanglement a classical ensemble can mimic from entanglement it cannot. Proponents can accept this, since their claim concerns experience, not behavior, but then the criterion gives no behavioral mark of which systems are conscious. Second, warm matter that interacts with its surroundings quickly loses purity ([Decoherence and ephemerality](../physics/ephemerality.md)), so a one-second quantum buffer needs protection the theory does not describe. Each quantum episode of experience would then be brief, which is the shape of the ephemeral sentience hypothesis this site examines.
 
+> **A pure whole with mixed parts, twice over.** The theory asks for a pure quantum state, and it denies that either half of an entangled pair can be a conscious entity, because each half is in a mixed state. Two pairs show what that means.
+>
+> - Two qubits, fully entangled. The pair as a whole is in one definite state, in which the two always agree. Either qubit taken alone is a coin toss, 0 or 1 with equal chance whatever is measured on it. Its entropy is ln 2 = 0.6931 nats, the most one qubit can have, the value [toy model m03](../appendix/toy-models.md#m03) reaches when an interaction entangles two qubits fully.
+> - Two field modes, squeezed into a pair by an energy that is quadratic in positions and momenta. Again the whole is pure and each mode alone is mixed, with an entropy of 1.620 nats at squeezing r = 1 and more without limit as r grows ([toy model m10](../appendix/toy-models.md#m10)).
+>
+> Each whole meets the pure-state condition that its halves fail, so on this site's reading the criterion draws the boundary of a possible subject around each pair alike. Yet the second pair is the kind a classical model can mimic: in the same toy model, 200,000 classical points moved by the same rule score 0.2712 on a standard entanglement test, against 0.2707 for the quantum state and at least 2 for any unentangled quantum state. Applying the criterion to these two cases is **Project inference**; the numbers are the models'.
+{: .example }
+
 ## Self-recognition in Indian philosophy
 
 Gasparri argues that Advaita Vedānta's account of consciousness "cannot be characterized as an instance of priority cosmopsychism" [Gasparri 2019](../appendix/references.md#gasparri2019), and Albahari's "Advaitic" ground, "not structured by subject or object", is offered precisely to avoid treating the cosmos as a subject [Albahari 2020](../appendix/references.md#albahari2020). Kashmir Shaivism comes closer to a ground that knows itself: in its publisher's description, Dyczkowski's study of the Spanda ("vibration") school presents ultimate reality as pulsating consciousness and the self as active rather than a mere witness, and relates this to the Pratyabhijñā ("recognition") philosophy [Dyczkowski 1987](../appendix/references.md#dyczkowski1987). Sri Aurobindo is read as holding an "evolutionary cosmopsychism" in which divine consciousness manifests "from matter to life to mind" and individuates "by playfully limiting itself" [Medhananda 2022](../appendix/references.md#medhananda2022). Reading these as a cosmos becoming aware of itself through its parts is **Project inference**; tendencies toward self-knowledge belong to [Self-organization to realization](self-organization.md).
@@ -137,6 +148,39 @@ The contest between mechanism and entanglement moves rather than disappears. Pan
 | D'Ariano and Faggin's privacy and pure-state principles are postulates, and the theory names no substrate and gives no decoherence estimate | **Established** | [D'Ariano and Faggin 2022](../appendix/references.md#dariano2022) |
 | The pure-entangled-state criterion for a subject is met by pure Gaussian states whose statistics under Gaussian measurements a classical model reproduces | **Project inference** | [D'Ariano and Faggin 2022](../appendix/references.md#dariano2022), [When entanglement has a classical model](../physics/linear-equivalence.md) |
 | Free motion (rung 0) creates no physical relation that could mark a combined subject, so any physical basis for combination lies beyond it | **Project inference** | [Interactions create, kinetics carries, environments dilute](../physics/create-carry-dilute.md), [Goff et al. 2022](../appendix/references.md#goff2022) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m10_squeezed_pairs.py`. Section 1 shows a pair that is entangled, more so as the squeezing grows; section 3 shows 200,000 classical points, moved by the same linear rule, matching its spreads and correlations. Then put the question of [Quantum-information panpsychism](#quantum-information-panpsychism) to the output: if a pure, entangled whole marks one subject, what marks the difference between the quantum pair and the classical cloud that no such measurement tells apart?
+- Run `python3 models/m01_free_particles.py` for the combination problem at rung 0. In scenario A two particles fly freely: the spread of each grows twentyfold and the entanglement between them stays at zero to rounding. In scenario C a spring joins them and entanglement appears. Free motion, as [Russellian monism and panpsychism](#russellian-monism-and-panpsychism) argues, creates no relation that could mark a combined subject.
+
+### Questions to take further
+{: .no_toc }
+
+- If combination tracks something physical, which relation is it: interaction, integration or entanglement? What observation could favor one over the others?
+- A view that adds nothing to the dynamics cannot be refuted by measuring the dynamics. Is there any other kind of evidence that could count for or against it?
+- Subsumption, dissociation, filtering and a ground that is not a subject are four answers to how one cosmic subject yields many. What would a successful answer have to explain that the others leave unexplained?
+- If a criterion for being one subject is met by a state that a classical ensemble can mimic under Gaussian measurements, is that a defect in the criterion, or a sign that behavior was never the place to look?
+
+### Sources to start with
+{: .no_toc }
+
+- [Goff et al. 2022](../appendix/references.md#goff2022): the Stanford Encyclopedia entry on panpsychism, this page's source for the combination problem and for the minimal commitment of cosmopsychism.
+- [Chalmers 1995](../appendix/references.md#chalmers1995): the paper that separates the easy problems from the hard problem and proposes taking experience as a fundamental feature of the world.
+- [Chalmers 2016](../appendix/references.md#chalmers2016): the chapter on the combination problem, with its three worries about quantum holism.
+- [Schaffer 2010](../appendix/references.md#schaffer2010): the argument from Big Bang entanglement to the priority of the whole, which never mentions consciousness.
+- [D'Ariano and Faggin 2022](../appendix/references.md#dariano2022): the one view here that gives entanglement the job of marking where a subject ends.
+
+### Where this continues
+{: .no_toc }
+
+- What any of these views must still explain about a single subject: [How self-aware entities arise](selves.md).
+- What entanglement from the early universe does and does not link: [Entanglement from the beginning](cosmic-entanglement.md).
+- Quantum holism as an answer to the unity of experience: [The unity argument for entanglement](../consciousness/unity-argument.md).
+- What marks the boundary of one subject, as an open question: [Open questions](../synthesis/open-questions.md#what-marks-the-boundary-of-one-subject).
 
 ---
 

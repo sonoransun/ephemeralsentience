@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 392" width="760" height="392" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="fig-title">Entangled, steerable and Bell-nonlocal are three different claims</title>
+<desc id="fig-desc">A band from p = 0 to p = 1 divided into five parts, with the stretch from 0.66 to 0.74 enlarged beneath it. Up to one third the state is separable. From one third to one half it is entangled but cannot steer. From one half to at least 0.6875 it steers, yet a local model covers all projective measurements. The threshold for Bell nonlocality lies between 0.6875 and 0.6960. Above it the state is Bell-nonlocal, and above 1 over root 2, about 0.7071, it violates the CHSH inequality.</desc>
+<rect x="0.5" y="0.5" width="759" height="391" rx="8" fill="#1a1a19" stroke="#313130"/>
+<text x="24" y="32" font-size="15" fill="#f0efec" text-anchor="start" font-weight="600">Entangled, steerable and Bell-nonlocal are three different claims</text>
+<text x="24" y="52" font-size="12" fill="#c3c2b7" text-anchor="start" font-weight="400">What a singlet mixed with noise (a Werner state) can do, by the weight p of the singlet in the mixture.</text>
+<rect x="41" y="118" width="224.67" height="28" rx="4" fill="#2c2c2a"><title>Separable: singlet weight 0.0000 to 0.3333</title></rect>
+<rect x="267.67" y="118" width="111.33" height="28" rx="4" fill="#184f95"><title>Entangled: singlet weight 0.3333 to 0.5000</title></rect>
+<rect x="381" y="118" width="125.5" height="28" rx="4" fill="#2a78d6"><title>Steerable: singlet weight 0.5000 to 0.6875</title></rect>
+<rect x="514.28" y="118" width="5.55" height="28" rx="4" fill="#6da7ec"><title>Bell-nonlocal: singlet weight 0.6960 to 0.7071</title></rect>
+<rect x="521.83" y="118" width="197.17" height="28" rx="4" fill="#b7d3f6"><title>Violates CHSH: singlet weight 0.7071 to 1.0000</title></rect>
+<line x1="40" y1="149" x2="40" y2="154" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="40" y="168" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">0</text>
+<line x1="266.67" y1="149" x2="266.67" y2="154" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="266.67" y="168" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">1/3</text>
+<line x1="380" y1="149" x2="380" y2="154" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="380" y="168" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">1/2</text>
+<line x1="720" y1="149" x2="720" y2="154" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="720" y="168" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">1</text>
+<text x="40" y="106" font-size="11" fill="#898781" text-anchor="start" font-weight="400">singlet weight p: none of the entangled state</text>
+<text x="720" y="106" font-size="11" fill="#898781" text-anchor="end" font-weight="400">all of it</text>
+<text x="153.33" y="136" font-size="11.5" fill="#c3c2b7" text-anchor="middle" font-weight="600">Separable</text>
+<text x="323.33" y="136" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="600">Entangled</text>
+<text x="443.75" y="136" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="600">Steerable</text>
+<text x="620.42" y="136" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="600">Violates CHSH</text>
+<line x1="488.8" y1="148" x2="250" y2="246" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="543.2" y1="148" x2="720" y2="246" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<rect x="251" y="252" width="159.56" height="28" rx="4" fill="#2a78d6"><title>Steerable</title></rect>
+<rect x="462.5" y="252" width="63.25" height="28" rx="4" fill="#6da7ec"><title>Bell-nonlocal</title></rect>
+<rect x="527.75" y="252" width="191.25" height="28" rx="4" fill="#b7d3f6"><title>Violates CHSH</title></rect>
+<line x1="411.56" y1="283" x2="411.56" y2="288" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="461.5" y1="283" x2="461.5" y2="288" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<line x1="526.75" y1="283" x2="526.75" y2="288" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="407.56" y="302" font-size="11" fill="#898781" text-anchor="end" font-weight="400">0.6875</text>
+<text x="463.5" y="302" font-size="11" fill="#898781" text-anchor="start" font-weight="400">0.6960</text>
+<text x="532.75" y="302" font-size="11" fill="#898781" text-anchor="start" font-weight="400">1/√2 = 0.7071</text>
+<text x="330.78" y="270" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="600">Steerable</text>
+<text x="623.38" y="270" font-size="11.5" fill="#0b0b0b" text-anchor="middle" font-weight="600">Violates CHSH</text>
+<text x="236" y="264" font-size="11" fill="#898781" text-anchor="end" font-weight="400">The stretch from 0.66 to</text>
+<text x="236" y="279.4" font-size="11" fill="#898781" text-anchor="end" font-weight="400">0.74, enlarged</text>
+<line x1="436.53" y1="308" x2="436.53" y2="326" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="436.53" y="340" font-size="11" fill="#c3c2b7" text-anchor="middle" font-weight="400">The threshold for Bell nonlocality</text>
+<text x="436.53" y="355.4" font-size="11" fill="#c3c2b7" text-anchor="middle" font-weight="400">lies somewhere in this gap</text>
+<line x1="494.13" y1="249" x2="494.13" y2="222" stroke="#383835" stroke-width="1" stroke-linecap="butt"/>
+<text x="501.13" y="228" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">Bell-nonlocal without</text>
+<text x="501.13" y="243.4" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">violating CHSH</text>
+</svg>

@@ -10,6 +10,9 @@ description: "What quantum biology has established, what it revised, what is sti
 
 All chemistry is quantum mechanical, so the useful question is narrower: where in living things does coherence, tunneling or entanglement do work that classical chemistry could not? This page reviews the cases studied hardest (photosynthesis, the bird compass, enzyme tunneling and the vibrational theory of smell). It finds real but brief quantum effects inside single molecules, one famous claim revised by re-measurement, and no case in which entanglement has been shown to be needed.
 
+> [Decoherence and ephemerality](../physics/ephemerality.md) argued that entanglement kept within a system is mostly short-lived in warm, wet matter. Before turning to brains, this page asks what living matter has actually been shown to do with coherence, tunneling or entanglement.
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -54,6 +57,15 @@ The measurements are suggestive but indirect. Plant cryptochrome changes its yie
 
 In a 50 µT field the pair must last not much less than the Larmor period of 700 ns, the time an electron spin takes to precess once in that field ([Hore and Mouritsen 2016](../appendix/references.md#hore2016)), and simulations put the optimum near a microsecond ([Kattnig et al. 2016](../appendix/references.md#kattnig2016)). A much longer figure, "at least tens of microseconds", was inferred from reports that weak radio fields at specific frequencies disorient robins ([Gauger et al. 2011](../appendix/references.md#gauger2011)). Critics answer that similar data give a radical-pair lifetime of about a microsecond ([Bandyopadhyay et al. 2012](../appendix/references.md#bandyopadhyay2012)), that simulated spin relaxation in isolated plant cryptochrome is "incompatible with the long coherence times that have been postulated" ([Kattnig et al. 2016](../appendix/references.md#kattnig2016)), and that a study in an electromagnetically silent laboratory "could not replicate" the frequency-specific effect ([Schwarze et al. 2016](../appendix/references.md#schwarze2016)).
 
+> **A compass that lasts a seventh of a turn.** Two of the numbers above come from different papers and can be set side by side.
+>
+> - In a 50 µT field, about the strength of Earth's, an electron spin takes about 700 ns to precess once, and the pair must last not much less than that.
+> - The radical pairs of purified robin cryptochrome lived about 100 ns: 100 ÷ 700 ≈ 0.14, about a seventh of one turn.
+> - The experimenters' own estimate of what Earth-field sensitivity needs is about 1 µs, ten times what they measured (1,000 ns ÷ 100 ns).
+>
+> So the protein in the test tube falls short by about a factor of ten on its authors' figures, and they expect Earth-strength responses only if it is anchored and aligned as in a cell. The page's summary stands: the candidate protein has not been shown to respond to Earth-strength fields. Setting the two papers' numbers together is this site's arithmetic (**Project inference**).
+{: .example }
+
 Entanglement is present but not shown to be needed. A singlet-born pair is entangled at birth, but a pair can start in a triplet state that "is not entangled" and still give a directional response, and so can a starting state "neither entangled nor coherent" if singlet and triplet react at different rates; coherence then arises during the spin evolution ([Hogben et al. 2012](../appendix/references.md#hogben2012)). Hore and Mouritsen conclude that "entanglement is not essential for a radical pair compass", though they cannot exclude an unknown role ([Hore and Mouritsen 2016](../appendix/references.md#hore2016)). What the compass does seem to need is coherent spin dynamics, since accurate simulation "seems to require full quantum mechanical calculations" ([Fay et al. 2020](../appendix/references.md#fay2020)).
 
 The compass itself is not settled. A group including Hore and Mouritsen found no magnetic behavior in 97,658 plus 10,960 fruit flies, and granted that for birds "much of the supporting evidence for this theory is circumstantial" ([Bassetto et al. 2023](../appendix/references.md#bassetto2023)), against a positive fly report months earlier ([Bradlaugh et al. 2023](../appendix/references.md#bradlaugh2023)). That null result is itself disputed by two of the original fly researchers ([Reppert 2024](../appendix/references.md#reppert2024); [Kyriacou 2024](../appendix/references.md#kyriacou2024)), the second citing an independent replication by another group of a magnetic effect on whether flies move up or down. Bassetto and colleagues replied that those positives rest on pseudo-replicated statistics ([Bassetto et al. 2024](../appendix/references.md#bassetto2024)). Vortman and colleagues suggest the field "may be under the reign of a ruling hypothesis" ([Vortman et al. 2025](../appendix/references.md#vortman2025)). Hore himself wrote in 2026 that the nature of the bird's sensor "is far from certain" ([Hore 2026](../appendix/references.md#hore2026)), and a 2026 review lists radical pairs as one of three hypotheses for mechanisms that "remain poorly understood" ([Lam and Malkemper 2026](../appendix/references.md#lam2026)).
@@ -63,6 +75,15 @@ The compass itself is not settled. A group including Hore and Mouritsen found no
 Hydrogen tunneling is the clearest established case, and it involves a single particle.
 
 Many enzymes move a hydrogen nucleus between molecules, and replacing hydrogen with deuterium, which is twice as heavy, slows the reaction. The ratio of the two rates is the [kinetic isotope effect](../appendix/glossary.md#kinetic-isotope-effect). The treatment without tunneling, which enzymologists call semiclassical, predicts a ratio below about 7 ([Klinman and Kohen 2013](../appendix/references.md#klinman2013)). In soybean lipoxygenase the ratio is 81 near room temperature and the rate depends only weakly on temperature, consistent with transfer "entirely by a tunneling event" ([Knapp et al. 2002](../appendix/references.md#knapp2002)); a double mutant reaches 540 to 730 while its rate falls ten-thousand-fold ([Hu et al. 2014](../appendix/references.md#hu2014)).
+
+> **Reading an isotope effect: 81 against a ceiling of 7.** Swap the hydrogen being transferred for deuterium, which is twice as heavy, and compare the two reaction rates.
+>
+> - If the nucleus is carried over the barrier as a particle, the heavier one is slower, but only by so much: the treatment without tunneling puts the ratio of the rates below about 7.
+> - Soybean lipoxygenase gives 81. Divide by the ceiling: 81 ÷ 7 ≈ 12, so the measured ratio is about twelve times what that treatment allows.
+> - The double mutant gives 540 to 730, which is 77 to 104 times the ceiling (540 ÷ 7 and 730 ÷ 7).
+>
+> Tunneling matters most for light particles, which is why a ratio this far above the ceiling is read as its mark: the lipoxygenase result is consistent with transfer "entirely by a tunneling event" ([Knapp et al. 2002](../appendix/references.md#knapp2002)). The numbers are the sources'; the division is this site's.
+{: .example }
 
 That tunneling occurs is not in dispute; how the protein promotes it is. Klinman and Offenbacher argue that protein motions that sample the donor-acceptor distance are needed to explain why, in many native enzymes, the isotope effect hardly changes with temperature ([Klinman and Offenbacher 2018](../appendix/references.md#klinman2018)), while Glowacki and colleagues fit such data with conventional transition-state theory plus several protein conformations ([Glowacki et al. 2012](../appendix/references.md#glowacki2012)). A different departure from the semiclassical picture, the [magnetic isotope effect](../appendix/glossary.md#magnetic-isotope-effect), depends on nuclear spin rather than mass ([Buchachenko 2001](../appendix/references.md#buchachenko2001)); experiments that separate the two belong to [Isotopes, spins and radical pairs](isotopes-and-spins.md).
 
@@ -125,6 +146,38 @@ Quantum biology tests whether warm, wet matter can put non-classical dynamics to
 | On current theory, a radical-pair compass needs coherent spin dynamics but not entanglement. | **Supported** | [Hogben et al. 2012](../appendix/references.md#hogben2012), [Hore and Mouritsen 2016](../appendix/references.md#hore2016), [Fay et al. 2020](../appendix/references.md#fay2020) |
 | Olfaction detects molecular vibrations by electron tunneling. | **Contested** | [Gane et al. 2013](../appendix/references.md#gane2013), [Block et al. 2015](../appendix/references.md#block2015), [Na et al. 2019](../appendix/references.md#na2019) |
 | The radical pair meets the creation requirement of the ephemeral sentience hypothesis and a weak form of coupling at molecular scale, but not those of lifetime, scale, specificity or individuation. | **Project inference** | This page, from [Hore and Mouritsen 2016](../appendix/references.md#hore2016) and [Tegmark 2000](../appendix/references.md#tegmark2000) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m05_ephemeral_entanglement.py` and read part (c) of its report. It does the bookkeeping for a pair whose entanglement ends at a finite time and is then prepared again: prepared again every five lifetimes, the pair is entangled a fifth of the time. The last **Project inference** under [Lessons for brains](#lessons-for-brains) reads the radical pair against that pattern: a pair entangled at birth that reacts and ends within about a microsecond. The model is arithmetic on a decay curve, not a model of a radical pair.
+
+### Questions to take further
+{: .no_toc }
+
+- On current theory the compass needs coherent spin dynamics and not entanglement. What observation would show entanglement itself doing work in a living system, as distinct from coherence within one molecule or one pair?
+- The photosynthesis claim was revised when the measurement was repeated at room temperature. Which of the reports under [Claims closer to the brain](#claims-closer-to-the-brain) have had the equivalent second measurement, and what would it be for each?
+- Purified robin cryptochrome held its radical pairs for about a tenth of the time its experimenters estimate a compass needs. What would have to be measured in a cell to close that gap, or to confirm it?
+- A radical pair settles the conflict between protection and coupling by ending quickly. Could events a microsecond long add up to anything on the scale of tens of milliseconds without ordinary chemistry and nerve cells doing the adding?
+
+### Sources to start with
+{: .no_toc }
+
+- [Scholes and Fleming 2026](../appendix/references.md#scholes2026): an assessment of the field by two of its leading researchers, used here for what has "remained tantalizingly out of reach" and for their caution about microtubules.
+- [Cao et al. 2020](../appendix/references.md#cao2020): the 18-author review that judged coherences between electronic states too short-lived to matter for function. Read it with [Engel et al. 2007](../appendix/references.md#engel2007), the report it revisits.
+- [Hore and Mouritsen 2016](../appendix/references.md#hore2016): a review of the radical-pair compass, and the source of the conclusion that entanglement is not essential to it. Read it with [Bassetto et al. 2023](../appendix/references.md#bassetto2023), a null result in flies whose authors, Hore and Mouritsen among them, call much of the evidence for birds circumstantial.
+- [Klinman and Kohen 2013](../appendix/references.md#klinman2013): a review of hydrogen tunneling in enzymes, used here for the ceiling of about 7 that the measured isotope effects exceed.
+- [Gassab et al. 2026](../appendix/references.md#gassab2026c): the latest survey of the evidence, used here for which cases are mature and which remain "suggestive but unresolved under physiological conditions".
+
+### Where this continues
+{: .no_toc }
+
+- The same lifetimes set beside those of neurons and of experience: [Decoherence and ephemerality](../physics/ephemerality.md).
+- The optical experiments on purified microtubules, claim by claim: [Coherence in neuronal microtubules](microtubules.md).
+- Radical pairs measured against six requirements: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md).
+- What news would change the standing of the bird compass: the watch list on [Status and future evaluation](../appendix/status.md#watch-list).
 
 ---
 

@@ -10,6 +10,9 @@ description: "Gaussian entanglement, made by linear dynamics and measured in pos
 
 Linear dynamics can make as much entanglement as anyone likes. Entanglement made that way from Gaussian starting states, and measured in positions and momenta, has an exact classical model: a cloud of points moving like ordinary particles, plus a limit on what an observer may know, reproduces every prediction about it. That answers the seed question in its most literal form and places whatever is distinctive about entanglement outside the Gaussian regime: it needs a non-Gaussian state, measurement or interaction, even if the dynamics stay linear.
 
+> [The last page](create-carry-dilute.md) showed that a linear coupling, unlike free motion, can entangle. That gives the seed question its sharpest form: can entanglement made by linear dynamics do anything that a classical ensemble of moving points cannot?
+{: .thread }
+
 ## In brief
 {: .no_toc }
 
@@ -49,11 +52,24 @@ The standard entangled example is the two-mode squeezed state, made from two emp
 
 Yet the state's Wigner function is positive everywhere ([Martin 2019](../appendix/references.md#martin2019)). In m10, 200,000 classical points moved by the same linear map reproduce its covariances to within 0.0074 and give a Duan sum of 0.2712. **Project inference**: classical points can pass the test because its bound of 2 assumes that each subsystem obeys the quantum uncertainty principle. The witness shows the state is not a mixture of quantum product states; it does not exclude a classical model.
 
+> **Reading the entanglement test.** The Duan sum adds two spreads: that of the difference of the two positions and that of the sum of the two momenta. Any state that is a mixture of quantum product states gives at least 2. For the squeezed pair each spread is e^(−2r), in units where an empty mode has spread ½, so the sum is 2e^(−2r):
+>
+> - r = 0, no squeezing: 2 × 1 = 2.000, exactly on the boundary;
+> - r = 0.5: 2 × 0.3679 = 0.7358;
+> - r = 1: 2 × 0.1353 = 0.2707;
+> - r = 2: 2 × 0.0183 = 0.0366.
+>
+> Each unit of squeezing divides the sum by e², about 7.4, so the test is passed by an ever wider margin. Now move 200,000 classical points, each with a definite position and momentum, by the same linear map: at r = 1 their sum is 0.2712, the same number to within sampling error. The test tells the squeezed pair from every unentangled quantum state and cannot tell it from a cloud of classical points (toy model m10, keys `duan_sum_r_1` and `ensemble_duan_sum`; the reading is **Project inference**).
+{: .example }
+
 ## A classical reconstruction
 
 Bartlett, Rudolph and Spekkens built a classical theory that matches Gaussian quantum mechanics prediction for prediction. They take Liouville mechanics, the statistics of classical particles, and add an [epistemic restriction](../appendix/glossary.md#epistemic-restriction): a classical uncertainty principle on what can be known about positions and momenta, with maximum entropy for what is known. The allowed preparations, transformations and measurements are isomorphic to those of Gaussian quantum mechanics "and generate the same experimental statistics" ([Bartlett et al. 2012](../appendix/references.md#bartlett2012)). Every system has a definite position and momentum; the quantum state describes knowledge of them.
 
 The model reproduces no-cloning, the original Einstein-Podolsky-Rosen correlations, teleportation, dense coding, key distribution and many aspects of entanglement theory. It does not reproduce Bell-inequality violations, contextuality (outcomes depending on what else is measured), exponential speed-up, or the Pusey-Barrett-Rudolph phenomenon discussed below, and "Quantum interference phenomena and quantization of quantities such as angular momentum and energy are also absent from the theory". Its measurements exclude direct photon counting. The authors call it a foil: "We are certainly not proposing this theory as an empirical competitor to quantum theory."
+
+![Two columns and a row beneath. Left, inside the Gaussian regime (Gaussian states, energies at most quadratic, position and momentum measurements), a classical ensemble with a limit on knowledge reproduces: entanglement in any amount; the original Einstein-Podolsky-Rosen correlations; teleportation, dense coding and key distribution; no-cloning. Right, outside it, with at least one non-Gaussian state, measurement or interaction, that model does not give: violation of a Bell inequality; contextuality; exponential computational speed-up; interference and quantized energy. Beneath, three ways across, each a non-Gaussian ingredient: a higher-order interaction, a non-Gaussian source such as single photons, and a non-Gaussian measurement such as photon counting.](../assets/figures/gaussian-boundary.svg)
+*The boundary this page draws. Everything on the left can be made by linear dynamics and matched by classical points; what is distinctive about entanglement is on the right, and reaching it takes one of the three ingredients beneath, which is necessary but not sufficient.*
 
 ## Bell's observation and the measurements that escape it
 
@@ -128,6 +144,40 @@ The largest case is cosmological. Inflation leaves pairs of field modes in Gauss
 | For qubits, efficiently simulable stabilizer circuits can still violate Bell inequalities, so simulable does not mean local | **Established** | [Aaronson and Gottesman 2004](../appendix/references.md#aaronson2004), [Gühne et al. 2005](../appendix/references.md#guehne2005) |
 | Photonic boson sampling has shown a quantum computational advantage | **Contested** | [Madsen et al. 2022](../appendix/references.md#madsen2022), [Oh et al. 2024](../appendix/references.md#oh2024), [Liu et al. 2025](../appendix/references.md#liu2025) |
 | Anything entanglement does beyond what a classical ensemble can do requires a non-Gaussian state, measurement or interaction, which is necessary but not sufficient | **Project inference** | The results above, [Calcluth et al. 2022](../appendix/references.md#calcluth2022) |
+
+## Explore further
+
+### Try it
+{: .no_toc }
+
+- Run `python3 models/m10_squeezed_pairs.py`. Its first table is the worked example above; its third sets the classical points beside the exact quantum covariances; its fourth is the Bell test with position and momentum measurements.
+- In that script, change `R_BELL = [0.5, 1.0, 2.0, 5.0]` to `[0.5, 1.0, 2.0, 3.0, 5.0]` and predict the new value before you run it. It will be closer to 2 than the value at r = 2 and still below it.
+- In `models/m01_free_particles.py`, find the check that compares 100,000 classical points with the quantum covariances of the spring-coupled pair. It is the same demonstration for two particles on a spring.
+
+### Questions to take further
+{: .no_toc }
+
+- A classical model with the same statistics shows what the data require, not what is there. If two descriptions agree on every measurement in a regime, is there any sense in which one of them is the right account of that regime?
+- The three ways out of the Gaussian regime are a higher-order interaction, a non-Gaussian source and a non-Gaussian measurement. Which of them, if any, has a plausible counterpart in warm tissue?
+- For qubits, efficiently simulable does not mean local. Does that weaken the parallel this page draws between Gaussian and stabilizer systems, or only mark its limit?
+
+### Sources to start with
+{: .no_toc }
+
+- [Bartlett et al. 2012](../appendix/references.md#bartlett2012): the classical theory that reproduces Gaussian quantum mechanics, with the authors' own list of what it does and does not reproduce.
+- [Bell 1986](../appendix/references.md#bell1986): the short paper observing that the original Einstein-Podolsky-Rosen state has a non-negative Wigner distribution, and so a local account.
+- [Banaszek and Wódkiewicz 1998](../appendix/references.md#banaszek1998): the same state violating a Bell inequality once the measurement is non-Gaussian.
+- [Bartlett et al. 2002](../appendix/references.md#bartlett2002): the proof that Gaussian processes, entangling ones included, can be simulated efficiently.
+- [Knill et al. 2001](../appendix/references.md#knill2001): quantum computing with linear optics, where single-photon sources and detectors supply what the linear elements cannot.
+- [Pusey et al. 2012](../appendix/references.md#pusey2012): the theorem that limits reading the quantum state as mere knowledge.
+
+### Where this continues
+{: .no_toc }
+
+- Which kind of entanglement the unity argument needs: [The unity argument for entanglement](../consciousness/unity-argument.md).
+- The largest Gaussian entangled state on record, in theory: [Entanglement from the beginning](../beyond/cosmic-entanglement.md).
+- What quantum theories of mind invoke instead of Gaussian modes: [Quantum theories of mind](../consciousness/quantum-mind.md).
+- The same dividing line, on the ladder: [A ladder of dynamical regimes](../question/regimes.md).
 
 ---
 

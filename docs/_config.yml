@@ -54,16 +54,18 @@ enable_copy_code_button: true
 nav_sort: case_insensitive
 back_to_top: true
 back_to_top_text: "Back to top"
-# The site opens in the theme's dark color scheme. Set this to light (or nil) for the light one, and redraw the
-# figures to match with: python3 tools/make_figures.py --theme light  (and change the color-scheme meta tag
-# in _includes/head_custom.html to match).
-color_scheme: dark
+# The site opens in its own dark color scheme, _sass/color_schemes/ephemeral.scss. For the light one, set this to
+# ephemeral-light, redraw the figures to match with: python3 tools/make_figures.py --theme light  and change the
+# color-scheme and theme-color meta tags in _includes/head_custom.html. The theme's stock "dark" and "light"
+# schemes also work. The site's own styles are in _sass/custom/custom.scss.
+color_scheme: ephemeral
 
 # Diagrams written as ```mermaid code blocks
 mermaid:
   version: "10.9.3"
 
-# The footer text lives in _includes/footer_custom.html so its link works from every page.
+# The footer text lives in _includes/footer_custom.html, and the note at the foot of the sidebar in
+# _includes/nav_footer_custom.html, so their links work from every page.
 
 exclude:
   - Gemfile
