@@ -131,7 +131,7 @@ Carter also stated a strong principle, that the universe "must be such as to adm
 
 The seed question asks whether kinetic and linear dynamics can engender consciousness in a way entanglement alone might. Self-organization sharpens the answer. Every known way that matter builds order for itself, from convection to cells to whatever brains do, needs interactions, nonlinearity and a flow of energy. Strictly kinetic dynamics lacks the first and linear dynamics the second, so neither can build such order, let alone a mind; each can only carry organization made elsewhere. Entanglement offers no way round this: the only demonstrated "self-organized" entanglement is held in place by driven dissipation through a reservoir built for the purpose.
 
-**Project inference:** the evidence does not require a separate drive toward mind, and does not exclude one stated as a principle about histories or boundary conditions. Such a drive would have to work through the same driven, nonlinear processes or act on the history of the universe as a whole. The next page asks whether entanglement left over from the Big Bang could supply such a whole: [Entanglement from the beginning](cosmic-entanglement.md).
+**Project inference:** the evidence does not require a separate drive toward mind, and does not exclude one stated as a principle about histories or boundary conditions. Such a drive would have to work through the same driven, nonlinear processes or act on the history of the universe as a whole. The next page, [What the Sun supplies](sun.md), measures the flow of free energy that drives nearly all self-organization on Earth. After it, [Entanglement from the beginning](cosmic-entanglement.md) asks whether entanglement left over from the Big Bang could supply such a whole.
 
 ## Claims and their status
 
@@ -178,7 +178,8 @@ The seed question asks whether kinetic and linear dynamics can engender consciou
 - Entanglement held steady by drive and dissipation, and what renewal would have to do in tissue: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md#regeneration).
 - Whether there are laws of increasing complexity that single out mind, as an open question: [Open questions](../synthesis/open-questions.md#are-there-laws-of-increasing-complexity-and-do-they-single-out-mind).
 - More to run: [Experiments with the toy models](../explore/lab.md).
+- Where the free energy for the Earth's self-organization comes from, in numbers: [What the Sun supplies](sun.md).
 
 ---
 
-Previous: [Consciousness as fundamental, without a force](consciousness-as-fundamental.md) · Next: [Entanglement from the beginning](cosmic-entanglement.md)
+Previous: [Consciousness as fundamental, without a force](consciousness-as-fundamental.md) · Next: [What the Sun supplies](sun.md)

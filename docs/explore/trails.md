@@ -2,13 +2,13 @@
 title: Trails through the sources
 parent: Explore
 nav_order: 2
-description: "Nine themes followed through the site and into the literature, each with the pages to read in order and the sources to start with."
+description: "Eleven themes followed through the site and into the literature, each with the pages to read in order and the sources to start with."
 ---
 
 # Trails through the sources
 {: .no_toc }
 
-The site cites about eight hundred sources, and no one should start with the reference list. Each trail below takes one theme, gives the pages that treat it in a sensible order, and names the few sources to read first, with what each is and why it is on the trail. Every source is one the site already cites and has checked against the publication's record; what the site says about it is on the pages named.
+The site cites nearly nine hundred sources, and no one should start with the reference list. Each trail below takes one theme, gives the pages that treat it in a sensible order, and names the few sources to read first, with what each is and why it is on the trail. Every source is one the site already cites and has checked against the publication's record; what the site says about it is on the pages named.
 
 ## Contents
 {: .no_toc .text-delta }
@@ -201,6 +201,46 @@ The old idea that a subject lasts a moment, and what the timing of experience do
 - [Herzog et al. 2016](../appendix/references.md#herzog2016) with [Fekete et al. 2018](../appendix/references.md#fekete2018): the proposal that perception comes in discrete slices, and a critique.
 - [Dainton 2023](../appendix/references.md#dainton2023): a survey of temporal consciousness and the specious present.
 - [Simon 2019](../appendix/references.md#simon2019): the nearest published relative of the hypothesis this site is named for.
+
+## Two books of 1979
+
+What two prize-winning books made of the ideas of one decade: one found the self in classical self-reference, the other found one connected pattern in the new physics.
+
+**On this site**
+
+1. [Strange loops: Gödel, Escher, Bach](../consciousness/strange-loops.md) for the first book and for what Gödel's theorems do and do not show.
+2. [Function or substrate](../consciousness/function-or-substrate.md) for the unfolding argument that the loop has to face.
+3. [The dancing Wu Li masters](../beyond/wu-li.md) for the second book and how its claims stand now.
+4. [Entanglement from the beginning](../beyond/cosmic-entanglement.md) for the picture of one connected whole, tested.
+
+**In the sources**
+
+- [Hofstadter 1979](../appendix/references.md#hofstadter1979) with [Landsman 2007](../appendix/references.md#landsman2007): the book, and a physicist's review of its sequel, with the main criticisms.
+- [Raatikainen 2013](../appendix/references.md#raatikainen2013): what the incompleteness theorems say and what they do not.
+- [Zukav 1979](../appendix/references.md#zukav1979) with [Kaiser 2011](../appendix/references.md#kaiser2011): the book, and the history of the circle it came from.
+- [Wootters and Zurek 1982](../appendix/references.md#wootters1982) with [Dieks 1982](../appendix/references.md#dieks1982): the two proofs that a quantum state cannot be copied, prompted by a scheme to signal with entanglement.
+- [Peres 2003](../appendix/references.md#peres2003): a referee's account of approving a paper he knew to be wrong.
+
+## Keeping and paying
+
+Whether anything quantum can be held for long, what holding it costs, and where the means to pay comes from.
+
+**On this site**
+
+1. [Decoherence and ephemerality](../physics/ephemerality.md) for how fast entanglement is lost and what is exempt.
+2. [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md) for entanglement that is brief and remade.
+3. [A thread held against chaos?](../synthesis/thread.md) for a particular pattern that is kept.
+4. [A lasting constellation of knowledge?](../synthesis/constellation.md) for a store outside the brain.
+5. [What the Sun supplies](../beyond/sun.md) for the free energy that any upkeep runs on.
+
+**In the sources**
+
+- [Zurek 2003](../appendix/references.md#zurek2003): how an environment selects the states that survive it.
+- [Brown et al. 2016](../appendix/references.md#brown2016) with [Google Quantum AI 2025](../appendix/references.md#googleqai2025): why a quantum memory that keeps itself has not been found, and what active correction achieves.
+- [James 1898](../appendix/references.md#james1898): the brain as a transmitter, and experiences that leave "vouchers" behind.
+- [Peres and Terno 2004](../appendix/references.md#peres2004): why an entangled tie carries no message.
+- [Lineweaver and Egan 2008](../appendix/references.md#lineweaver2008) with [Kleidon 2012](../appendix/references.md#kleidon2012): the free energy the Earth receives, and what its processes do with it.
+- [Deng et al. 2019](../appendix/references.md#deng2019): a photon from the Sun entangled with a photon made on Earth.
 
 ---
 

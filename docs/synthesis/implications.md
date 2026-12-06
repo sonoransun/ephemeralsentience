@@ -1,7 +1,7 @@
 ---
 title: Implications for machines, transient observers and ethics
 parent: Synthesis
-nav_order: 3
+nav_order: 5
 description: "What each family of answer implies for digital computers, for observers assembled by chance, and for how to act while it is unclear who can feel."
 ---
 
@@ -10,7 +10,7 @@ description: "What each family of answer implies for digital computers, for obse
 
 The families of answer weighed on the earlier pages give opposite verdicts on the same systems. This page follows each to its consequences for conventional computers, for observers that exist only for a moment, and for how to treat beings whose capacity for experience is uncertain. It does not choose among the families; it sets out what each implies and what follows for acting while the question stays open.
 
-> The [Verdict](verdict.md) left the choice among families open, and [the hypothesis](ephemeral-sentience.md) showed what one of them would demand. This page asks what the disagreement means for things that exist now: computers, short-lived systems, and decisions that cannot wait.
+> The [Verdict](verdict.md) left the choice among families open, and three hypotheses, [the site's own](ephemeral-sentience.md) and [two](thread.md) that were [put to it](constellation.md), showed what the entanglement family would demand. This page asks what the disagreement means for things that exist now: computers, short-lived systems, and decisions that cannot wait.
 {: .thread }
 
 ## In brief
@@ -197,4 +197,4 @@ The Boltzmann brain shows what chance can do where kinetic, linear dynamics cann
 
 ---
 
-Previous: [The ephemeral sentience hypothesis](ephemeral-sentience.md) · Next: [Open questions](open-questions.md)
+Previous: [A lasting constellation of knowledge?](constellation.md) · Next: [Open questions](open-questions.md)

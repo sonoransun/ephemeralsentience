@@ -1,7 +1,7 @@
 ---
 title: Quantum theories of mind
 parent: Consciousness
-nav_order: 4
+nav_order: 5
 description: "The main proposals that tie consciousness to quantum physics, which quantum ingredient each one needs, and how each has fared against the evidence."
 ---
 
@@ -10,7 +10,7 @@ description: "The main proposals that tie consciousness to quantum physics, whic
 
 Quantum theories of mind differ widely. Some place experience in the collapse of a quantum state, some in entangled spins, some in the formation of superpositions, and one field borrows quantum mathematics with no claim about the brain. None has a confirmed experimental foothold in neural tissue.
 
-> [Function or substrate](function-or-substrate.md) argued that behavior cannot support a quantum theory of mind; only evidence from inside a system could. This page maps the proposals themselves: which quantum ingredient each one needs, and how each has fared against the evidence so far.
+> [Strange loops](strange-loops.md) showed Gödel's theorem read as a model of how a mechanism gets a self. Penrose reads it the other way, and that reading opens this page's map of quantum proposals: which quantum ingredient each one needs, and how each has fared against the evidence so far.
 {: .thread }
 
 ## In brief
@@ -202,4 +202,4 @@ This does not show that consciousness is classical; it shows hypotheses with spe
 
 ---
 
-Previous: [Function or substrate](function-or-substrate.md) · Next: [Beyond mechanism](../beyond/index.md)
+Previous: [Strange loops: Gödel, Escher, Bach](strange-loops.md) · Next: [Beyond mechanism](../beyond/index.md)

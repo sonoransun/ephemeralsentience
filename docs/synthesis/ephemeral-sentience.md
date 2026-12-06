@@ -209,7 +209,8 @@ That hybrid is coherent, and nothing in physics forbids it. But no carrier has b
 - The tests that could confirm or refute each prediction: [Experiments that could decide](../evidence/experiments.md).
 - Momentary selves, the philosophical ancestry of the idea: [How self-aware entities arise](../beyond/selves.md).
 - What brief subjects would mean in practice: [Implications for machines, transient observers and ethics](implications.md).
+- Two further hypotheses, measured against the same six requirements: [A thread held against chaos?](thread.md) and [A lasting constellation of knowledge?](constellation.md).
 
 ---
 
-Previous: [Verdict](verdict.md) · Next: [Implications for machines, transient observers and ethics](implications.md)
+Previous: [Verdict](verdict.md) · Next: [A thread held against chaos?](thread.md)

@@ -181,6 +181,7 @@ The contest between mechanism and entanglement moves rather than disappears. Pan
 - What entanglement from the early universe does and does not link: [Entanglement from the beginning](cosmic-entanglement.md).
 - Quantum holism as an answer to the unity of experience: [The unity argument for entanglement](../consciousness/unity-argument.md).
 - What marks the boundary of one subject, as an open question: [Open questions](../synthesis/open-questions.md#what-marks-the-boundary-of-one-subject).
+- A universal store of knowledge with entanglement as the tie, tested against physics: [A lasting constellation of knowledge?](../synthesis/constellation.md).
 
 ---
 

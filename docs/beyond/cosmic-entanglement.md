@@ -1,7 +1,7 @@
 ---
 title: Entanglement from the beginning
 parent: Beyond mechanism
-nav_order: 5
+nav_order: 7
 description: "What cosmology says about entanglement since the Big Bang, and what it implies for a cosmic consciousness that gives rise to individual minds."
 ---
 
@@ -10,7 +10,7 @@ description: "What cosmology says about entanglement since the Big Bang, and wha
 
 A widely shared picture holds that everything came from one primordial unity, that everything is still entangled because of it, and that a universal consciousness behind that unity gives rise to individual minds as its parts. Against cosmology and quantum theory it fares unevenly. The universe as a whole may well be entangled, but if its state is typical almost no two things in it are entangled with each other, and the entanglement that standard inflationary theory says inflation left behind has an exact classical model for position and momentum measurements. None of it offers a channel through which a cosmic mind could act, and universal entanglement does not by itself mark out individual minds; proposals that draw a subject's boundary with entanglement, discussed below, add postulates of their own.
 
-> [Self-organization to realization](self-organization.md) found that no known case of self-organization needs a drive toward mind, and left one opening: a principle about the universe's history as a whole. This page asks whether entanglement left by the Big Bang makes the universe such a whole.
+> [The dancing Wu Li masters](wu-li.md) traced the picture of one connected whole to its best-known source and found the experiment behind it sound. [Self-organization to realization](self-organization.md) left one opening, a principle about the universe's history as a whole. This page tests the picture against cosmology.
 {: .thread }
 
 ## In brief
@@ -32,7 +32,7 @@ A widely shared picture holds that everything came from one primordial unity, th
 
 Stated fairly, the picture runs: in the beginning all matter and energy were packed into one hot, dense state in which everything touched everything else. Systems that interact generally become [entangled](../appendix/glossary.md#entanglement): their joint state cannot be split into a separate state for each. So the universe has been one entangled whole since the start. Many writers add a universal consciousness, or a force of consciousness, whose outward face is that whole, and treat individual minds as its differentiated parts.
 
-Versions appear in print. Nadeau and Kafatos argue that because "every particle in the universe has been 'entangled' with other particles", reality "on the most basic level is an undivided wholeness", and human consciousness is "seamlessly connected with the entire cosmos" ([Nadeau and Kafatos 1999](../appendix/references.md#nadeau1999)). Criticizing their earlier book ([Kafatos and Nadeau 1990](../appendix/references.md#kafatos1990)), the physicist Victor Stenger concluded that no compelling argument or evidence requires that quantum mechanics "provides instantaneous, holistic connections across the universe" ([Stenger 1997](../appendix/references.md#stenger1997)). Schaffer argues that "the cosmos forms an entangled system" and that entangled systems are irreducible wholes ([Schaffer 2010](../appendix/references.md#schaffer2010)). He quotes Penrose's remark that under ordinary quantum evolution "eventually every particle in the universe must become entangled with every other" ([Penrose 2004](../appendix/references.md#penrose2004)), though Penrose, who holds that an objective collapse supplements quantum dynamics, raised it as a puzzle.
+Versions appear in print, the most widely read being [Zukav 1979](../appendix/references.md#zukav1979), the subject of the previous page. Nadeau and Kafatos argue that because "every particle in the universe has been 'entangled' with other particles", reality "on the most basic level is an undivided wholeness", and human consciousness is "seamlessly connected with the entire cosmos" ([Nadeau and Kafatos 1999](../appendix/references.md#nadeau1999)). Criticizing their earlier book ([Kafatos and Nadeau 1990](../appendix/references.md#kafatos1990)), the physicist Victor Stenger concluded that no compelling argument or evidence requires that quantum mechanics "provides instantaneous, holistic connections across the universe" ([Stenger 1997](../appendix/references.md#stenger1997)). Schaffer argues that "the cosmos forms an entangled system" and that entangled systems are irreducible wholes ([Schaffer 2010](../appendix/references.md#schaffer2010)). He quotes Penrose's remark that under ordinary quantum evolution "eventually every particle in the universe must become entangled with every other" ([Penrose 2004](../appendix/references.md#penrose2004)), though Penrose, who holds that an objective collapse supplements quantum dynamics, raised it as a puzzle.
 
 The picture bundles four claims, taken in turn below: the beginning was a unity; everything is still entangled; that entanglement connects us; and a consciousness behind the whole gives rise to individual minds.
 
@@ -212,7 +212,8 @@ The seed question asks whether kinetic, linear dynamics can do what entanglement
 - Monogamy and no-signaling in full: [Entanglement and entangled ensembles](../physics/entanglement.md).
 - If entanglement is not inherited, it would have to be made again and again: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md).
 - Whether the quantum origin of the primordial fluctuations can be shown, as an open question: [Open questions](../synthesis/open-questions.md#can-the-quantum-origin-of-primordial-fluctuations-be-demonstrated).
+- A lasting store of knowledge tied to brains by entanglement, examined part by part: [A lasting constellation of knowledge?](../synthesis/constellation.md).
 
 ---
 
-Previous: [Self-organization to realization](self-organization.md) · Next: [How self-aware entities arise](selves.md)
+Previous: [The dancing Wu Li masters](wu-li.md) · Next: [How self-aware entities arise](selves.md)

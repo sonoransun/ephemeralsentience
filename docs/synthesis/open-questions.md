@@ -1,7 +1,7 @@
 ---
 title: Open questions
 parent: Synthesis
-nav_order: 4
+nav_order: 6
 description: "What this inquiry could not settle, in order of how much an answer would change the site's verdict, with what would settle each question."
 ---
 

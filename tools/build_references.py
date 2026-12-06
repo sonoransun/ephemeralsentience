@@ -34,9 +34,10 @@ MERGE = {"kerskenscritiques": "warren2023", "gomezemilsson2023": "gomez2023",
          "atmanspacher2020": "atmanspacher2024", "lopezperez2022": "kerskensfollowups",
          "arias2026": "ariascarrion2026"}
 # Research dossiers that were not independently audited, each with the words the reference list uses for its sources.
+LATER = "added on 6 December 2026, after the audited build"
 UNAUDITED = {
     "C25": "on the molecular mechanisms of anesthetics",
-    "C30": "on entangled spins at defects in solids, added on 6 December 2026",
+    "C30": LATER, "C31": LATER, "C32": LATER, "C33": LATER, "C34": LATER, "C35": LATER,
 }
 # Notes appended to particular entries.
 NOTES = {
@@ -395,10 +396,15 @@ def command_build(include_all):
     for e in chosen:
         clusters = set([e["cluster"]] + list(e.get("also_in", [])))
         if clusters <= set(UNAUDITED):
-            once_by[min(clusters)] = once_by.get(min(clusters), 0) + 1
+            label = UNAUDITED[min(clusters)]
+            once_by[label] = once_by.get(label, 0) + 1
     once = sum(once_by.values())
     if once:
-        groups = ["%d %s %s" % (n, "source" if n == 1 else "sources", UNAUDITED[c]) for c, n in sorted(once_by.items())]
+        order = []
+        for cluster in sorted(UNAUDITED):
+            if UNAUDITED[cluster] in once_by and UNAUDITED[cluster] not in order:
+                order.append(UNAUDITED[cluster])
+        groups = ["%d %s %s" % (once_by[label], "source" if once_by[label] == 1 else "sources", label) for label in order]
         listed = groups[0] if len(groups) == 1 else ", ".join(groups[:-1]) + ", and " + groups[-1]
         second = ("All but %d were then checked a second time, independently. The %d exceptions were checked once: %s. "
                   % (once, once, listed))

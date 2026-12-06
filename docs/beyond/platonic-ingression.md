@@ -185,6 +185,7 @@ What would move this assessment is the evidence Levin himself asks for: an advan
 - Tests of the proposal by its own criteria: [Experiments that could decide](../evidence/experiments.md).
 - Whether the program can predict what physical modeling could not, as an open question: [Open questions](../synthesis/open-questions.md#can-the-platonic-space-program-predict-what-physical-modeling-could-not).
 - More to run on period doubling and on what linear systems cannot do: [Experiments with the toy models](../explore/lab.md).
+- A store of patterns placed inside the universe and tied to brains by entanglement: [A lasting constellation of knowledge?](../synthesis/constellation.md).
 
 ---
 

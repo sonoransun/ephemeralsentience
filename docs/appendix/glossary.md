@@ -93,6 +93,10 @@ A limit, built into a classical theory, on how much an observer can know about a
 
 Passing signals one way, from input to output, with no loops, so nothing a stage produces returns to influence it. This is sense L2 of [linear](#linear), causally linear. A feedforward system can still be nonlinear: a chain of logic gates or threshold units is both. The contrast is [recurrence](#recurrence). See [What each theory requires](../consciousness/theories.md).
 
+### Free energy
+
+The part of a system's energy that can do work; the rest is tied up as heat at the temperature of the surroundings. Sunlight is rich in it because it comes from a source at 5,772 K and is returned by a planet that radiates at about 255 K. Self-organization consumes free energy and exports entropy. See [What the Sun supplies](../beyond/sun.md) and [Self-organization to realization](../beyond/self-organization.md).
+
 ### Gaussian state
 
 A quantum state whose [Wigner function](#wigner-function) is a smooth bell-shaped hump, like the normal distribution of statistics. Dynamics with energy at most quadratic in positions and momenta (sense L1 of [linear](#linear)) produces such states from the vacuum and keeps them Gaussian. Examples include the vacuum, laser light, thermal light and [squeezed states](#squeezed-state). Probed by Gaussian measurements, they have an exact classical model and cannot violate a Bell inequality. See [When entanglement has a classical model](../physics/linear-equivalence.md).
@@ -100,6 +104,10 @@ A quantum state whose [Wigner function](#wigner-function) is a smooth bell-shape
 ### Hard problem
 
 David Chalmers's name for the problem of explaining why physical processes are accompanied by experience at all. He contrasts it with the "easy problems" of explaining the brain's functions, which the standard methods of cognitive science can address: explaining every function a brain performs would still leave open why any of it is felt. See [Consciousness as fundamental, without a force](../beyond/consciousness-as-fundamental.md).
+
+### Incompleteness theorems
+
+Two results proved by Kurt Gödel in 1931. The first: any consistent formal system that contains a certain amount of arithmetic leaves some statement of its own language neither provable nor refutable in it. The second: such a system cannot prove its own consistency. Both concern what can be derived in one formal system at a time; they do not show that some truths are beyond all proof, or that minds exceed machines. See [Strange loops: Gödel, Escher, Bach](../consciousness/strange-loops.md).
 
 ### Integrated information
 
@@ -162,6 +170,10 @@ Entanglement between modes, such as regions of space, light paths or atomic orbi
 
 The more strongly one system is entangled with a partner, the less it can be entangled with others. For two-state systems it holds exactly for a particular measure of entanglement (the squared concurrence) but not for every measure. One consequence: in a many-part system whose parts have all interacted, each part is typically entangled with the rest as a whole while pairs of parts are typically not entangled with each other. See [Entanglement and entangled ensembles](../physics/entanglement.md).
 
+### No-cloning theorem
+
+No device can make a perfect copy of a quantum state that it is not told in advance. The proof needs only the linearity of quantum mechanics: a machine that copies each of two states faithfully is forced to turn a superposition of them into an entangled state, not into two copies of the superposition. The theorem was proved in 1982 in answer to a proposed faster-than-light telegraph, which would have worked if copying were possible, and it is one reason entanglement cannot carry a message ([no-signaling](#no-signaling)). See [The dancing Wu Li masters](../beyond/wu-li.md).
+
 ### No-signaling
 
 The theorem that entanglement cannot be used to send a message: nothing one party does to her system changes the statistics of the other party's results, and the correlations appear only when the two records are brought together and compared. It holds in standard quantum mechanics; deterministic nonlinear changes to the Schrödinger equation, or, in deterministic hidden-variable theories, departures from its rule for probabilities (the Born rule), would generically permit signaling. See [Entanglement and entangled ensembles](../physics/entanglement.md).
@@ -194,6 +206,10 @@ Experience itself: a system is phenomenally conscious if there is something it i
 
 In Michael Levin's hypothesis, a space of non-physical patterns, such as body plans, problem-solving policies and mathematical truths, that "ingress" into physical systems; bodies, embryos and machines act as pointers or interfaces to these patterns. Levin calls it "a dualistic view of life and mind" and "an explicit interactionist model", says it does not require quantum effects, and gives no mechanism for the interaction. See [Patterns from beyond the physical](../beyond/platonic-ingression.md).
 
+### Pointer state
+
+One of the states of a system that survive its interaction with the surroundings: the states the environment in effect measures, and that become least entangled with it. Superpositions of pointer states lose their interference quickly, which is why a dust grain is found in one place and not two. On the decoherence account the classical world is made of pointer states and the many records of them that the environment carries. See [A thread held against chaos?](../synthesis/thread.md) and [Decoherence and ephemerality](../physics/ephemerality.md).
+
 ### Posner molecule
 
 A small cluster of calcium and phosphate, Ca₉(PO₄)₆. In Matthew Fisher's proposal it would shield the nuclear spins of phosphorus so that entanglement among them could last long enough to affect neurons. Its proposed coherence times are disputed, and no step of the proposal has been demonstrated in neural tissue. See [Quantum theories of mind](../consciousness/quantum-mind.md) and [Isotopes, spins and radical pairs](../evidence/isotopes-and-spins.md).
@@ -210,6 +226,10 @@ A joint state in which each part has its own state and the whole is just the lis
 
 A state that is mostly random with an excess of one pure state: a weight ε of the pure state mixed with a weight 1 − ε of complete randomness. Magnetic resonance sees only the excess, which can therefore be steered and measured as if it were the whole state. Whether the whole state is [entangled](#entanglement) depends on ε: for two spins and a Bell state it must exceed one third. See [Entanglement and entangled ensembles](../physics/entanglement.md).
 
+### Quantum error correction
+
+A way of keeping a chosen quantum state, entangled ones included, by spreading it over many carriers and repeatedly measuring only whether an error has occurred, never the state itself; a classical computer works out the correction. It is the one known protection against arbitrary local disturbance, and it has to be run continually. See [A thread held against chaos?](../synthesis/thread.md) and [A lasting constellation of knowledge?](../synthesis/constellation.md).
+
 ### Radical pair
 
 Two molecules or molecular fragments, each with one unpaired electron, created together so that their electron spins start in a definite joint state, often the [singlet](#singlet-state). The joint spin state then changes at rates set by nearby nuclei and any external magnetic field, and it decides which chemical products form. It is the leading, though still disputed, explanation of the bird's magnetic compass, which needs spin [coherence](#coherence) but not, its analysts conclude, entanglement. See [Quantum effects in living matter](../evidence/quantum-biology.md).
@@ -221,6 +241,10 @@ Feedback: signals fed back in loops, so that a system's outputs return as its ow
 ### Russellian monism
 
 The view, named after Bertrand Russell, that physics describes only the structure of the world, what things do and how they relate, and leaves open the intrinsic nature of whatever has that structure. That intrinsic nature may be experience or something close to it, which would place consciousness at the foundation of matter while adding nothing to the laws of physics. See [Consciousness as fundamental, without a force](../beyond/consciousness-as-fundamental.md).
+
+### Scrambling
+
+What interactions do to quantum information in a system of many parts: whatever was held by a few parts is spread into correlations among all of them, so that no small set of parts shows it. It is the form chaos takes in quantum mechanics, whose own equation of motion is linear. Pairwise [entanglement](#entanglement) is scrambled in the same way, into each part's entanglement with all the rest. See [A thread held against chaos?](../synthesis/thread.md).
 
 ### Self-model
 
@@ -246,6 +270,10 @@ The stretch of time that is experienced as "now". Estimates of its length run fr
 
 A quantum state in which the noise in one variable is pushed below the level of the vacuum at the cost of extra noise in the complementary variable. A two-mode squeezed state, in which two light beams, two atomic clouds or two waves of a field are squeezed jointly, is entangled, yet it is [Gaussian](#gaussian-state), made by linear dynamics, and has an exact classical model under the matching measurements. See [When entanglement has a classical model](../physics/linear-equivalence.md).
 
+### Strange loop
+
+Douglas Hofstadter's term for a pattern in which moving up or down through the levels of a system leads back to the starting point. His examples are a canon by Bach that rises through six keys and returns, Escher's hands that draw each other, and Gödel's sentence that speaks, through a code, of its own unprovability. He holds that a self is such a loop among a brain's symbols, and defines it as an abstract loop, not a physical circuit. See [Strange loops: Gödel, Escher, Bach](../consciousness/strange-loops.md).
+
 ### Substrate
 
 What a system is made of and how its states are physically constituted, as opposed to its function, which is what it does: how it maps inputs to outputs and what roles its internal states play. Substrate theories hold that the physical constitution matters for consciousness, not only the function. See [Function or substrate](../consciousness/function-or-substrate.md).
@@ -257,6 +285,10 @@ Collective light emission: when many emitters share one excitation in step, the 
 ### Tensor product structure
 
 The way a quantum system is divided into subsystems, formally the way its space of states is written as a product of the parts' spaces. [Entanglement](#entanglement) is defined only relative to such a division, and the same state can be entangled under one division and not under another; in practice the division is set by which interactions and measurements are available, not by the state alone; which division is the natural one is known as the factorization problem. See [Entanglement from the beginning](../beyond/cosmic-entanglement.md).
+
+### Thermal light
+
+Light from a hot body, made by many independent emitters, with random phase and a brightness set by temperature alone. It is classical in the technical sense, a mixture of laser-like states with ordinary weights, so mirrors and beam splitters cannot turn it into entangled beams. Sunlight is thermal light. See [What the Sun supplies](../beyond/sun.md).
 
 ### Unfolding argument
 

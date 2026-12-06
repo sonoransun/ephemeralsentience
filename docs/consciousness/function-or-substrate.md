@@ -174,7 +174,8 @@ So the quantum theories cannot be supported by behavior or by what quantum compu
 - What each answer implies for digital and quantum computers: [Implications for machines, transient observers and ethics](../synthesis/implications.md).
 - What this inquiry could not settle, function against substrate included: [Open questions](../synthesis/open-questions.md).
 - More to run: [Experiments with the toy models](../explore/lab.md).
+- A famous statement of the view that organization is what matters, built on self-reference: [Strange loops: Gödel, Escher, Bach](strange-loops.md).
 
 ---
 
-Previous: [The unity argument for entanglement](unity-argument.md) · Next: [Quantum theories of mind](quantum-mind.md)
+Previous: [The unity argument for entanglement](unity-argument.md) · Next: [Strange loops: Gödel, Escher, Bach](strange-loops.md)

@@ -16,11 +16,11 @@ There are three kinds of figure, and the difference matters for trusting them.
    (m08; its left panel is the logistic map computed here, its marked values are the model's), unfolding (m09,
    from the model's own edge lists), squeezing-bell (m10), dilution and monogamy-random (m11), parahydrogen (m12).
 2. Charts drawn from values typed in below, each with a comment naming the page or the research-record key it
-   comes from: timescales (TIMESCALES), pci (PCI_ROWS), correlation-ladder (WERNER_STEPS) and microtubule-gap
-   (MICROTUBULE_GAP). If a page changes one of these numbers, change it here too.
+   comes from: timescales (TIMESCALES), pci (PCI_ROWS), correlation-ladder (WERNER_STEPS), microtubule-gap
+   (MICROTUBULE_GAP) and solar-budget (SOLAR_BUDGET). If a page changes one of these numbers, change it here too.
 3. Diagrams that restate a page in a picture: ladder, four-families, create-carry-dilute, gaussian-boundary,
-   six-requirements, six-ways, unity-argument and argument-map. Their wording is typed in below beside a comment
-   naming the page it follows. They carry no numbers of their own.
+   six-requirements, six-ways, unity-argument, argument-map, constellation, thread, strange-loop and wu-li-claims.
+   Their wording is typed in below beside a comment naming the page it follows. They carry no numbers of their own.
 
 Standard library only; the output is static SVG.
 
@@ -2007,6 +2007,454 @@ def fig_microtubule_gap():
                     "and the 25 millisecond event: a factor of 250.")
 
 
+# Wording follows synthesis/constellation.md, section "What the tie could do: three readings".
+CONSTELLATION_READINGS = [
+    ("1  Fuel", "The store supplies content, or whatever sustains experience, down the tie.",
+     "Excluded for entanglement alone: what is done at one end changes nothing that can be seen at the other."),
+    ("2  Anchor", "Nothing flows. The subject is the joint state of brain and store.",
+     "Not excluded. The tie must still be made, kept against the surroundings and bounded; no test yet."),
+    ("3  Record", "Each experience leaves lasting traces in the world outside the brain.",
+     "True of ordinary records. They are copies in the surroundings, not entanglement, and nothing reads them back."),
+]
+
+
+def fig_constellation():
+    """From synthesis/constellation.md: the three readings of the tie between a brain and a lasting store."""
+    width = 760
+    panel_width, panel_height, top = 224, 156, 96
+    link = SERIES[0]
+    parts = []
+
+    def node(cx, cy, label, radius=17):
+        return ('<circle cx="%s" cy="%s" r="%s" fill="%s" stroke="%s" stroke-width="1.5"/>' % (fmt(cx), fmt(cy), radius, SURFACE, INK_SECONDARY)
+                + text(cx, cy + 4.5, label, size=12.5, fill=INK, anchor="middle", weight="600"))
+
+    def lens(x1, x2, cy, bulge, width_px=2, opacity=1):
+        mid = (x1 + x2) / 2
+        return ('<path d="M%s %sQ%s %s %s %sQ%s %s %s %s" fill="none" stroke="%s" stroke-width="%s" stroke-opacity="%s" stroke-linecap="round"/>'
+                % (fmt(x1), fmt(cy), fmt(mid), fmt(cy - bulge), fmt(x2), fmt(cy), fmt(mid), fmt(cy + bulge), fmt(x1), fmt(cy),
+                   link, width_px, opacity))
+
+    bottoms = []
+    for index, (heading, claim, verdict) in enumerate(CONSTELLATION_READINGS):
+        x = 24 + index * (panel_width + 20)
+        cy = top + panel_height / 2 + 4
+        bx, sx = x + 58, x + panel_width - 58
+        parts.append(card(x, top, panel_width, panel_height))
+        parts.append(text(bx, top + 24, "brain", size=11, fill=INK_MUTED, anchor="middle"))
+        parts.append(text(sx, top + 24, "store" if index < 2 else "surroundings", size=11, fill=INK_MUTED, anchor="middle"))
+        if index == 0:
+            parts.append(lens(bx, sx, cy, 30))
+            # the supposed flow, from the store to the brain, and the bar that stops it
+            parts.append(arrow(sx - 24, cy - 42, bx + 24, cy - 42, INK_MUTED, 1.5, 6))
+            mid = (bx + sx) / 2
+            parts.append(rule(mid - 7, cy - 51, mid + 7, cy - 33, INK, 2, cap="round"))
+            parts.append(rule(mid - 7, cy - 33, mid + 7, cy - 51, INK, 2, cap="round"))
+            parts.append(text(x + panel_width / 2, top + panel_height - 12, "no signal passes", size=11, fill=INK_SECONDARY, anchor="middle"))
+        elif index == 1:
+            parts.append('<rect x="%s" y="%s" width="%s" height="%s" rx="29" fill="none" stroke="%s" stroke-width="1.2" stroke-dasharray="4 4"/>'
+                         % (fmt(bx - 29), fmt(cy - 29), fmt(sx - bx + 58), 58, INK_MUTED))
+            parts.append(lens(bx, sx, cy, 18))
+            parts.append(text(x + panel_width / 2, top + panel_height - 12, "one subject, in two places", size=11, fill=INK_SECONDARY, anchor="middle"))
+        else:
+            # records: copies carried off into the surroundings, drawn in the color of classical organization
+            for k in range(6):
+                angle = math.radians(-50 + k * 20)
+                ex, ey = bx + 34 + 92 * math.cos(angle), cy - 44 * math.sin(angle)
+                parts.append('<line x1="%s" y1="%s" x2="%s" y2="%s" stroke="%s" stroke-width="1" stroke-opacity="0.8"/>'
+                             % (fmt(bx + 17 * math.cos(angle)), fmt(cy - 17 * math.sin(angle)), fmt(ex), fmt(ey), SERIES[1]))
+                parts.append('<circle cx="%s" cy="%s" r="3.5" fill="%s"/>' % (fmt(ex), fmt(ey), SERIES[1]))
+            parts.append(text(x + panel_width / 2, top + panel_height - 12, "copies, carried away", size=11, fill=INK_SECONDARY, anchor="middle"))
+        parts.append(node(bx, cy, "B"))
+        if index < 2:
+            parts.append(node(sx, cy, "S"))
+        parts.append(text(x, top + panel_height + 26, heading, size=12.5, fill=INK, weight="600"))
+        block, after = paragraph(x, top + panel_height + 45, claim, size=11.5, max_width=panel_width - 4, fill=INK_SECONDARY)
+        parts.append(block)
+        bottoms.append((x, after))
+    line = max(after for _, after in bottoms) + 6
+    parts.append(rule(24, line, width - 24, line, GRID))
+    ends = []
+    for index, (heading, claim, verdict) in enumerate(CONSTELLATION_READINGS):
+        x = 24 + index * (panel_width + 20)
+        block, after = paragraph(x, line + 22, verdict, size=11.5, max_width=panel_width - 4, fill=INK)
+        parts.append(block)
+        ends.append(after)
+    parts.append(dot_legend(24, 74, [(link, "entanglement"), (SERIES[1], "ordinary records")]))
+    height = int(max(ends) + 12)
+    return figure(width, height,
+                  "What a tie to a lasting store could do",
+                  "Three readings of the hypothesis, and how each stands.",
+                  "\n".join(parts),
+                  "Three panels, each with a brain and a store. " + " ".join(
+                      "%s: %s %s" % (heading.split("  ")[1], claim, verdict) for heading, claim, verdict in CONSTELLATION_READINGS))
+
+
+# From synthesis/thread.md: the hypothesis in its three parts, one panel each. The wording follows the page's
+# statement of H1, H2 and H3 and its verdict by part; the panels carry no numbers.
+THREAD_PARTS = [
+    ("H1  Smoothness from entanglement",
+     "Every system becomes entangled with its surroundings. The fine quantum structure is washed out, "
+     "and what is left looks classical and smooth.",
+     "Supported, as physics"),
+    ("H2  A particular set, held",
+     "A chosen pattern of entanglement outlasts the scrambling only if something shields it or keeps "
+     "correcting it.",
+     "Engineered systems only"),
+    ("H3  The thread",
+     "That held pattern is what ties the experience a life has built up to consciousness now.",
+     "Speculative"),
+]
+THREAD_LABELS = ["entangled with everything around it", "a chosen set, shielded or corrected", "one pattern, kept through time?"]
+
+
+def fig_thread():
+    """From synthesis/thread.md: generic entanglement, a particular set held against scrambling, and the thread."""
+    width = 760
+    panel_width, panel_height, top = 224, 150, 96
+    link = SERIES[0]
+    shield = SERIES[1]
+    parts = []
+    lowest = 0.0
+
+    def body(cx, cy, label, radius=15):
+        out = '<circle cx="%s" cy="%s" r="%s" fill="%s" stroke="%s" stroke-width="1.5"/>' % (fmt(cx), fmt(cy), radius, SURFACE, INK_SECONDARY)
+        if label:
+            out += text(cx, cy + 4.5, label, size=12.5, fill=INK, anchor="middle", weight="600")
+        return out
+
+    def speck(cx, cy, opacity=1.0):
+        return '<circle cx="%s" cy="%s" r="3.5" fill="%s" fill-opacity="%s"/>' % (fmt(cx), fmt(cy), INK_MUTED, opacity)
+
+    for index, (heading, caption, status) in enumerate(THREAD_PARTS):
+        x = 24 + index * (panel_width + 20)
+        cx, cy = x + panel_width / 2, top + panel_height / 2 - 8
+        parts.append(card(x, top, panel_width, panel_height))
+        if index == 0:
+            # one system, thinly entangled with everything around it
+            for k in range(14):
+                angle = math.radians(k * 360.0 / 14 + 8)
+                radius = 50 if k % 2 == 0 else 38
+                ex, ey = cx + radius * math.cos(angle) * 1.55, cy - radius * math.sin(angle) * 0.98
+                parts.append('<line x1="%s" y1="%s" x2="%s" y2="%s" stroke="%s" stroke-width="1" stroke-opacity="0.75"/>'
+                             % (fmt(cx), fmt(cy), fmt(ex), fmt(ey), link))
+                parts.append(speck(ex, ey))
+            parts.append(body(cx, cy, "S"))
+        elif index == 1:
+            # a chosen set with strong links among its members, inside a shield; the surroundings kept out
+            half_w, half_h = 52, 44
+            nodes = [(cx - 28, cy), (cx, cy - 24), (cx + 28, cy), (cx, cy + 24)]
+            for a, b in ((0, 1), (1, 2), (2, 3), (3, 0), (0, 2)):
+                parts.append('<line x1="%s" y1="%s" x2="%s" y2="%s" stroke="%s" stroke-width="2" stroke-linecap="round"/>'
+                             % (fmt(nodes[a][0]), fmt(nodes[a][1]), fmt(nodes[b][0]), fmt(nodes[b][1]), link))
+            for nx, ny in nodes:
+                parts.append(body(nx, ny, "", radius=8))
+            parts.append('<rect x="%s" y="%s" width="%s" height="%s" rx="14" fill="none" stroke="%s" stroke-width="1.5" stroke-dasharray="5 4"/>'
+                         % (fmt(cx - half_w), fmt(cy - half_h), fmt(2 * half_w), fmt(2 * half_h), shield))
+            for side in (-1, 1):
+                for k, dy in enumerate((-34, -12, 12, 34)):
+                    ex = cx + side * (half_w + 34 + (8 if k % 2 else 0))
+                    ey = cy + dy
+                    stop = cx + side * (half_w + 7)
+                    parts.append('<line x1="%s" y1="%s" x2="%s" y2="%s" stroke="%s" stroke-width="1" stroke-opacity="0.45"/>'
+                                 % (fmt(ex), fmt(ey), fmt(stop), fmt(ey * 0.4 + cy * 0.6), link))
+                    parts.append(speck(ex, ey))
+        else:
+            # one line through a row of moments, from what was built up to what is experienced now
+            x0, x1 = x + 26, x + panel_width - 26
+            parts.append('<path d="M%s %sC%s %s %s %s %s %s" fill="none" stroke="%s" stroke-width="2" stroke-linecap="round"/>'
+                         % (fmt(x0), fmt(cy + 10), fmt(x0 + 60), fmt(cy - 26), fmt(x1 - 60), fmt(cy + 30), fmt(x1), fmt(cy - 8), link))
+            for k in range(5):
+                t = k / 4.0
+                # the same cubic, evaluated at five points
+                px = ((1 - t) ** 3) * x0 + 3 * ((1 - t) ** 2) * t * (x0 + 60) + 3 * (1 - t) * t * t * (x1 - 60) + (t ** 3) * x1
+                py = ((1 - t) ** 3) * (cy + 10) + 3 * ((1 - t) ** 2) * t * (cy - 26) + 3 * (1 - t) * t * t * (cy + 30) + (t ** 3) * (cy - 8)
+                parts.append(body(px, py, "", radius=6.5))
+            parts.append(text(x0 - 8, top + 26, "built up over a life", size=11, fill=INK_MUTED))
+            parts.append(text(x1 + 8, top + 26, "now", size=11, fill=INK_MUTED, anchor="end"))
+        parts.append(text(x + panel_width / 2, top + panel_height - 12, THREAD_LABELS[index], size=11, fill=INK_SECONDARY, anchor="middle"))
+        parts.append(text(x, top + panel_height + 26, heading, size=12.5, fill=INK, weight="600"))
+        block, after = paragraph(x, top + panel_height + 45, caption, size=11.5, max_width=panel_width - 4, fill=INK_SECONDARY)
+        parts.append(block)
+        lowest = max(lowest, after)
+        if index < 2:
+            parts.append(arrow(x + panel_width + 3, top + panel_height / 2, x + panel_width + 17, top + panel_height / 2, INK_MUTED, 1.5, 6))
+    status_y = lowest + 12
+    for index, (_, _, status) in enumerate(THREAD_PARTS):
+        x = 24 + index * (panel_width + 20)
+        parts.append(rule(x, status_y - 15, x + panel_width, status_y - 15, BORDER, 1))
+        parts.append(text(x, status_y + 2, "Status", size=10.5, fill=INK_MUTED, weight="600"))
+        parts.append(text(x + 44, status_y + 2, status, size=11.5, fill=INK))
+    height = int(status_y + 26)
+    return figure(width, height,
+                  "A thread held against chaos, in three claims",
+                  "What the hypothesis says at each step, and how far the evidence goes with it.",
+                  "\n".join(parts),
+                  "Three panels. First, one system joined by thin links to many small bodies around it: every system is "
+                  "entangled with its surroundings, and what is left looks classical and smooth; supported, as physics. "
+                  "Second, four bodies joined to each other by strong links inside a dashed shield that keeps the "
+                  "surrounding bodies out: a chosen pattern outlasts the scrambling only if something shields or corrects "
+                  "it; shown in engineered systems only. Third, a single line running through a row of five beads, from "
+                  "what was built up over a life to now: that held pattern as the thread; speculative.")
+
+
+# ----------------------------------------------------------------------------
+# Figure: solar-budget (values typed in from the research record; page docs/beyond/sun.md)
+# ----------------------------------------------------------------------------
+# Power flows at Earth's surface, in watts. Each row: (group, label, low, high, value as printed, basis).
+# If the page docs/beyond/sun.md changes one of these numbers, change it here too.
+SOLAR_BUDGET_GROUPS = [
+    "Sunlight at Earth",
+    "Driven by that sunlight",
+    "For scale: other flows",
+]
+SOLAR_BUDGET = [
+    # prsa2016 (C32): nominal total solar irradiance 1361 W/m2 and nominal equatorial Earth radius 6.3781e6 m.
+    # 1361 x pi x (6.3781e6)^2 = 1.739e17 W, the sunlight falling on Earth's disk.
+    (0, "Intercepted by Earth's disk", 1.739e17, 1.739e17, "174,000 TW", "computed"),
+    # wu2010 and lineweaver2008 (C32): typical shortwave albedo 0.30, so 70% is absorbed: 0.70 x 1.739e17 = 1.218e17 W.
+    (0, "Absorbed (30% is reflected)", 1.218e17, 1.218e17, "122,000 TW", "computed"),
+    # kleidon2012 (C32): "the total power generated from radiative heating gradients is of the order of 6000 TW"
+    # (6070 TW in the paper's summary); an upper estimate at maximum efficiency.
+    (1, "Heat engines of air and sea, at most", 6.07e15, 6.07e15, "about 6,000 TW", "estimated"),
+    # kleidon2012 (C32): "About 1000 TW are dissipated by frictional dissipation by the large-scale atmospheric circulation".
+    (1, "Friction of the large-scale winds", 1.0e15, 1.0e15, "about 1,000 TW", "estimated"),
+    # kleidon2012 (C32): "about 560 TW are associated with lifting water to the height at which it condenses".
+    (1, "Lifting water for rain", 5.6e14, 5.6e14, "about 560 TW", "estimated"),
+    # kleidon2012 (C32): photosynthesis yields "a generation rate of chemical free energy of about 215 TW".
+    (1, "Photosynthesis", 2.15e14, 2.15e14, "about 215 TW", "estimated"),
+    # kleidon2012 (C32): "human activity, therefore, consumes about ... 47 TW" (fuel use plus appropriated plant growth).
+    (2, "Human activity, fuels and harvests", 4.7e13, 4.7e13, "about 47 TW", "estimated"),
+    # davies2010 (C32): Earth's surface heat flux, "Our final preferred estimate is 47 +- 2 TW".
+    (2, "Heat from Earth's interior", 4.7e13, 4.7e13, "47 TW", "measured"),
+    # egbert2000 (C32): 1 TW dissipated in the deep ocean is "25-30% of the total dissipation", so 3.3 to 4 TW;
+    # kleidon2012 (C32): "around 5 TW". The range drawn is 3.3 to 5 TW.
+    (2, "Tides", 3.3e12, 5.0e12, "3 to 5 TW", "measured and estimated"),
+]
+
+
+def fig_solar_budget():
+    width = 760
+    plot_left, plot_right = 330, 726
+    low_exp, high_exp = 12, 18
+    header_height, row_height = 26, 21
+    top = 78
+    groups = [[row for row in SOLAR_BUDGET if row[0] == index] for index in range(len(SOLAR_BUDGET_GROUPS))]
+    rows_bottom = top + header_height * len(groups) + row_height * len(SOLAR_BUDGET)
+    panel = Panel(plot_left, top, plot_right - plot_left, rows_bottom - top, (10.0 ** low_exp, 10.0 ** high_exp), (0, 1),
+                  x_log=True)
+    decades = list(range(low_exp, high_exp + 1))
+    units = {12: "1 TW", 15: "1,000 TW", 18: "a million TW"}
+    outside = []
+    y = top
+    for index, rows in enumerate(groups):
+        color = SERIES[index]
+        key_y = y + 17
+        outside.append('<line x1="24" y1="%s" x2="42" y2="%s" stroke="%s" stroke-width="2" stroke-linecap="round"/>'
+                       % (fmt(key_y - 4), fmt(key_y - 4), color))
+        outside.append('<circle cx="33" cy="%s" r="3.5" fill="%s" stroke="%s" stroke-width="1.5"/>'
+                       % (fmt(key_y - 4), color, SURFACE))
+        outside.append(text(48, key_y, SOLAR_BUDGET_GROUPS[index], size=12, fill=INK, weight="600"))
+        y += header_height
+        band_top, band_bottom = y, y + row_height * len(rows)
+        panel.x_grid([10.0 ** e for e in decades], top=band_top, bottom=band_bottom)
+        for _, label, low, high, value, basis in rows:
+            centre = y + row_height / 2
+            outside.append(text(48, centre + 4, label, size=11.5, fill=INK))
+            x0, x1 = panel.range_mark(low, high, centre, color, "%s: %s (%s)" % (label, value, basis))
+            if x1 + 10 + text_width(value, 11) <= plot_right:
+                panel.parts.append(text(x1 + 10, centre + 4, value, size=11, fill=INK_SECONDARY))
+            else:
+                panel.parts.append(text(x0 - 10, centre + 4, value, size=11, fill=INK_SECONDARY, anchor="end"))
+            y += row_height
+    base = rows_bottom + 6
+    panel.parts.append('<line x1="%s" y1="%s" x2="%s" y2="%s" stroke="%s" stroke-width="1"/>'
+                       % (fmt(plot_left), fmt(base), fmt(plot_right), fmt(base), AXIS))
+    for exponent in decades:
+        x = panel.px(10.0 ** exponent)
+        panel.parts.append('<line x1="%s" y1="%s" x2="%s" y2="%s" stroke="%s" stroke-width="1"/>'
+                           % (fmt(x), fmt(base), fmt(x), fmt(base + 5), AXIS))
+        panel.parts.append(text(x, base + 19, decade(exponent), size=11, fill=INK_MUTED, anchor="middle",
+                                extra='font-variant-numeric="tabular-nums"'))
+        if exponent in units:
+            anchor = "start" if exponent == low_exp else ("end" if exponent == high_exp else "middle")
+            shift = -12 if exponent == low_exp else (12 if exponent == high_exp else 0)
+            panel.parts.append(text(x + shift, base + 33, units[exponent], size=10.5, fill=INK_MUTED, anchor=anchor))
+    panel.parts.append(text((plot_left + plot_right) / 2, base + 53, "power in watts (logarithmic scale)",
+                            size=11, fill=INK_MUTED, anchor="middle"))
+    height = int(base + 76)
+    body = "\n".join(outside + [panel.render()])
+    described = "; ".join("%s, %s (%s)" % (label, value, basis) for _, label, _, _, value, basis in SOLAR_BUDGET)
+    return figure(width, height,
+                  "Sunlight dwarfs every other flow of power at Earth's surface",
+                  "A dot is a single estimate; a line spans a range. The Sun's whole output, 3.8 × 10²⁶ W, is far off the scale.",
+                  body,
+                  "Dot chart on a logarithmic power axis from 10^12 to 10^18 watts, in three groups. " + described + ".")
+
+
+# Wording follows consciousness/strange-loops.md ("What a strange loop is" and "Does a strange loop survive
+# unfolding?"). The three levels are the ones that page takes from Hofstadter's account of the brain: the
+# substrate, the symbols it supports, and the symbol that stands for the system itself. A diagram, with no
+# numbers of its own.
+STRANGE_LOOP_LEVELS = [
+    ("Self-symbol", "stands for the system itself"),
+    ("Symbols", "stand for things in the world"),
+    ("Substrate", "neurons firing, or gates switching"),
+]
+STRANGE_LOOP_UP = "read at a higher level"
+STRANGE_LOOP_CLOSE = "the top level acts back on the bottom"
+STRANGE_LOOP_LEFT = ("Going up through the levels leads back to the start. On Hofstadter's account "
+                     "this closing of the levels is what a self is.")
+STRANGE_LOOP_RIGHT = ("Run for a fixed number of steps, the loop can be laid out as a chain: each copy acts on the "
+                      "next one, and no path returns to where it began.")
+STRANGE_LOOP_KEY = "the step that closes the loop, and the same step passed forward"
+
+
+def fig_strange_loop():
+    """A strange loop and its unfolding. Follows consciousness/strange-loops.md; carries no numbers."""
+    width, height = 760, 432
+    loop, forward = SERIES[1], INK_MUTED
+    parts = []
+
+    # Left: three levels, with the top one acting back on the bottom one.
+    parts.append(text(24, 88, "A strange loop: the levels close", size=12.5, fill=INK, weight="600"))
+    left, card_width, card_height, gap = 36, 226, 56, 28
+    tops = [106 + index * (card_height + gap) for index in range(3)]
+    for (name, gloss), top in zip(STRANGE_LOOP_LEVELS, tops):
+        parts.append(card(left, top, card_width, card_height))
+        parts.append(text(left + 14, top + 23, name, size=12.5, fill=INK, weight="600"))
+        block, _ = paragraph(left + 14, top + 42, gloss, size=11, max_width=card_width - 28, fill=INK_SECONDARY)
+        parts.append(block)
+    middle = left + 56
+    for lower, upper in ((tops[2], tops[1]), (tops[1], tops[0])):
+        parts.append(arrow(middle, lower - 3, middle, upper + card_height + 3, forward, 1.5, 6))
+        parts.append(text(middle + 10, (lower + upper + card_height) / 2 + 4, STRANGE_LOOP_UP, size=10.5, fill=INK_MUTED))
+    edge = left + card_width
+    bend = edge + 24
+    y_top, y_bottom = tops[0] + card_height / 2, tops[2] + card_height / 2
+    parts.append('<path d="M%s %sH%sV%sH%s" fill="none" stroke="%s" stroke-width="2" stroke-linejoin="round" '
+                 'stroke-linecap="round"/>' % (fmt(edge + 2), fmt(y_top), fmt(bend), fmt(y_bottom), fmt(edge + 9), loop))
+    parts.append(arrow(edge + 10, y_bottom, edge + 2, y_bottom, loop, 2, 7))
+    block, _ = paragraph(bend + 10, (y_top + y_bottom) / 2 - 16, STRANGE_LOOP_CLOSE, size=10.5, max_width=84,
+                         fill=INK_SECONDARY)
+    parts.append(block)
+    block, _ = paragraph(24, 354, STRANGE_LOOP_LEFT, size=11.5, max_width=336, fill=INK_SECONDARY)
+    parts.append(block)
+
+    # Right: the same three levels copied once per step; what closed the loop now runs forward to the next copy.
+    start, pitch, small_width, small_height = 404, 112, 90, 30
+    rows = [118, 196, 274]
+    parts.append(text(392, 88, "Unfolded: a chain that never returns", size=12.5, fill=INK, weight="600"))
+    for step in range(3):
+        x = start + step * pitch
+        for (name, _), top in zip(STRANGE_LOOP_LEVELS, rows):
+            parts.append(card(x, top, small_width, small_height, rx=6))
+            parts.append(text(x + small_width / 2, top + 19, name.lower(), size=10.5, fill=INK_SECONDARY, anchor="middle"))
+        for lower, upper in ((rows[2], rows[1]), (rows[1], rows[0])):
+            parts.append(arrow(x + small_width / 2, lower - 3, x + small_width / 2, upper + small_height + 3, forward, 1.5, 6))
+        parts.append(text(x + small_width / 2, 110, "step %d" % (step + 1), size=10.5, fill=INK_MUTED, anchor="middle"))
+        x_from, y_from = x + small_width + 2, rows[0] + small_height / 2
+        if step < 2:
+            parts.append(arrow(x_from, y_from, x + pitch - 2, rows[2] + small_height / 2, loop, 2, 7))
+        else:
+            parts.append(rule(x_from, y_from, x_from + 9, y_from + 62, loop, 2, "round"))
+            parts.append(text(x_from + 12, y_from + 82, "…", size=14, fill=INK_MUTED, anchor="middle"))
+    block, _ = paragraph(392, 354, STRANGE_LOOP_RIGHT, size=11.5, max_width=344, fill=INK_SECONDARY)
+    parts.append(block)
+
+    parts.append(rule(24, 410, 42, 410, loop, 2, "round"))
+    parts.append(text(50, 414, STRANGE_LOOP_KEY, size=11, fill=INK_SECONDARY))
+    return figure(width, height,
+                  "A loop through levels, and the same steps laid out as a chain",
+                  "What Hofstadter calls a strange loop, beside its loop-free unfolding. A diagram of the page, not data.",
+                  "\n".join(parts),
+                  "Two diagrams. Left: three levels stacked, from the bottom a substrate (neurons firing, or gates "
+                  "switching), symbols (which stand for things in the world) and a self-symbol (which stands for the "
+                  "system itself). Arrows lead upward from each level to the next, marked read at a higher "
+                  "level, and one arrow returns from the self-symbol to the substrate: the top level acts back on the "
+                  "bottom, closing the loop. Right: the same three levels copied three times, for steps 1, 2 and 3. Within "
+                  "each copy the arrows lead upward, and the self-symbol of each step acts on the substrate of the next "
+                  "step, so the arrows form a chain that never returns to its start.")
+
+
+# From beyond/wu-li.md ("What the book claims, and where each claim stands"): five claims of The Dancing Wu Li
+# Masters (1979), each with a mark for how it stands now. The wording follows that page's table; the marks are
+# 2 = confirmed by experiment, 1 = open, or not for physics to decide, 0 = closed by theorem.
+WU_LI_CLAIMS = [
+    ("Nonlocal correlation",
+     "Bell's theorem: entangled pairs are correlated in a way no local account of each part explains", 2,
+     "Confirmed. First test 1972; loophole-free tests 2015; Nobel Prize 2022"),
+    ("Faster-than-light influence",
+     "Such connections might carry influence, or information, faster than light", 0,
+     "Closed. No signal can be sent this way; an attempt to build a signaling device led to the no-cloning "
+     "theorem in 1982"),
+    ("The participating observer",
+     "We cannot observe without changing what we see, so there is no purely objective account", 1,
+     "The measurement problem is open, but no mind is required: the surroundings record and select "
+     "whether or not anyone looks"),
+    ("One organic pattern",
+     "Everything that seems separate is part of one all-encompassing pattern", 1,
+     "True of the whole at most: if the universe's state is typical, almost no two things are entangled "
+     "with each other"),
+    ("Eastern parallels",
+     "The new physics and Eastern thought speak of the world in similar terms", 1,
+     "An analogy. Critics dispute the parallels, and none has been turned into a test"),
+]
+WU_LI_LEVELS = [(2, "confirmed by experiment"), (1, "open, or not for physics to decide"), (0, "closed by theorem")]
+
+
+def verdict_mark(cx, cy, level, color):
+    """A disc that is filled (confirmed), half filled (open) or empty and struck through (closed)."""
+    ring = '<circle cx="%s" cy="%s" r="6.5" fill="%s" stroke="%s" stroke-width="1.5"/>' % (fmt(cx), fmt(cy), SURFACE, color)
+    if level == 2:
+        ring += '<circle cx="%s" cy="%s" r="6.5" fill="%s"/>' % (fmt(cx), fmt(cy), color)
+    elif level == 1:
+        ring += '<path d="M%s %sa6.5 6.5 0 0 0 0 13z" fill="%s"/>' % (fmt(cx), fmt(cy - 6.5), color)
+    else:
+        ring += rule(cx - 4.6, cy + 4.6, cx + 4.6, cy - 4.6, color, 1.5, cap="round")
+    return ring
+
+
+def fig_wu_li_claims():
+    width = 760
+    col_claim, col_mark, col_status = 172, 420, 442
+    top, row_height = 132, 52
+    color = SERIES[3]
+    parts = []
+    x = 24
+    for level, label in WU_LI_LEVELS:
+        parts.append(verdict_mark(x + 7, 84, level, color))
+        parts.append(text(x + 20, 88, label, size=11.5, fill=INK_SECONDARY))
+        x += 20 + text_width(label, 11.5) + 26
+    for label, x in (("Claim", 24), ("What the book said, in brief", col_claim), ("Where it stands now", col_mark - 8)):
+        parts.append(text(x, top - 12, label, size=11, fill=INK_MUTED))
+    y = top
+    for name, claim, level, status in WU_LI_CLAIMS:
+        parts.append(rule(24, y, 736, y, GRID))
+        block_n, bottom_n = paragraph(24, y + 22, name, size=12.5, max_width=136, fill=INK, weight="600", leading=16)
+        block_a, bottom_a = paragraph(col_claim, y + 21, claim, size=11.5, max_width=226, fill=INK_SECONDARY)
+        block_b, bottom_b = paragraph(col_status, y + 21, status, size=11.5, max_width=290, fill=INK)
+        parts += [block_n, block_a, block_b, verdict_mark(col_mark, y + 18, level, color)]
+        y = max(y + row_height, max(bottom_n, bottom_a, bottom_b) - 16 + 12)
+    parts.append(rule(24, y, 736, y, GRID))
+    block, bottom = paragraph(24, y + 24, "The book reported the first claim accurately and early. Later work turned the "
+                              "second into theorems against it and left the other three where the book found them: "
+                              "questions that the correlations alone do not answer.", size=11.5, max_width=700,
+                              fill=INK_SECONDARY)
+    parts.append(block)
+    height = int(bottom + 4)
+    words = {2: "confirmed by experiment", 1: "open, or not for physics to decide", 0: "closed by theorem"}
+    return figure(width, height,
+                  "Five claims of 1979, and where each stands",
+                  "The Dancing Wu Li Masters against what has been measured and proved since.",
+                  "\n".join(parts),
+                  "A table of five claims from The Dancing Wu Li Masters, each with a mark for how it stands now. "
+                  + " ".join("%s: %s. %s (%s)." % (name, claim, status, words[level])
+                             for name, claim, level, status in WU_LI_CLAIMS)
+                  + " One claim is confirmed by experiment, one is closed by theorem, and three are open or not for "
+                    "physics to decide.")
+
+
 FIGURES = {
     "kinetic-vs-coupled": fig_kinetic_vs_coupled,
     "free-fermion-growth": fig_free_fermion_growth,
@@ -2034,6 +2482,11 @@ FIGURES = {
     "unity-argument": fig_unity_argument,
     "microtubule-gap": fig_microtubule_gap,
     "hero": fig_hero,
+    "constellation": fig_constellation,
+    "thread": fig_thread,
+    "solar-budget": fig_solar_budget,
+    "strange-loop": fig_strange_loop,
+    "wu-li-claims": fig_wu_li_claims,
 }
 
 

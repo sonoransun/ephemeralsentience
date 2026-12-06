@@ -41,9 +41,13 @@ The views differ less in spirit than in what they change about physics. That dif
    Panpsychism, cosmopsychism, idealism and dual-aspect views, which make experience basic and, in their Russellian forms, leave the equations alone.
 4. [Self-organization to realization](self-organization.md)\
    What is established about self-organization, the modern proposals for a law of increasing complexity (none of which names mind), older proposals of a drive toward mind, and three senses of "realization".
-5. [Entanglement from the beginning](cosmic-entanglement.md)\
+5. [What the Sun supplies](sun.md)\
+   The Sun's part in numbers: 122,000 terawatts absorbed, twenty-three photons sent back for each one taken in, and no entanglement that anything on Earth could use.
+6. [The dancing Wu Li masters](wu-li.md)\
+   The 1979 book that gave the new physics its popular picture of one connected, organic pattern: what it claimed about observers, Bell's theorem and Eastern thought, and how each claim stands now.
+7. [Entanglement from the beginning](cosmic-entanglement.md)\
    What cosmology says about entanglement and the early universe, and what that implies for a cosmic consciousness that gives rise to individual minds.
-6. [How self-aware entities arise](selves.md)\
+8. [How self-aware entities arise](selves.md)\
    What a self requires on any of these views, and why individuation is the hard part.
 {: .es-cards }
 

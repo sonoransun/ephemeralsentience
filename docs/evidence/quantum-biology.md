@@ -178,6 +178,7 @@ Quantum biology tests whether warm, wet matter can put non-classical dynamics to
 - The optical experiments on purified microtubules, claim by claim: [Coherence in neuronal microtubules](microtubules.md).
 - Radical pairs measured against six requirements: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md).
 - What news would change the standing of the bird compass: the watch list on [Status and future evaluation](../appendix/status.md#watch-list).
+- What natural sunlight does and does not deliver to a leaf, with a count of the entangled spin pairs it makes: [What the Sun supplies](../beyond/sun.md#entanglement-made-on-arrival).
 
 ---
 

@@ -127,13 +127,13 @@ Six parts, read in order, make one argument. Each part opens with the question i
 2. [Physics](physics/index.md)\
    What kinetic and linear dynamics can do, what entanglement is, and why it is short-lived in warm matter.
 3. [Consciousness](consciousness/index.md)\
-   What each scientific theory requires, and the argument that only entanglement will do.
+   What each scientific theory requires, the argument that only entanglement will do, and the self as a strange loop.
 4. [Beyond mechanism](beyond/index.md)\
-   Non-physical patterns, a force of consciousness, self-organization toward mind, entanglement from the Big Bang.
+   Non-physical patterns, a force of consciousness, self-organization toward mind, what the Sun supplies, the new physics of 1979, and entanglement from the Big Bang.
 5. [Evidence](evidence/index.md)\
    Quantum biology, anesthesia, microtubules, MRI and PET, isotope effects, and the experiments that could decide.
 6. [Synthesis](synthesis/index.md)\
-   The verdict, the hypothesis the site is named for, and what follows for machines and for ethics.
+   The verdict, the hypothesis the site is named for, two further hypotheses, and what follows for machines and for ethics.
 {: .es-cards .es-parts }
 
 Two more parts stand beside the argument. [Explore](explore/index.md) offers reading paths, experiments to run with the toy models, trails through the sources and questions for discussion. The [Appendix](appendix/index.md) holds the methodology, the toy models, objections and replies, the status of the work, a glossary and the references.

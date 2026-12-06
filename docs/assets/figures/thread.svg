@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 393" width="760" height="393" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="fig-title">A thread held against chaos, in three claims</title>
+<desc id="fig-desc">Three panels. First, one system joined by thin links to many small bodies around it: every system is entangled with its surroundings, and what is left looks classical and smooth; supported, as physics. Second, four bodies joined to each other by strong links inside a dashed shield that keeps the surrounding bodies out: a chosen pattern outlasts the scrambling only if something shields or corrects it; shown in engineered systems only. Third, a single line running through a row of five beads, from what was built up over a life to now: that held pattern as the thread; speculative.</desc>
+<rect x="0.5" y="0.5" width="759" height="392" rx="8" fill="#1a1a19" stroke="#313130"/>
+<text x="24" y="32" font-size="15" fill="#f0efec" text-anchor="start" font-weight="600">A thread held against chaos, in three claims</text>
+<text x="24" y="52" font-size="12" fill="#c3c2b7" text-anchor="start" font-weight="400">What the hypothesis says at each step, and how far the evidence goes with it.</text>
+<rect x="24" y="96" width="224" height="150" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<line x1="136" y1="163" x2="212.75" y2="156.18" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="212.75" cy="156.18" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="136" y1="163" x2="184.99" y2="142.33" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="184.99" cy="142.33" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="136" y1="163" x2="175.42" y2="120.81" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="175.42" cy="120.81" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="136" y1="163" x2="140.99" y2="125.89" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="140.99" cy="125.89" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="136" y1="163" x2="108.41" y2="117.21" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="108.41" cy="117.21" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="136" y1="163" x2="93.22" y2="137.4" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="93.22" cy="137.4" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="136" y1="163" x2="62.17" y2="148.09" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="62.17" cy="148.09" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="136" y1="163" x2="77.67" y2="168.18" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="77.67" cy="168.18" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="136" y1="163" x2="71.53" y2="190.2" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="71.53" cy="190.2" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="136" y1="163" x2="106.04" y2="195.06" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="106.04" cy="195.06" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="136" y1="163" x2="129.44" y2="211.82" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="129.44" cy="211.82" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="136" y1="163" x2="156.97" y2="197.8" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="156.97" cy="197.8" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="136" y1="163" x2="192.28" y2="196.69" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="192.28" cy="196.69" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="136" y1="163" x2="192.11" y2="174.33" stroke="#3987e5" stroke-width="1" stroke-opacity="0.75"/>
+<circle cx="192.11" cy="174.33" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<circle cx="136" cy="163" r="15" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/><text x="136" y="167.5" font-size="12.5" fill="#f0efec" text-anchor="middle" font-weight="600">S</text>
+<text x="136" y="234" font-size="11" fill="#c3c2b7" text-anchor="middle" font-weight="400">entangled with everything around it</text>
+<text x="24" y="272" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">H1  Smoothness from entanglement</text>
+<text x="24" y="291" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">Every system becomes entangled with</text>
+<text x="24" y="307.1" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">its surroundings. The fine quantum</text>
+<text x="24" y="323.2" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">structure is washed out, and what is</text>
+<text x="24" y="339.3" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">left looks classical and smooth.</text>
+<line x1="251" y1="171" x2="259" y2="171" stroke="#898781" stroke-width="1.5" stroke-linecap="round"/><polygon points="265,171 259,168.12 259,173.88" fill="#898781"/>
+<rect x="268" y="96" width="224" height="150" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<line x1="352" y1="163" x2="380" y2="139" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="380" y1="139" x2="408" y2="163" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="408" y1="163" x2="380" y2="187" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="380" y1="187" x2="352" y2="163" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/>
+<line x1="352" y1="163" x2="408" y2="163" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="352" cy="163" r="8" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/>
+<circle cx="380" cy="139" r="8" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/>
+<circle cx="408" cy="163" r="8" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/>
+<circle cx="380" cy="187" r="8" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/>
+<rect x="328" y="119" width="104" height="88" rx="14" fill="none" stroke="#d95926" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="294" y1="129" x2="321" y2="149.4" stroke="#3987e5" stroke-width="1" stroke-opacity="0.45"/>
+<circle cx="294" cy="129" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="286" y1="151" x2="321" y2="158.2" stroke="#3987e5" stroke-width="1" stroke-opacity="0.45"/>
+<circle cx="286" cy="151" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="294" y1="175" x2="321" y2="167.8" stroke="#3987e5" stroke-width="1" stroke-opacity="0.45"/>
+<circle cx="294" cy="175" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="286" y1="197" x2="321" y2="176.6" stroke="#3987e5" stroke-width="1" stroke-opacity="0.45"/>
+<circle cx="286" cy="197" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="466" y1="129" x2="439" y2="149.4" stroke="#3987e5" stroke-width="1" stroke-opacity="0.45"/>
+<circle cx="466" cy="129" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="474" y1="151" x2="439" y2="158.2" stroke="#3987e5" stroke-width="1" stroke-opacity="0.45"/>
+<circle cx="474" cy="151" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="466" y1="175" x2="439" y2="167.8" stroke="#3987e5" stroke-width="1" stroke-opacity="0.45"/>
+<circle cx="466" cy="175" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<line x1="474" y1="197" x2="439" y2="176.6" stroke="#3987e5" stroke-width="1" stroke-opacity="0.45"/>
+<circle cx="474" cy="197" r="3.5" fill="#898781" fill-opacity="1.0"/>
+<text x="380" y="234" font-size="11" fill="#c3c2b7" text-anchor="middle" font-weight="400">a chosen set, shielded or corrected</text>
+<text x="268" y="272" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">H2  A particular set, held</text>
+<text x="268" y="291" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">A chosen pattern of entanglement</text>
+<text x="268" y="307.1" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">outlasts the scrambling only if</text>
+<text x="268" y="323.2" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">something shields it or keeps</text>
+<text x="268" y="339.3" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">correcting it.</text>
+<line x1="495" y1="171" x2="503" y2="171" stroke="#898781" stroke-width="1.5" stroke-linecap="round"/><polygon points="509,171 503,168.12 503,173.88" fill="#898781"/>
+<rect x="512" y="96" width="224" height="150" rx="8" fill="#232321" stroke="#313130" stroke-width="1"/>
+<path d="M538 173C598 137 650 193 710 155" fill="none" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="538" cy="173" r="6.5" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/>
+<circle cx="581.75" cy="160.34" r="6.5" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/>
+<circle cx="624" cy="164.75" r="6.5" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/>
+<circle cx="666.25" cy="168.78" r="6.5" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/>
+<circle cx="710" cy="155" r="6.5" fill="#1a1a19" stroke="#c3c2b7" stroke-width="1.5"/>
+<text x="530" y="122" font-size="11" fill="#898781" text-anchor="start" font-weight="400">built up over a life</text>
+<text x="718" y="122" font-size="11" fill="#898781" text-anchor="end" font-weight="400">now</text>
+<text x="624" y="234" font-size="11" fill="#c3c2b7" text-anchor="middle" font-weight="400">one pattern, kept through time?</text>
+<text x="512" y="272" font-size="12.5" fill="#f0efec" text-anchor="start" font-weight="600">H3  The thread</text>
+<text x="512" y="291" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">That held pattern is what ties the</text>
+<text x="512" y="307.1" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">experience a life has built up to</text>
+<text x="512" y="323.2" font-size="11.5" fill="#c3c2b7" text-anchor="start" font-weight="400">consciousness now.</text>
+<line x1="24" y1="352.4" x2="248" y2="352.4" stroke="#313130" stroke-width="1" stroke-linecap="butt"/>
+<text x="24" y="369.4" font-size="10.5" fill="#898781" text-anchor="start" font-weight="600">Status</text>
+<text x="68" y="369.4" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Supported, as physics</text>
+<line x1="268" y1="352.4" x2="492" y2="352.4" stroke="#313130" stroke-width="1" stroke-linecap="butt"/>
+<text x="268" y="369.4" font-size="10.5" fill="#898781" text-anchor="start" font-weight="600">Status</text>
+<text x="312" y="369.4" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Engineered systems only</text>
+<line x1="512" y1="352.4" x2="736" y2="352.4" stroke="#313130" stroke-width="1" stroke-linecap="butt"/>
+<text x="512" y="369.4" font-size="10.5" fill="#898781" text-anchor="start" font-weight="600">Status</text>
+<text x="556" y="369.4" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Speculative</text>
+</svg>

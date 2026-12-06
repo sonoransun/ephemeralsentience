@@ -226,6 +226,7 @@ This does not refute the entanglement family; it says what it must show. This si
 - The measurements offered for microtubules: [Coherence in neuronal microtubules](../evidence/microtubules.md).
 - Nuclear spins in tissue, and the parahydrogen case: [MRI, PET and nuclear spins](../evidence/imaging.md).
 - These lifetimes turned into six requirements: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md).
+- Every known way of holding chosen entanglement, in one table, and the hypothesis that a brain holds some: [A thread held against chaos?](../synthesis/thread.md#what-holds-a-particular-pattern).
 
 ---
 

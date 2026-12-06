@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 427" width="760" height="427" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="fig-title">Sunlight dwarfs every other flow of power at Earth's surface</title>
+<desc id="fig-desc">Dot chart on a logarithmic power axis from 10^12 to 10^18 watts, in three groups. Intercepted by Earth's disk, 174,000 TW (computed); Absorbed (30% is reflected), 122,000 TW (computed); Heat engines of air and sea, at most, about 6,000 TW (estimated); Friction of the large-scale winds, about 1,000 TW (estimated); Lifting water for rain, about 560 TW (estimated); Photosynthesis, about 215 TW (estimated); Human activity, fuels and harvests, about 47 TW (estimated); Heat from Earth's interior, 47 TW (measured); Tides, 3 to 5 TW (measured and estimated).</desc>
+<rect x="0.5" y="0.5" width="759" height="426" rx="8" fill="#1a1a19" stroke="#313130"/>
+<text x="24" y="32" font-size="15" fill="#f0efec" text-anchor="start" font-weight="600">Sunlight dwarfs every other flow of power at Earth's surface</text>
+<text x="24" y="52" font-size="12" fill="#c3c2b7" text-anchor="start" font-weight="400">A dot is a single estimate; a line spans a range. The Sun's whole output, 3.8 × 10²⁶ W, is far off the scale.</text>
+<line x1="24" y1="91" x2="42" y2="91" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/>
+<circle cx="33" cy="91" r="3.5" fill="#3987e5" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="48" y="95" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">Sunlight at Earth</text>
+<text x="48" y="118.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Intercepted by Earth's disk</text>
+<text x="48" y="139.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Absorbed (30% is reflected)</text>
+<line x1="24" y1="159" x2="42" y2="159" stroke="#d95926" stroke-width="2" stroke-linecap="round"/>
+<circle cx="33" cy="159" r="3.5" fill="#d95926" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="48" y="163" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">Driven by that sunlight</text>
+<text x="48" y="186.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Heat engines of air and sea, at most</text>
+<text x="48" y="207.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Friction of the large-scale winds</text>
+<text x="48" y="228.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Lifting water for rain</text>
+<text x="48" y="249.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Photosynthesis</text>
+<line x1="24" y1="269" x2="42" y2="269" stroke="#199e70" stroke-width="2" stroke-linecap="round"/>
+<circle cx="33" cy="269" r="3.5" fill="#199e70" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="48" y="273" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">For scale: other flows</text>
+<text x="48" y="296.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Human activity, fuels and harvests</text>
+<text x="48" y="317.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Heat from Earth's interior</text>
+<text x="48" y="338.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Tides</text>
+<line x1="330" y1="104" x2="330" y2="146" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="396" y1="104" x2="396" y2="146" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="462" y1="104" x2="462" y2="146" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="528" y1="104" x2="528" y2="146" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="594" y1="104" x2="594" y2="146" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="660" y1="104" x2="660" y2="146" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="726" y1="104" x2="726" y2="146" stroke="#2c2c2a" stroke-width="1"/>
+<circle cx="675.86" cy="114.5" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Intercepted by Earth's disk: 174,000 TW (computed)</title></circle>
+<text x="665.86" y="118.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">174,000 TW</text>
+<circle cx="665.65" cy="135.5" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Absorbed (30% is reflected): 122,000 TW (computed)</title></circle>
+<text x="655.65" y="139.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">122,000 TW</text>
+<line x1="330" y1="172" x2="330" y2="256" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="396" y1="172" x2="396" y2="256" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="462" y1="172" x2="462" y2="256" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="528" y1="172" x2="528" y2="256" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="594" y1="172" x2="594" y2="256" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="660" y1="172" x2="660" y2="256" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="726" y1="172" x2="726" y2="256" stroke="#2c2c2a" stroke-width="1"/>
+<circle cx="579.69" cy="182.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Heat engines of air and sea, at most: about 6,000 TW (estimated)</title></circle>
+<text x="589.69" y="186.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">about 6,000 TW</text>
+<circle cx="528" cy="203.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Friction of the large-scale winds: about 1,000 TW (estimated)</title></circle>
+<text x="538" y="207.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">about 1,000 TW</text>
+<circle cx="511.38" cy="224.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Lifting water for rain: about 560 TW (estimated)</title></circle>
+<text x="521.38" y="228.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">about 560 TW</text>
+<circle cx="483.94" cy="245.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Photosynthesis: about 215 TW (estimated)</title></circle>
+<text x="493.94" y="249.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">about 215 TW</text>
+<line x1="330" y1="282" x2="330" y2="345" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="396" y1="282" x2="396" y2="345" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="462" y1="282" x2="462" y2="345" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="528" y1="282" x2="528" y2="345" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="594" y1="282" x2="594" y2="345" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="660" y1="282" x2="660" y2="345" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="726" y1="282" x2="726" y2="345" stroke="#2c2c2a" stroke-width="1"/>
+<circle cx="440.36" cy="292.5" r="4" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Human activity, fuels and harvests: about 47 TW (estimated)</title></circle>
+<text x="450.36" y="296.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">about 47 TW</text>
+<circle cx="440.36" cy="313.5" r="4" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Heat from Earth's interior: 47 TW (measured)</title></circle>
+<text x="450.36" y="317.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">47 TW</text>
+<line x1="364.22" y1="334.5" x2="376.13" y2="334.5" stroke="#199e70" stroke-width="2" stroke-linecap="round"><title>Tides: 3 to 5 TW (measured and estimated)</title></line>
+<circle cx="364.22" cy="334.5" r="4" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Tides: 3 to 5 TW (measured and estimated)</title></circle>
+<circle cx="376.13" cy="334.5" r="4" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Tides: 3 to 5 TW (measured and estimated)</title></circle>
+<text x="386.13" y="338.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">3 to 5 TW</text>
+<line x1="330" y1="351" x2="726" y2="351" stroke="#383835" stroke-width="1"/>
+<line x1="330" y1="351" x2="330" y2="356" stroke="#383835" stroke-width="1"/>
+<text x="330" y="370" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10¹²</text>
+<text x="318" y="384" font-size="10.5" fill="#898781" text-anchor="start" font-weight="400">1 TW</text>
+<line x1="396" y1="351" x2="396" y2="356" stroke="#383835" stroke-width="1"/>
+<text x="396" y="370" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10¹³</text>
+<line x1="462" y1="351" x2="462" y2="356" stroke="#383835" stroke-width="1"/>
+<text x="462" y="370" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10¹⁴</text>
+<line x1="528" y1="351" x2="528" y2="356" stroke="#383835" stroke-width="1"/>
+<text x="528" y="370" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10¹⁵</text>
+<text x="528" y="384" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">1,000 TW</text>
+<line x1="594" y1="351" x2="594" y2="356" stroke="#383835" stroke-width="1"/>
+<text x="594" y="370" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10¹⁶</text>
+<line x1="660" y1="351" x2="660" y2="356" stroke="#383835" stroke-width="1"/>
+<text x="660" y="370" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10¹⁷</text>
+<line x1="726" y1="351" x2="726" y2="356" stroke="#383835" stroke-width="1"/>
+<text x="726" y="370" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10¹⁸</text>
+<text x="738" y="384" font-size="10.5" fill="#898781" text-anchor="end" font-weight="400">a million TW</text>
+<text x="528" y="404" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">power in watts (logarithmic scale)</text>
+</svg>

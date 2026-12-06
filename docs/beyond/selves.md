@@ -1,7 +1,7 @@
 ---
 title: How self-aware entities arise
 parent: Beyond mechanism
-nav_order: 6
+nav_order: 8
 description: "What any self-aware entity needs on any metaphysics, why those needs point to closed loops, and what a cosmic mind would still have to explain."
 ---
 
@@ -45,7 +45,7 @@ Six ingredients recur across rival theories. They are separate proposals, not a 
 | Boundary | The system marks itself off from its surroundings | Maturana and Varela 1980; Kirchhoff et al. 2018 |
 | Self-maintenance | It produces and repairs its own parts | Maturana and Varela 1980 |
 | Self-model | It represents itself, and the representation is experienced as the self | Metzinger 2003 |
-| Recursion | The model and the modeled act on each other | Hofstadter 2007 |
+| Recursion | The model and the modeled act on each other | Hofstadter 2007; see [Strange loops](../consciousness/strange-loops.md) |
 | Temporal depth | It models the consequences of its own actions over time | Friston 2018 |
 | Bodily basis | The self-model is anchored in regulating the body | Seth and Tsakiris 2018 |
 
@@ -183,6 +183,7 @@ That leaves a coherent version of the ephemeral sentience hypothesis: experience
 - Individuation as the sixth requirement of the hypothesis the site is named for: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md).
 - What follows for machines and for short-lived observers: [Implications for machines, transient observers and ethics](../synthesis/implications.md).
 - More to run on loops and on memory: [Experiments with the toy models](../explore/lab.md).
+- The self as a loop through a system's own levels of description: [Strange loops: Gödel, Escher, Bach](../consciousness/strange-loops.md).
 
 ---
 
