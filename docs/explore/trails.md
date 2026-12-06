@@ -38,6 +38,7 @@ What entanglement is, why it is hard to keep, and whether any has been found in 
 - [Clauser et al. 1969](../appendix/references.md#clauser1969): the form of Bell's theorem that experiments can test.
 - [Hensen et al. 2015](../appendix/references.md#hensen2015): one of the three loophole-free tests of 2015, with electron spins 1.3 km apart.
 - [Horodecki et al. 2009](../appendix/references.md#horodecki2009): the standard review, for everything in between.
+- [Gao et al. 2026](../appendix/references.md#gao2026) with [Braunstein et al. 1999](../appendix/references.md#braunstein1999): Bell states of two spins in a room-temperature crystal, pumped far from equilibrium by a laser, and the bound that says how far from random such a state must be before it is entangled.
 - [Tegmark 2000](../appendix/references.md#tegmark2000) with [Hagan et al. 2002](../appendix/references.md#hagan2002): the calculation that brain states decohere far too fast, and the proponents' recalculation.
 - [Kerskens and López Pérez 2022](../appendix/references.md#kerskens2022) with [Warren 2023](../appendix/references.md#warren2023): the MRI report read as a witness of entanglement, and the published comment that finds no evidence for that reading.
 - [Arias-Carrión et al. 2026](../appendix/references.md#ariascarrion2026): a recent review of where the experimental record stands.

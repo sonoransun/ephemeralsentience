@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 642" width="760" height="642" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 684" width="760" height="684" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title id="fig-title">How long quantum order lasts depends on what carries it</title>
-<desc id="fig-desc">Range chart on a logarithmic time axis from 10^-21 to 10^6 seconds, in four groups. Neuron firing state (Tegmark), 10⁻²⁰ to 10⁻¹⁹ s (calculated); Microtubule kink, 1,000 charges (Tegmark), 10⁻¹³ s (calculated); Microtubule, Orch OR inputs (Hagan et al.), 10⁻⁵ to 10⁻⁴ s (calculated); Photosynthetic protein, electronic, 296 K, 60 fs (measured); Diamond phonon coherence, 300 K, 7 ps (measured); Cryptochrome radical-pair lifetime, in vitro, 100 ns (measured); Two cesium vapor cells, room temperature, 0.5 ms to 0.04 s (measured); Brain water protons, 3 T: spin relaxation, 0.08 to 1.3 s (measured); Brain ³¹P metabolites, 7 T: spin relaxation, 1.1 to 6.8 s (measured); Nuclear singlet: spin order, not entanglement, 71 min (measured); Parahydrogen in solution, 300 K, 10 to 300 min (measured); Orch OR conscious event (collapse time), 25 to 500 ms (proposed); Posner ³¹P spins (Fisher's estimate), 10⁵ s, about a day (proposed); Posner entanglement: calculated upper bound, 37 min (calculated); Neuron firing, 0.1 to 1 ms (as given by Tegmark); Telling which of two stimuli came first, 20 to 50 ms (measured); Time for a stimulus to reach experience, 60 to 500 ms (measured); Specious present (estimates), 0.3 to 3 s (proposed).</desc>
-<rect x="0.5" y="0.5" width="759" height="641" rx="8" fill="#1a1a19" stroke="#313130"/>
+<desc id="fig-desc">Range chart on a logarithmic time axis from 10^-21 to 10^6 seconds, in four groups. Neuron firing state (Tegmark), 10⁻²⁰ to 10⁻¹⁹ s (calculated); Microtubule kink, 1,000 charges (Tegmark), 10⁻¹³ s (calculated); Microtubule, Orch OR inputs (Hagan et al.), 10⁻⁵ to 10⁻⁴ s (calculated); Photosynthetic protein, electronic, 296 K, 60 fs (measured); Diamond phonon coherence, 300 K, 7 ps (measured); Cryptochrome radical-pair lifetime, in vitro, 100 ns (measured); Boron nitride electron spin: coherence, 148 ns to 38 µs (measured); Diamond nuclear spins: entanglement, milliseconds (measured); Two cesium vapor cells, room temperature, 0.5 ms to 0.04 s (measured); Brain water protons, 3 T: spin relaxation, 0.08 to 1.3 s (measured); Brain ³¹P metabolites, 7 T: spin relaxation, 1.1 to 6.8 s (measured); Nuclear singlet: spin order, not entanglement, 71 min (measured); Parahydrogen in solution, 300 K, 10 to 300 min (measured); Orch OR conscious event (collapse time), 25 to 500 ms (proposed); Posner ³¹P spins (Fisher's estimate), 10⁵ s, about a day (proposed); Posner entanglement: calculated upper bound, 37 min (calculated); Neuron firing, 0.1 to 1 ms (as given by Tegmark); Telling which of two stimuli came first, 20 to 50 ms (measured); Time for a stimulus to reach experience, 60 to 500 ms (measured); Specious present (estimates), 0.3 to 3 s (proposed).</desc>
+<rect x="0.5" y="0.5" width="759" height="683" rx="8" fill="#1a1a19" stroke="#313130"/>
 <text x="24" y="32" font-size="15" fill="#f0efec" text-anchor="start" font-weight="600">How long quantum order lasts depends on what carries it</text>
 <text x="24" y="52" font-size="12" fill="#c3c2b7" text-anchor="start" font-weight="400">Lifetimes and timescales from 10⁻²⁰ s to a day. A dot is a single value; a line spans a range.</text>
 <line x1="24" y1="91" x2="42" y2="91" stroke="#3987e5" stroke-width="2" stroke-linecap="round"/>
@@ -16,24 +16,26 @@
 <text x="48" y="207.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Photosynthetic protein, electronic, 296 K</text>
 <text x="48" y="228.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Diamond phonon coherence, 300 K</text>
 <text x="48" y="249.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Cryptochrome radical-pair lifetime, in vitro</text>
-<text x="48" y="270.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Two cesium vapor cells, room temperature</text>
-<text x="48" y="291.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Brain water protons, 3 T: spin relaxation</text>
-<text x="48" y="312.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Brain ³¹P metabolites, 7 T: spin relaxation</text>
-<text x="48" y="333.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Nuclear singlet: spin order, not entanglement</text>
-<text x="48" y="354.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Parahydrogen in solution, 300 K</text>
-<line x1="24" y1="374" x2="42" y2="374" stroke="#199e70" stroke-width="2" stroke-linecap="round"/>
-<circle cx="33" cy="374" r="3.5" fill="#199e70" stroke="#1a1a19" stroke-width="1.5"/>
-<text x="48" y="378" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">Proposed by quantum theories of mind</text>
-<text x="48" y="401.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Orch OR conscious event (collapse time)</text>
-<text x="48" y="422.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Posner ³¹P spins (Fisher's estimate)</text>
-<text x="48" y="443.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Posner entanglement: calculated upper bound</text>
-<line x1="24" y1="463" x2="42" y2="463" stroke="#c98500" stroke-width="2" stroke-linecap="round"/>
-<circle cx="33" cy="463" r="3.5" fill="#c98500" stroke="#1a1a19" stroke-width="1.5"/>
-<text x="48" y="467" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">Timescales of the brain and of experience</text>
-<text x="48" y="490.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Neuron firing</text>
-<text x="48" y="511.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Telling which of two stimuli came first</text>
-<text x="48" y="532.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Time for a stimulus to reach experience</text>
-<text x="48" y="553.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Specious present (estimates)</text>
+<text x="48" y="270.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Boron nitride electron spin: coherence</text>
+<text x="48" y="291.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Diamond nuclear spins: entanglement</text>
+<text x="48" y="312.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Two cesium vapor cells, room temperature</text>
+<text x="48" y="333.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Brain water protons, 3 T: spin relaxation</text>
+<text x="48" y="354.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Brain ³¹P metabolites, 7 T: spin relaxation</text>
+<text x="48" y="375.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Nuclear singlet: spin order, not entanglement</text>
+<text x="48" y="396.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Parahydrogen in solution, 300 K</text>
+<line x1="24" y1="416" x2="42" y2="416" stroke="#199e70" stroke-width="2" stroke-linecap="round"/>
+<circle cx="33" cy="416" r="3.5" fill="#199e70" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="48" y="420" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">Proposed by quantum theories of mind</text>
+<text x="48" y="443.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Orch OR conscious event (collapse time)</text>
+<text x="48" y="464.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Posner ³¹P spins (Fisher's estimate)</text>
+<text x="48" y="485.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Posner entanglement: calculated upper bound</text>
+<line x1="24" y1="505" x2="42" y2="505" stroke="#c98500" stroke-width="2" stroke-linecap="round"/>
+<circle cx="33" cy="505" r="3.5" fill="#c98500" stroke="#1a1a19" stroke-width="1.5"/>
+<text x="48" y="509" font-size="12" fill="#f0efec" text-anchor="start" font-weight="600">Timescales of the brain and of experience</text>
+<text x="48" y="532.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Neuron firing</text>
+<text x="48" y="553.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Telling which of two stimuli came first</text>
+<text x="48" y="574.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Time for a stimulus to reach experience</text>
+<text x="48" y="595.5" font-size="11.5" fill="#f0efec" text-anchor="start" font-weight="400">Specious present (estimates)</text>
 <line x1="336" y1="104" x2="336" y2="167" stroke="#2c2c2a" stroke-width="1"/>
 <line x1="379.33" y1="104" x2="379.33" y2="167" stroke="#2c2c2a" stroke-width="1"/>
 <line x1="422.67" y1="104" x2="422.67" y2="167" stroke="#2c2c2a" stroke-width="1"/>
@@ -54,131 +56,137 @@
 <circle cx="567.11" cy="156.5" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Microtubule, Orch OR inputs (Hagan et al.): 10⁻⁵ to 10⁻⁴ s (calculated)</title></circle>
 <circle cx="581.56" cy="156.5" r="4" fill="#3987e5" stroke="#1a1a19" stroke-width="2"><title>Microtubule, Orch OR inputs (Hagan et al.): 10⁻⁵ to 10⁻⁴ s (calculated)</title></circle>
 <text x="591.56" y="160.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">10⁻⁵ to 10⁻⁴ s</text>
-<line x1="336" y1="193" x2="336" y2="361" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="379.33" y1="193" x2="379.33" y2="361" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="422.67" y1="193" x2="422.67" y2="361" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="466" y1="193" x2="466" y2="361" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="509.33" y1="193" x2="509.33" y2="361" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="552.67" y1="193" x2="552.67" y2="361" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="596" y1="193" x2="596" y2="361" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="639.33" y1="193" x2="639.33" y2="361" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="682.67" y1="193" x2="682.67" y2="361" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="726" y1="193" x2="726" y2="361" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="336" y1="193" x2="336" y2="403" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="379.33" y1="193" x2="379.33" y2="403" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="422.67" y1="193" x2="422.67" y2="403" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="466" y1="193" x2="466" y2="403" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="509.33" y1="193" x2="509.33" y2="403" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="552.67" y1="193" x2="552.67" y2="403" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="596" y1="193" x2="596" y2="403" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="639.33" y1="193" x2="639.33" y2="403" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="682.67" y1="193" x2="682.67" y2="403" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="726" y1="193" x2="726" y2="403" stroke="#2c2c2a" stroke-width="1"/>
 <circle cx="448.35" cy="203.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Photosynthetic protein, electronic, 296 K: 60 fs (measured)</title></circle>
 <text x="458.35" y="207.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">60 fs</text>
 <circle cx="478.12" cy="224.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Diamond phonon coherence, 300 K: 7 ps (measured)</title></circle>
 <text x="488.12" y="228.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">7 ps</text>
 <circle cx="538.22" cy="245.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Cryptochrome radical-pair lifetime, in vitro: 100 ns (measured)</title></circle>
 <text x="548.22" y="249.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">100 ns</text>
-<line x1="591.65" y1="266.5" x2="619.14" y2="266.5" stroke="#d95926" stroke-width="2" stroke-linecap="round"><title>Two cesium vapor cells, room temperature: 0.5 ms to 0.04 s (measured)</title></line>
-<circle cx="591.65" cy="266.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Two cesium vapor cells, room temperature: 0.5 ms to 0.04 s (measured)</title></circle>
-<circle cx="619.14" cy="266.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Two cesium vapor cells, room temperature: 0.5 ms to 0.04 s (measured)</title></circle>
-<text x="581.65" y="270.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">0.5 ms to 0.04 s</text>
-<line x1="623.49" y1="287.5" x2="641.13" y2="287.5" stroke="#d95926" stroke-width="2" stroke-linecap="round"><title>Brain water protons, 3 T: spin relaxation: 0.08 to 1.3 s (measured)</title></line>
-<circle cx="623.49" cy="287.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Brain water protons, 3 T: spin relaxation: 0.08 to 1.3 s (measured)</title></circle>
-<circle cx="641.13" cy="287.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Brain water protons, 3 T: spin relaxation: 0.08 to 1.3 s (measured)</title></circle>
-<text x="613.49" y="291.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">0.08 to 1.3 s</text>
-<line x1="640.1" y1="308.5" x2="651.35" y2="308.5" stroke="#d95926" stroke-width="2" stroke-linecap="round"><title>Brain ³¹P metabolites, 7 T: spin relaxation: 1.1 to 6.8 s (measured)</title></line>
-<circle cx="640.1" cy="308.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Brain ³¹P metabolites, 7 T: spin relaxation: 1.1 to 6.8 s (measured)</title></circle>
-<circle cx="651.35" cy="308.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Brain ³¹P metabolites, 7 T: spin relaxation: 1.1 to 6.8 s (measured)</title></circle>
-<text x="630.1" y="312.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">1.1 to 6.8 s</text>
-<circle cx="691.74" cy="329.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Nuclear singlet: spin order, not entanglement: 71 min (measured)</title></circle>
-<text x="681.74" y="333.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">71 min</text>
-<line x1="679.46" y1="350.5" x2="700.8" y2="350.5" stroke="#d95926" stroke-width="2" stroke-linecap="round"><title>Parahydrogen in solution, 300 K: 10 to 300 min (measured)</title></line>
-<circle cx="679.46" cy="350.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Parahydrogen in solution, 300 K: 10 to 300 min (measured)</title></circle>
-<circle cx="700.8" cy="350.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Parahydrogen in solution, 300 K: 10 to 300 min (measured)</title></circle>
-<text x="669.46" y="354.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">10 to 300 min</text>
-<line x1="336" y1="387" x2="336" y2="450" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="379.33" y1="387" x2="379.33" y2="450" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="422.67" y1="387" x2="422.67" y2="450" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="466" y1="387" x2="466" y2="450" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="509.33" y1="387" x2="509.33" y2="450" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="552.67" y1="387" x2="552.67" y2="450" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="596" y1="387" x2="596" y2="450" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="639.33" y1="387" x2="639.33" y2="450" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="682.67" y1="387" x2="682.67" y2="450" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="726" y1="387" x2="726" y2="450" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="616.19" y1="397.5" x2="634.99" y2="397.5" stroke="#199e70" stroke-width="2" stroke-linecap="round"><title>Orch OR conscious event (collapse time): 25 to 500 ms (proposed)</title></line>
-<circle cx="616.19" cy="397.5" r="4" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Orch OR conscious event (collapse time): 25 to 500 ms (proposed)</title></circle>
-<circle cx="634.99" cy="397.5" r="4" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Orch OR conscious event (collapse time): 25 to 500 ms (proposed)</title></circle>
-<text x="644.99" y="401.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">25 to 500 ms</text>
-<circle cx="711.56" cy="418.5" r="4" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Posner ³¹P spins (Fisher's estimate): 10⁵ s, about a day (proposed)</title></circle>
-<text x="701.56" y="422.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">10⁵ s, about a day</text>
-<circle cx="687.67" cy="439.5" r="4" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Posner entanglement: calculated upper bound: 37 min (calculated)</title></circle>
-<text x="677.67" y="443.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">37 min</text>
-<line x1="336" y1="476" x2="336" y2="560" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="379.33" y1="476" x2="379.33" y2="560" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="422.67" y1="476" x2="422.67" y2="560" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="466" y1="476" x2="466" y2="560" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="509.33" y1="476" x2="509.33" y2="560" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="552.67" y1="476" x2="552.67" y2="560" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="596" y1="476" x2="596" y2="560" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="639.33" y1="476" x2="639.33" y2="560" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="682.67" y1="476" x2="682.67" y2="560" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="726" y1="476" x2="726" y2="560" stroke="#2c2c2a" stroke-width="1"/>
-<line x1="581.56" y1="486.5" x2="596" y2="486.5" stroke="#c98500" stroke-width="2" stroke-linecap="round"><title>Neuron firing: 0.1 to 1 ms (as given by Tegmark)</title></line>
-<circle cx="581.56" cy="486.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Neuron firing: 0.1 to 1 ms (as given by Tegmark)</title></circle>
-<circle cx="596" cy="486.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Neuron firing: 0.1 to 1 ms (as given by Tegmark)</title></circle>
-<text x="606" y="490.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">0.1 to 1 ms</text>
-<line x1="614.79" y1="507.5" x2="620.54" y2="507.5" stroke="#c98500" stroke-width="2" stroke-linecap="round"><title>Telling which of two stimuli came first: 20 to 50 ms (measured)</title></line>
-<circle cx="614.79" cy="507.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Telling which of two stimuli came first: 20 to 50 ms (measured)</title></circle>
-<circle cx="620.54" cy="507.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Telling which of two stimuli came first: 20 to 50 ms (measured)</title></circle>
-<text x="630.54" y="511.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">20 to 50 ms</text>
-<line x1="621.68" y1="528.5" x2="634.99" y2="528.5" stroke="#c98500" stroke-width="2" stroke-linecap="round"><title>Time for a stimulus to reach experience: 60 to 500 ms (measured)</title></line>
-<circle cx="621.68" cy="528.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Time for a stimulus to reach experience: 60 to 500 ms (measured)</title></circle>
-<circle cx="634.99" cy="528.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Time for a stimulus to reach experience: 60 to 500 ms (measured)</title></circle>
-<text x="644.99" y="532.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">60 to 500 ms</text>
-<line x1="631.78" y1="549.5" x2="646.23" y2="549.5" stroke="#c98500" stroke-width="2" stroke-linecap="round"><title>Specious present (estimates): 0.3 to 3 s (proposed)</title></line>
-<circle cx="631.78" cy="549.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Specious present (estimates): 0.3 to 3 s (proposed)</title></circle>
-<circle cx="646.23" cy="549.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Specious present (estimates): 0.3 to 3 s (proposed)</title></circle>
-<text x="656.23" y="553.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">0.3 to 3 s</text>
-<line x1="336" y1="566" x2="726" y2="566" stroke="#383835" stroke-width="1"/>
-<line x1="336" y1="566" x2="336" y2="571" stroke="#383835" stroke-width="1"/>
-<line x1="350.44" y1="566" x2="350.44" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="364.89" y1="566" x2="364.89" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="379.33" y1="566" x2="379.33" y2="571" stroke="#383835" stroke-width="1"/>
-<line x1="393.78" y1="566" x2="393.78" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="408.22" y1="566" x2="408.22" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="422.67" y1="566" x2="422.67" y2="571" stroke="#383835" stroke-width="1"/>
-<line x1="437.11" y1="566" x2="437.11" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="451.56" y1="566" x2="451.56" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="466" y1="566" x2="466" y2="571" stroke="#383835" stroke-width="1"/>
-<line x1="480.44" y1="566" x2="480.44" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="494.89" y1="566" x2="494.89" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="509.33" y1="566" x2="509.33" y2="571" stroke="#383835" stroke-width="1"/>
-<line x1="523.78" y1="566" x2="523.78" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="538.22" y1="566" x2="538.22" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="552.67" y1="566" x2="552.67" y2="571" stroke="#383835" stroke-width="1"/>
-<line x1="567.11" y1="566" x2="567.11" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="581.56" y1="566" x2="581.56" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="596" y1="566" x2="596" y2="571" stroke="#383835" stroke-width="1"/>
-<line x1="610.44" y1="566" x2="610.44" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="624.89" y1="566" x2="624.89" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="639.33" y1="566" x2="639.33" y2="571" stroke="#383835" stroke-width="1"/>
-<line x1="653.78" y1="566" x2="653.78" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="668.22" y1="566" x2="668.22" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="682.67" y1="566" x2="682.67" y2="571" stroke="#383835" stroke-width="1"/>
-<line x1="697.11" y1="566" x2="697.11" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="711.56" y1="566" x2="711.56" y2="569" stroke="#383835" stroke-width="1"/>
-<line x1="726" y1="566" x2="726" y2="571" stroke="#383835" stroke-width="1"/>
-<text x="336" y="585" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻²¹</text>
-<text x="379.33" y="585" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻¹⁸</text>
-<text x="379.33" y="599" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">as</text>
-<text x="422.67" y="585" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻¹⁵</text>
-<text x="422.67" y="599" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">fs</text>
-<text x="466" y="585" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻¹²</text>
-<text x="466" y="599" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">ps</text>
-<text x="509.33" y="585" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻⁹</text>
-<text x="509.33" y="599" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">ns</text>
-<text x="552.67" y="585" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻⁶</text>
-<text x="552.67" y="599" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">µs</text>
-<text x="596" y="585" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻³</text>
-<text x="596" y="599" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">ms</text>
-<text x="639.33" y="585" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">1</text>
-<text x="639.33" y="599" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">s</text>
-<text x="682.67" y="585" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10³</text>
-<text x="682.67" y="599" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">17 min</text>
-<text x="726" y="585" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁶</text>
-<text x="726" y="599" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">12 days</text>
-<text x="531" y="619" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">time in seconds (logarithmic scale)</text>
+<line x1="540.68" y1="266.5" x2="575.49" y2="266.5" stroke="#d95926" stroke-width="2" stroke-linecap="round"><title>Boron nitride electron spin: coherence: 148 ns to 38 µs (measured)</title></line>
+<circle cx="540.68" cy="266.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Boron nitride electron spin: coherence: 148 ns to 38 µs (measured)</title></circle>
+<circle cx="575.49" cy="266.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Boron nitride electron spin: coherence: 148 ns to 38 µs (measured)</title></circle>
+<text x="585.49" y="270.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">148 ns to 38 µs</text>
+<circle cx="596" cy="287.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Diamond nuclear spins: entanglement: milliseconds (measured)</title></circle>
+<text x="606" y="291.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">milliseconds</text>
+<line x1="591.65" y1="308.5" x2="619.14" y2="308.5" stroke="#d95926" stroke-width="2" stroke-linecap="round"><title>Two cesium vapor cells, room temperature: 0.5 ms to 0.04 s (measured)</title></line>
+<circle cx="591.65" cy="308.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Two cesium vapor cells, room temperature: 0.5 ms to 0.04 s (measured)</title></circle>
+<circle cx="619.14" cy="308.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Two cesium vapor cells, room temperature: 0.5 ms to 0.04 s (measured)</title></circle>
+<text x="581.65" y="312.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">0.5 ms to 0.04 s</text>
+<line x1="623.49" y1="329.5" x2="641.13" y2="329.5" stroke="#d95926" stroke-width="2" stroke-linecap="round"><title>Brain water protons, 3 T: spin relaxation: 0.08 to 1.3 s (measured)</title></line>
+<circle cx="623.49" cy="329.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Brain water protons, 3 T: spin relaxation: 0.08 to 1.3 s (measured)</title></circle>
+<circle cx="641.13" cy="329.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Brain water protons, 3 T: spin relaxation: 0.08 to 1.3 s (measured)</title></circle>
+<text x="613.49" y="333.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">0.08 to 1.3 s</text>
+<line x1="640.1" y1="350.5" x2="651.35" y2="350.5" stroke="#d95926" stroke-width="2" stroke-linecap="round"><title>Brain ³¹P metabolites, 7 T: spin relaxation: 1.1 to 6.8 s (measured)</title></line>
+<circle cx="640.1" cy="350.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Brain ³¹P metabolites, 7 T: spin relaxation: 1.1 to 6.8 s (measured)</title></circle>
+<circle cx="651.35" cy="350.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Brain ³¹P metabolites, 7 T: spin relaxation: 1.1 to 6.8 s (measured)</title></circle>
+<text x="630.1" y="354.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">1.1 to 6.8 s</text>
+<circle cx="691.74" cy="371.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Nuclear singlet: spin order, not entanglement: 71 min (measured)</title></circle>
+<text x="681.74" y="375.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">71 min</text>
+<line x1="679.46" y1="392.5" x2="700.8" y2="392.5" stroke="#d95926" stroke-width="2" stroke-linecap="round"><title>Parahydrogen in solution, 300 K: 10 to 300 min (measured)</title></line>
+<circle cx="679.46" cy="392.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Parahydrogen in solution, 300 K: 10 to 300 min (measured)</title></circle>
+<circle cx="700.8" cy="392.5" r="4" fill="#d95926" stroke="#1a1a19" stroke-width="2"><title>Parahydrogen in solution, 300 K: 10 to 300 min (measured)</title></circle>
+<text x="669.46" y="396.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">10 to 300 min</text>
+<line x1="336" y1="429" x2="336" y2="492" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="379.33" y1="429" x2="379.33" y2="492" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="422.67" y1="429" x2="422.67" y2="492" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="466" y1="429" x2="466" y2="492" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="509.33" y1="429" x2="509.33" y2="492" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="552.67" y1="429" x2="552.67" y2="492" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="596" y1="429" x2="596" y2="492" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="639.33" y1="429" x2="639.33" y2="492" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="682.67" y1="429" x2="682.67" y2="492" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="726" y1="429" x2="726" y2="492" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="616.19" y1="439.5" x2="634.99" y2="439.5" stroke="#199e70" stroke-width="2" stroke-linecap="round"><title>Orch OR conscious event (collapse time): 25 to 500 ms (proposed)</title></line>
+<circle cx="616.19" cy="439.5" r="4" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Orch OR conscious event (collapse time): 25 to 500 ms (proposed)</title></circle>
+<circle cx="634.99" cy="439.5" r="4" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Orch OR conscious event (collapse time): 25 to 500 ms (proposed)</title></circle>
+<text x="644.99" y="443.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">25 to 500 ms</text>
+<circle cx="711.56" cy="460.5" r="4" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Posner ³¹P spins (Fisher's estimate): 10⁵ s, about a day (proposed)</title></circle>
+<text x="701.56" y="464.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">10⁵ s, about a day</text>
+<circle cx="687.67" cy="481.5" r="4" fill="#199e70" stroke="#1a1a19" stroke-width="2"><title>Posner entanglement: calculated upper bound: 37 min (calculated)</title></circle>
+<text x="677.67" y="485.5" font-size="11" fill="#c3c2b7" text-anchor="end" font-weight="400">37 min</text>
+<line x1="336" y1="518" x2="336" y2="602" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="379.33" y1="518" x2="379.33" y2="602" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="422.67" y1="518" x2="422.67" y2="602" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="466" y1="518" x2="466" y2="602" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="509.33" y1="518" x2="509.33" y2="602" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="552.67" y1="518" x2="552.67" y2="602" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="596" y1="518" x2="596" y2="602" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="639.33" y1="518" x2="639.33" y2="602" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="682.67" y1="518" x2="682.67" y2="602" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="726" y1="518" x2="726" y2="602" stroke="#2c2c2a" stroke-width="1"/>
+<line x1="581.56" y1="528.5" x2="596" y2="528.5" stroke="#c98500" stroke-width="2" stroke-linecap="round"><title>Neuron firing: 0.1 to 1 ms (as given by Tegmark)</title></line>
+<circle cx="581.56" cy="528.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Neuron firing: 0.1 to 1 ms (as given by Tegmark)</title></circle>
+<circle cx="596" cy="528.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Neuron firing: 0.1 to 1 ms (as given by Tegmark)</title></circle>
+<text x="606" y="532.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">0.1 to 1 ms</text>
+<line x1="614.79" y1="549.5" x2="620.54" y2="549.5" stroke="#c98500" stroke-width="2" stroke-linecap="round"><title>Telling which of two stimuli came first: 20 to 50 ms (measured)</title></line>
+<circle cx="614.79" cy="549.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Telling which of two stimuli came first: 20 to 50 ms (measured)</title></circle>
+<circle cx="620.54" cy="549.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Telling which of two stimuli came first: 20 to 50 ms (measured)</title></circle>
+<text x="630.54" y="553.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">20 to 50 ms</text>
+<line x1="621.68" y1="570.5" x2="634.99" y2="570.5" stroke="#c98500" stroke-width="2" stroke-linecap="round"><title>Time for a stimulus to reach experience: 60 to 500 ms (measured)</title></line>
+<circle cx="621.68" cy="570.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Time for a stimulus to reach experience: 60 to 500 ms (measured)</title></circle>
+<circle cx="634.99" cy="570.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Time for a stimulus to reach experience: 60 to 500 ms (measured)</title></circle>
+<text x="644.99" y="574.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">60 to 500 ms</text>
+<line x1="631.78" y1="591.5" x2="646.23" y2="591.5" stroke="#c98500" stroke-width="2" stroke-linecap="round"><title>Specious present (estimates): 0.3 to 3 s (proposed)</title></line>
+<circle cx="631.78" cy="591.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Specious present (estimates): 0.3 to 3 s (proposed)</title></circle>
+<circle cx="646.23" cy="591.5" r="4" fill="#c98500" stroke="#1a1a19" stroke-width="2"><title>Specious present (estimates): 0.3 to 3 s (proposed)</title></circle>
+<text x="656.23" y="595.5" font-size="11" fill="#c3c2b7" text-anchor="start" font-weight="400">0.3 to 3 s</text>
+<line x1="336" y1="608" x2="726" y2="608" stroke="#383835" stroke-width="1"/>
+<line x1="336" y1="608" x2="336" y2="613" stroke="#383835" stroke-width="1"/>
+<line x1="350.44" y1="608" x2="350.44" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="364.89" y1="608" x2="364.89" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="379.33" y1="608" x2="379.33" y2="613" stroke="#383835" stroke-width="1"/>
+<line x1="393.78" y1="608" x2="393.78" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="408.22" y1="608" x2="408.22" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="422.67" y1="608" x2="422.67" y2="613" stroke="#383835" stroke-width="1"/>
+<line x1="437.11" y1="608" x2="437.11" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="451.56" y1="608" x2="451.56" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="466" y1="608" x2="466" y2="613" stroke="#383835" stroke-width="1"/>
+<line x1="480.44" y1="608" x2="480.44" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="494.89" y1="608" x2="494.89" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="509.33" y1="608" x2="509.33" y2="613" stroke="#383835" stroke-width="1"/>
+<line x1="523.78" y1="608" x2="523.78" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="538.22" y1="608" x2="538.22" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="552.67" y1="608" x2="552.67" y2="613" stroke="#383835" stroke-width="1"/>
+<line x1="567.11" y1="608" x2="567.11" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="581.56" y1="608" x2="581.56" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="596" y1="608" x2="596" y2="613" stroke="#383835" stroke-width="1"/>
+<line x1="610.44" y1="608" x2="610.44" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="624.89" y1="608" x2="624.89" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="639.33" y1="608" x2="639.33" y2="613" stroke="#383835" stroke-width="1"/>
+<line x1="653.78" y1="608" x2="653.78" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="668.22" y1="608" x2="668.22" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="682.67" y1="608" x2="682.67" y2="613" stroke="#383835" stroke-width="1"/>
+<line x1="697.11" y1="608" x2="697.11" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="711.56" y1="608" x2="711.56" y2="611" stroke="#383835" stroke-width="1"/>
+<line x1="726" y1="608" x2="726" y2="613" stroke="#383835" stroke-width="1"/>
+<text x="336" y="627" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻²¹</text>
+<text x="379.33" y="627" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻¹⁸</text>
+<text x="379.33" y="641" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">as</text>
+<text x="422.67" y="627" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻¹⁵</text>
+<text x="422.67" y="641" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">fs</text>
+<text x="466" y="627" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻¹²</text>
+<text x="466" y="641" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">ps</text>
+<text x="509.33" y="627" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻⁹</text>
+<text x="509.33" y="641" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">ns</text>
+<text x="552.67" y="627" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻⁶</text>
+<text x="552.67" y="641" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">µs</text>
+<text x="596" y="627" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁻³</text>
+<text x="596" y="641" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">ms</text>
+<text x="639.33" y="627" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">1</text>
+<text x="639.33" y="641" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">s</text>
+<text x="682.67" y="627" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10³</text>
+<text x="682.67" y="641" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">17 min</text>
+<text x="726" y="627" font-size="11" fill="#898781" text-anchor="middle" font-weight="400" font-variant-numeric="tabular-nums">10⁶</text>
+<text x="726" y="641" font-size="10.5" fill="#898781" text-anchor="middle" font-weight="400">12 days</text>
+<text x="531" y="661" font-size="11" fill="#898781" text-anchor="middle" font-weight="400">time in seconds (logarithmic scale)</text>
 </svg>

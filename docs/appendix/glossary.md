@@ -65,6 +65,10 @@ The problem facing [cosmopsychism](#cosmopsychism): if there is one cosmic subje
 
 An ordered pattern that is kept in being by a steady flow of energy through it, which it degrades: convection cells in a heated pan, chemical oscillations, living cells. Such structures arise through instabilities that need [nonlinearity](#nonlinearity) and a drive away from equilibrium; in the strictly linear regime close to equilibrium (sense L4 of [linear](#linear)) steady states are automatically stable, so those instabilities cannot occur. See [Self-organization to realization](../beyond/self-organization.md).
 
+### Dynamical decoupling
+
+A way of protecting a spin's [coherence](#coherence) with control instead of isolation: a train of precisely timed pulses, each of which reverses the phase errors built up since the last, so that slowly varying noise cancels. In one room-temperature crystal an electron spin's coherence went from 148 ns with a single such pulse to 38 µs with 1,024. See [Decoherence and ephemerality](../physics/ephemerality.md).
+
 ### Entangled ensemble
 
 A system of many particles that is entangled either in collective variables, such as the total spin of each of two clouds of atoms, or among its individual members. The largest laboratory examples are entangled in collective, Gaussian, spin-squeezed or single-excitation states, usually only conditionally on a measurement record or a detected photon, and none is a "Schrödinger cat" state of the whole ensemble. See [Entanglement and entangled ensembles](../physics/entanglement.md).
@@ -201,6 +205,10 @@ The view that the whole cosmos is the one fundamental object and that its parts 
 ### Product state
 
 A joint state in which each part has its own state and the whole is just the list of them, with no correlation of any kind between the parts. Parts that never [interact](#interaction) and start in a product state stay in one. See [Entanglement and entangled ensembles](../physics/entanglement.md).
+
+### Pseudo-pure state
+
+A state that is mostly random with an excess of one pure state: a weight ε of the pure state mixed with a weight 1 − ε of complete randomness. Magnetic resonance sees only the excess, which can therefore be steered and measured as if it were the whole state. Whether the whole state is [entangled](#entanglement) depends on ε: for two spins and a Bell state it must exceed one third. See [Entanglement and entangled ensembles](../physics/entanglement.md).
 
 ### Radical pair
 

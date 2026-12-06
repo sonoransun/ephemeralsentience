@@ -641,6 +641,16 @@ TIMESCALES = [
     # xu2021 (C05): radical-pair lifetime of about 100 ns in purified robin cryptochrome 4 (in vitro, mT fields);
     # the authors estimate about 1 us would be needed at Earth strength. A pair lifetime, not a coherence time.
     (1, "Cryptochrome radical-pair lifetime, in vitro", 100e-9, 100e-9, "100 ns", "measured"),
+    # gao2026 (C30, checked once): one electron spin at a carbon-related defect in hexagonal boron nitride at room
+    # temperature. Hahn echo 148 +- 8 ns; 38 us under 1,024 refocusing pulses (abstract, Supplementary Information and
+    # the header of the Fig. 1k source data; one caption and the Fig. 1l table give 35 +- 10 us). A coherence time of
+    # one spin under control pulses, not a lifetime of the Bell states the same experiment prepares.
+    (1, "Boron nitride electron spin: coherence", 148e-9, 38e-6, "148 ns to 38 µs", "measured"),
+    # neumann2008 (C30, checked once): entangled states of 13C nuclear spins at one nitrogen-vacancy defect in diamond;
+    # "Quantum correlations ... persist on a millisecond time scale even at room temperature" (published abstract).
+    # No number is given, so the mark sits at 1 ms and the value reads "milliseconds". lovett2009 disputes three of
+    # the six states reported.
+    (1, "Diamond nuclear spins: entanglement", 1e-3, 1e-3, "milliseconds", "measured"),
     # julsgaard2001 (C03) 0.5 ms; krauter2011 (C03) 0.04 s held by engineered dissipation ("event-ready": no photon
     # detection needed to generate it, but verified by a later probe measurement)
     (1, "Two cesium vapor cells, room temperature", 0.5e-3, 0.04, "0.5 ms to 0.04 s", "measured"),

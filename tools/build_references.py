@@ -33,8 +33,11 @@ USABLE = {"VERIFIED", "CORRECTED"}
 MERGE = {"kerskenscritiques": "warren2023", "gomezemilsson2023": "gomez2023",
          "atmanspacher2020": "atmanspacher2024", "lopezperez2022": "kerskensfollowups",
          "arias2026": "ariascarrion2026"}
-# The one research dossier that was not independently audited.
-UNAUDITED = {"C25"}
+# Research dossiers that were not independently audited, each with the words the reference list uses for its sources.
+UNAUDITED = {
+    "C25": "on the molecular mechanisms of anesthetics",
+    "C30": "on entangled spins at defects in solids, added on 6 December 2026",
+}
 # Notes appended to particular entries.
 NOTES = {
     "kerskensfollowups": "Published online 21 October 2022; issue dated February 2023.",
@@ -348,7 +351,7 @@ def command_index():
     GENERATED.mkdir(parents=True, exist_ok=True)
     by_key, conflicts = load_all()
     lines = ["# Reference keys available to cite", "",
-             "Generated from the audited dossiers. Cite only keys whose status is VERIFIED or CORRECTED.",
+             "Generated from the dossiers. Cite only keys whose status is VERIFIED or CORRECTED.",
              "Columns: key, short citation, cluster (dossier file), status, title.", ""]
     for cluster in sorted({e["cluster"] for e in by_key.values()}):
         lines.append("## %s" % cluster)
@@ -388,10 +391,17 @@ def command_build(include_all):
                 by[primary].setdefault("_aliases", []).append(alias)
             by.pop(alias, None)
     chosen = sorted(by.values(), key=sort_key)
-    once = sum(1 for e in chosen if set([e["cluster"]] + list(e.get("also_in", []))) <= UNAUDITED)
+    once_by = {}
+    for e in chosen:
+        clusters = set([e["cluster"]] + list(e.get("also_in", [])))
+        if clusters <= set(UNAUDITED):
+            once_by[min(clusters)] = once_by.get(min(clusters), 0) + 1
+    once = sum(once_by.values())
     if once:
-        second = ("All but %d were then checked a second time, independently; the %d exceptions are sources on the molecular "
-                  "mechanisms of anesthetics, for which the second check was not carried out. " % (once, once))
+        groups = ["%d %s %s" % (n, "source" if n == 1 else "sources", UNAUDITED[c]) for c, n in sorted(once_by.items())]
+        listed = groups[0] if len(groups) == 1 else ", ".join(groups[:-1]) + ", and " + groups[-1]
+        second = ("All but %d were then checked a second time, independently. The %d exceptions were checked once: %s. "
+                  % (once, once, listed))
     else:
         second = "Each was then checked a second time, independently. "
     out = ["---", "title: References", "parent: Appendix", "nav_order: 6",
