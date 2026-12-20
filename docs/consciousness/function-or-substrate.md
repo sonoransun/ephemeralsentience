@@ -8,9 +8,14 @@ description: "Whether consciousness depends on what a system does or on what it 
 # Function or substrate
 {: .no_toc }
 
+> **In plain words**
+>
+> Whatever a quantum computer of the standard kind computes, an ordinary computer can compute too, though perhaps far more slowly. Within standard quantum mechanics, then, consciousness can need entanglement, this site argues, only if the material matters, if simulations on ordinary computers count as different computations, or if speed matters. On this site's reading, none of this counts against the entanglement view as such, but speed aside, behavior cannot settle it: only evidence from inside a system could support it.
+{: .plain }
+
 The dispute between classical organization and entanglement looks like one about physics. Mostly it is about whether consciousness depends on what a system does or on what it is made of. This page shows that requiring entanglement is either a claim of the second kind or a stricter functionalism, about how finely computations are told apart or how fast they run, sets out what each commits its holders to, and asks what evidence could decide the matter when behavior cannot.
 
-> [The unity argument](unity-argument.md) left two rival accounts of one unity, classical and quantum. Choosing between them largely comes down to one question, taken up here: does experience depend on what a system does, or on what it is made of?
+> [The unity argument for entanglement](unity-argument.md) left two rival accounts of one unity, both disputed: integrated information theory's, in classical causal structure, and the quantum one, in entanglement. Both tie unity to a system's physical make-up, so the choice between them lies inside a wider question, taken up here: does experience depend on what a system does, or on what it is made of?
 {: .thread }
 
 ## In brief
@@ -43,6 +48,9 @@ The substrate side holds that a simulation of a thing is not the thing. No one s
 The functionalist reply follows from the definition: if consciousness is running the right algorithm, a faithful simulation runs it, as a calculator simulating addition actually adds. The analogies restate the disagreement: is experience like wetness or like addition?
 
 ## The triviality problem
+
+**Technical detail, in short:** The view that the right computation is enough must say which physical systems run which computations, and on this site's reading every good answer brings physical structure back in.
+{: .es-gist }
 
 Functionalism must say which physical systems implement which computations, and every good answer brings physical structure back in.
 
@@ -170,12 +178,12 @@ So the quantum theories cannot be supported by behavior or by what quantum compu
 ### Where this continues
 {: .no_toc }
 
+- Next, a famous statement of the view that the right organization is enough for a self, built on self-reference: [Strange loops: Gödel, Escher, Bach](strange-loops.md).
 - The interventions that change what a system is made of while holding what it does as fixed as possible: [Experiments that could decide](../evidence/experiments.md).
 - What each answer implies for digital and quantum computers: [Implications for machines, transient observers and ethics](../synthesis/implications.md).
 - What this inquiry could not settle, function against substrate included: [Open questions](../synthesis/open-questions.md).
 - More to run: [Experiments with the toy models](../explore/lab.md).
-- A famous statement of the view that organization is what matters, built on self-reference: [Strange loops: Gödel, Escher, Bach](strange-loops.md).
 
 ---
 
-Previous: [The unity argument for entanglement](unity-argument.md) · Next: [Strange loops: Gödel, Escher, Bach](strange-loops.md)
+Previous: [The unity argument for entanglement](unity-argument.md) · Next: [Strange loops: Gödel, Escher, Bach](strange-loops.md) · Main line, stop 8 of 13. Next stop: [Beyond mechanism](../beyond/index.md)

@@ -8,9 +8,17 @@ description: "What Gary Zukav's 1979 account of the new physics claimed about ob
 # The dancing Wu Li masters
 {: .no_toc }
 
+> **Not independently reviewed.** This page was added on 6 December 2026, after the rest of the site had been reviewed. Its new sources were checked once, the book it presents was read only in short fragments, and no second reader has checked the page against the research record. [Status and future evaluation](../appendix/status.md#five-pages-added-on-6-december-2026) says what was read and what to check first.
+{: .note }
+
+> **In plain words**
+>
+> Was the book The Dancing Wu Li Masters right to see one connected, organic pattern in physics? Experiments confirm that entangled pairs are correlated beyond any account in which each particle carries its own instructions and nothing passes between them. On this site's reading, the book reported this correctly, but its larger conclusions are neither confirmed nor all refuted. Theorems closed its hope of faster-than-light messages: within standard quantum mechanics those correlations cannot carry information. How matter organizes itself, this site argues, is answered so far by energy flows and effects that do more than add up, not entanglement.
+{: .plain }
+
 In 1979 Gary Zukav, a writer who told his readers that he was not a physicist, published *The Dancing Wu Li Masters*, an overview of quantum mechanics and relativity with no mathematics in it. It won a National Book Award, has been reissued for decades, and gave many readers their first picture of the "new physics": a world of patterns rather than things, in which the observer takes part and distant events are connected. This page sets out what the book claimed, where the claims came from, and how each stands now. The experimental fact at its center was reported correctly and has been confirmed many times since. The conclusions drawn from that fact went further than the fact does.
 
-> [What the Sun supplies](sun.md) found that the order around us is paid for with free energy, and that sunlight brings no usable entanglement. A famous book of 1979 saw in the new physics one connected pattern. This page asks what has held up.
+> [What the Sun supplies](sun.md) found that the order around us is paid for with free energy, and that sunlight brings no usable entanglement. The next page tests a wider claim: that everything is one entangled whole. Many readers met that claim through this book, so this page asks what in the book has held up. A reader who wants the test rather than the book may go straight on to [Entanglement from the beginning](cosmic-entanglement.md).
 {: .thread }
 
 ## In brief
@@ -68,7 +76,7 @@ Most of the book is an exposition of standard physics. Its message is carried by
 **Physics and the mind, West and East.** The book holds that in physics nature is studying itself: "Physics has become a branch of psychology, or perhaps the other way round." Physicists, it says, "are dancing with Kali, the Divine Mother of Hindu mythology", and near its close: "Do not be surprised if physics curricula of the twenty-first century include classes in meditation." Its last chapter turns to David Bohm's "implicate order".
 
 ![A table of five claims from The Dancing Wu Li Masters, each with a mark for how it stands now. Nonlocal correlation, that entangled pairs are correlated in a way no local account explains: confirmed by experiment, with a first test in 1972, loophole-free tests in 2015 and a Nobel Prize in 2022. Faster-than-light influence: closed by theorem, since no signal can be sent this way, and an attempt to build a signaling device led to the no-cloning theorem in 1982. The participating observer: the measurement problem is open, but no mind is required, because the surroundings record and select whether or not anyone looks. One organic pattern: true of the whole at most, since if the universe's state is typical almost no two things are entangled with each other. Eastern parallels: an analogy that critics dispute and that has not been turned into a test. The last three are marked open, or not for physics to decide.](../assets/figures/wu-li-claims.svg)
-*The five claims and where each stands, as the sections below argue. The sorting is this site's (**Project inference**).*
+*The five claims and where each stands, as the sections below argue, in the order they take them up; the list above starts with the observer. The figure's "Nonlocal correlation" is the list's "Bell's theorem", and its "Eastern parallels" the list's "Physics and the mind, West and East". The sorting is this site's (**Project inference**).*
 
 ## What it got right: the correlations are real
 
@@ -187,4 +195,4 @@ Whether everything is one entangled whole, and what would follow for minds if it
 
 ---
 
-Previous: [What the Sun supplies](sun.md) · Next: [Entanglement from the beginning](cosmic-entanglement.md)
+Previous: [What the Sun supplies](sun.md) · Next: [Entanglement from the beginning](cosmic-entanglement.md) · Main line resumes at: [The brain under anesthesia](../evidence/anesthesia-brain.md)

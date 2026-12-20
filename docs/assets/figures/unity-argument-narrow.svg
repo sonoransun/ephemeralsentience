@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 1169" width="380" height="1169" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<style>svg{--c0:#1a1a19;--c1:#313130;--c2:#f0efec;--c3:#c3c2b7;--c4:#199e70;--c5:#3987e5;--c6:#d95926;--c7:#232321;--c8:#8f8d86;--c9:#ffffff;--c10:#383835}@media (prefers-color-scheme:light){svg{--c0:#fcfcfb;--c1:#e4e3dd;--c2:#0b0b0b;--c3:#52514e;--c4:#199e70;--c5:#2a78d6;--c6:#eb6834;--c7:#f3f2ee;--c8:#6f6d68;--c9:#ffffff;--c10:#c3c2b7}}#es-light:target~*{--c0:#fcfcfb;--c1:#e4e3dd;--c2:#0b0b0b;--c3:#52514e;--c4:#199e70;--c5:#2a78d6;--c6:#eb6834;--c7:#f3f2ee;--c8:#6f6d68;--c9:#ffffff;--c10:#c3c2b7}#es-dark:target~*{--c0:#1a1a19;--c1:#313130;--c2:#f0efec;--c3:#c3c2b7;--c4:#199e70;--c5:#3987e5;--c6:#d95926;--c7:#232321;--c8:#8f8d86;--c9:#ffffff;--c10:#383835}</style>
+<g id="es-dark"/><g id="es-light"/>
+<title id="fig-title">The unity argument, premise by premise</title>
+<desc id="fig-desc">Four premises that together lead to a conclusion, each premise marked with its status and with the sections of the page that test it. Premise 1: Experience is unified: at a given time, a subject's experiences form one experience. Status: Supported (though disorders of unity are open). Tested under: The unity of experience. Premise 2: A unified experience needs a physical basis that is one thing in its own right, not a collection whose unity exists only in a description of it. Status: Contested. Tested under: Unity of content need not be unity of vehicle. Premise 3: Classical systems are aggregates: the complete state of a classical system is the list of the states of its parts, and a system whose state is such a list is a collection, not one thing in its own right. Status: Established and Contested (in its first half, for classical particle states; in its second half). Tested under: Classical systems need not be mere aggregates; Integrated information theory, a classical rival. Premise 4: Entangled systems are not aggregates: the state of the whole is not a list of its parts' states, or a mixture of such lists. Status: Established and Contested (as mathematics; as metaphysics). Tested under: Holism depends on the interpretation; Entanglement depends on the division into parts. Conclusion: So only entangled systems can be the physical basis of a unified experience. Tacit step: a quantum system that is not entangled is also a list of its parts' states, or a mixture of such lists. With it the argument is valid. Four problems remain even if all four premises are granted: Where one subject ends; Entanglement is everywhere; Entanglement in warm tissue is short-lived; Which kind of entanglement?.</desc>
+<rect x="0.5" y="0.5" width="379" height="1168" rx="8" fill="var(--c0)" stroke="var(--c1)"/>
+<text x="24" y="32" font-size="15" fill="var(--c2)" text-anchor="start" font-weight="600">The unity argument, premise by premise</text>
+<text x="24" y="52" font-size="12" fill="var(--c3)" text-anchor="start" font-weight="400">The strongest case that only entanglement could</text>
+<text x="24" y="68.8" font-size="12" fill="var(--c3)" text-anchor="start" font-weight="400">support consciousness, and where it can be resisted.</text>
+<circle cx="29" cy="91.6" r="4.5" fill="var(--c4)" stroke="var(--c0)" stroke-width="1.5"/>
+<text x="40" y="95.6" font-size="11.5" fill="var(--c3)" text-anchor="start" font-weight="400">Established</text>
+<circle cx="126.88" cy="91.6" r="4.5" fill="var(--c5)" stroke="var(--c0)" stroke-width="1.5"/>
+<text x="137.88" y="95.6" font-size="11.5" fill="var(--c3)" text-anchor="start" font-weight="400">Supported</text>
+<circle cx="212.78" cy="91.6" r="4.5" fill="var(--c6)" stroke="var(--c0)" stroke-width="1.5"/>
+<text x="223.78" y="95.6" font-size="11.5" fill="var(--c3)" text-anchor="start" font-weight="400">Contested</text>
+<rect x="16" y="109.6" width="348" height="119.5" rx="8" fill="var(--c7)" stroke="var(--c1)" stroke-width="1"/>
+<circle cx="40" cy="135.6" r="12" fill="var(--c8)"/><text x="40" y="140.1" font-size="12.5" fill="var(--c9)" text-anchor="middle" font-weight="700">1</text>
+<text x="62" y="134.6" font-size="12" fill="var(--c2)" text-anchor="start" font-weight="400">Experience is unified: at a given time, a</text>
+<text x="62" y="151.1" font-size="12" fill="var(--c2)" text-anchor="start" font-weight="400">subject's experiences form one experience.</text>
+<circle cx="67" cy="169.6" r="4.5" fill="var(--c5)" stroke="var(--c0)" stroke-width="1.5"/>
+<text x="77" y="173.6" font-size="11" fill="var(--c3)" text-anchor="start" font-weight="400">Supported (though disorders of unity are open)</text>
+<text x="62" y="197" font-size="10.5" fill="var(--c8)" text-anchor="start" font-weight="400">Tested on the page under</text>
+<line x1="62" y1="209" x2="69" y2="209" stroke="var(--c10)" stroke-width="1" stroke-linecap="butt"/>
+<text x="75" y="213" font-size="11.5" fill="var(--c3)" text-anchor="start" font-weight="400">The unity of experience</text>
+<rect x="16" y="239.1" width="348" height="152.5" rx="8" fill="var(--c7)" stroke="var(--c1)" stroke-width="1"/>
+<circle cx="40" cy="265.1" r="12" fill="var(--c8)"/><text x="40" y="269.6" font-size="12.5" fill="var(--c9)" text-anchor="middle" font-weight="700">2</text>
+<text x="62" y="264.1" font-size="12" fill="var(--c2)" text-anchor="start" font-weight="400">A unified experience needs a physical basis</text>
+<text x="62" y="280.6" font-size="12" fill="var(--c2)" text-anchor="start" font-weight="400">that is one thing in its own right, not a</text>
+<text x="62" y="297.1" font-size="12" fill="var(--c2)" text-anchor="start" font-weight="400">collection whose unity exists only in a</text>
+<text x="62" y="313.6" font-size="12" fill="var(--c2)" text-anchor="start" font-weight="400">description of it.</text>
+<circle cx="67" cy="332.1" r="4.5" fill="var(--c6)" stroke="var(--c0)" stroke-width="1.5"/>
+<text x="77" y="336.1" font-size="11" fill="var(--c3)" text-anchor="start" font-weight="400">Contested</text>
+<text x="62" y="359.5" font-size="10.5" fill="var(--c8)" text-anchor="start" font-weight="400">Tested on the page under</text>
+<line x1="62" y1="371.5" x2="69" y2="371.5" stroke="var(--c10)" stroke-width="1" stroke-linecap="butt"/>
+<text x="75" y="375.5" font-size="11.5" fill="var(--c3)" text-anchor="start" font-weight="400">Unity of content need not be unity of vehicle</text>
+<rect x="16" y="401.6" width="348" height="236" rx="8" fill="var(--c7)" stroke="var(--c1)" stroke-width="1"/>
+<circle cx="40" cy="427.6" r="12" fill="var(--c8)"/><text x="40" y="432.1" font-size="12.5" fill="var(--c9)" text-anchor="middle" font-weight="700">3</text>
+<text x="62" y="426.6" font-size="12" fill="var(--c2)" text-anchor="start" font-weight="400">Classical systems are aggregates: the</text>
+<text x="62" y="443.1" font-size="12" fill="var(--c2)" text-anchor="start" font-weight="400">complete state of a classical system is the</text>
+<text x="62" y="459.6" font-size="12" fill="var(--c2)" text-anchor="start" font-weight="400">list of the states of its parts, and a system</text>
+<text x="62" y="476.1" font-size="12" fill="var(--c2)" text-anchor="start" font-weight="400">whose state is such a list is a collection,</text>
+<text x="62" y="492.6" font-size="12" fill="var(--c2)" text-anchor="start" font-weight="400">not one thing in its own right.</text>
+<circle cx="67" cy="511.1" r="4.5" fill="var(--c4)" stroke="var(--c0)" stroke-width="1.5"/>
+<text x="77" y="515.1" font-size="11" fill="var(--c3)" text-anchor="start" font-weight="400">Established, in its first half, for classical</text>
+<text x="77" y="530.5" font-size="11" fill="var(--c3)" text-anchor="start" font-weight="400">particle states</text>
+<circle cx="67" cy="543.9" r="4.5" fill="var(--c6)" stroke="var(--c0)" stroke-width="1.5"/>
+<text x="77" y="547.9" font-size="11" fill="var(--c3)" text-anchor="start" font-weight="400">Contested, in its second half</text>
+<text x="62" y="571.3" font-size="10.5" fill="var(--c8)" text-anchor="start" font-weight="400">Tested on the page under</text>
+<line x1="62" y1="583.3" x2="69" y2="583.3" stroke="var(--c10)" stroke-width="1" stroke-linecap="butt"/>
+<text x="75" y="587.3" font-size="11.5" fill="var(--c3)" text-anchor="start" font-weight="400">Classical systems need not be mere aggregates</text>
+<line x1="62" y1="601.4" x2="69" y2="601.4" stroke="var(--c10)" stroke-width="1" stroke-linecap="butt"/>
+<text x="75" y="605.4" font-size="11.5" fill="var(--c3)" text-anchor="start" font-weight="400">Integrated information theory, a classical</text>
+<text x="75" y="621.5" font-size="11.5" fill="var(--c3)" text-anchor="start" font-weight="400">rival</text>
+<rect x="16" y="647.6" width="348" height="187.6" rx="8" fill="var(--c7)" stroke="var(--c1)" stroke-width="1"/>
+<circle cx="40" cy="673.6" r="12" fill="var(--c8)"/><text x="40" y="678.1" font-size="12.5" fill="var(--c9)" text-anchor="middle" font-weight="700">4</text>
+<text x="62" y="672.6" font-size="12" fill="var(--c2)" text-anchor="start" font-weight="400">Entangled systems are not aggregates: the</text>
+<text x="62" y="689.1" font-size="12" fill="var(--c2)" text-anchor="start" font-weight="400">state of the whole is not a list of its</text>
+<text x="62" y="705.6" font-size="12" fill="var(--c2)" text-anchor="start" font-weight="400">parts' states, or a mixture of such lists.</text>
+<circle cx="67" cy="724.1" r="4.5" fill="var(--c4)" stroke="var(--c0)" stroke-width="1.5"/>
+<text x="77" y="728.1" font-size="11" fill="var(--c3)" text-anchor="start" font-weight="400">Established, as mathematics</text>
+<circle cx="67" cy="741.5" r="4.5" fill="var(--c6)" stroke="var(--c0)" stroke-width="1.5"/>
+<text x="77" y="745.5" font-size="11" fill="var(--c3)" text-anchor="start" font-weight="400">Contested, as metaphysics</text>
+<text x="62" y="768.9" font-size="10.5" fill="var(--c8)" text-anchor="start" font-weight="400">Tested on the page under</text>
+<line x1="62" y1="780.9" x2="69" y2="780.9" stroke="var(--c10)" stroke-width="1" stroke-linecap="butt"/>
+<text x="75" y="784.9" font-size="11.5" fill="var(--c3)" text-anchor="start" font-weight="400">Holism depends on the interpretation</text>
+<line x1="62" y1="799" x2="69" y2="799" stroke="var(--c10)" stroke-width="1" stroke-linecap="butt"/>
+<text x="75" y="803" font-size="11.5" fill="var(--c3)" text-anchor="start" font-weight="400">Entanglement depends on the division into</text>
+<text x="75" y="819.1" font-size="11.5" fill="var(--c3)" text-anchor="start" font-weight="400">parts</text>
+<line x1="190" y1="838.2" x2="190" y2="848.2" stroke="var(--c8)" stroke-width="1.5" stroke-linecap="round"/><polygon points="190,854.2 192.88,848.2 187.12,848.2" fill="var(--c8)"/>
+<rect x="16" y="859.2" width="348" height="56" rx="8" fill="var(--c7)" stroke="var(--c10)" stroke-width="1"/>
+<circle cx="40" cy="883.2" r="12" fill="var(--c8)"/><text x="40" y="887.7" font-size="12.5" fill="var(--c9)" text-anchor="middle" font-weight="700">5</text>
+<text x="62" y="887.2" font-size="12.5" fill="var(--c2)" text-anchor="start" font-weight="600">So only entangled systems can be the</text>
+<text x="62" y="904.2" font-size="12.5" fill="var(--c2)" text-anchor="start" font-weight="600">physical basis of a unified experience.</text>
+<text x="24" y="937.2" font-size="11" fill="var(--c8)" text-anchor="start" font-weight="400">Tacit step: a quantum system that is not entangled is also</text>
+<text x="24" y="952.6" font-size="11" fill="var(--c8)" text-anchor="start" font-weight="400">a list of its parts' states, or a mixture of such lists.</text>
+<text x="24" y="968" font-size="11" fill="var(--c8)" text-anchor="start" font-weight="400">With it the argument is valid.</text>
+<text x="24" y="993.4" font-size="11.5" fill="var(--c3)" text-anchor="start" font-weight="400">Four problems remain even if all four premises are</text>
+<text x="24" y="1009.5" font-size="11.5" fill="var(--c3)" text-anchor="start" font-weight="400">granted:</text>
+<rect x="24" y="1021.6" width="155.76" height="26" rx="13" fill="var(--c7)" stroke="var(--c1)" stroke-width="1"/>
+<text x="36" y="1038.6" font-size="11.5" fill="var(--c2)" text-anchor="start" font-weight="400">Where one subject ends</text>
+<rect x="24" y="1055.6" width="179.72" height="26" rx="13" fill="var(--c7)" stroke="var(--c1)" stroke-width="1"/>
+<text x="36" y="1072.6" font-size="11.5" fill="var(--c2)" text-anchor="start" font-weight="400">Entanglement is everywhere</text>
+<rect x="24" y="1089.6" width="275.55" height="26" rx="13" fill="var(--c7)" stroke="var(--c1)" stroke-width="1"/>
+<text x="36" y="1106.6" font-size="11.5" fill="var(--c2)" text-anchor="start" font-weight="400">Entanglement in warm tissue is short-lived</text>
+<rect x="24" y="1123.6" width="185.71" height="26" rx="13" fill="var(--c7)" stroke="var(--c1)" stroke-width="1"/>
+<text x="36" y="1140.6" font-size="11.5" fill="var(--c2)" text-anchor="start" font-weight="400">Which kind of entanglement?</text>
+</svg>

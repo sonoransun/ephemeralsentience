@@ -8,9 +8,14 @@ description: "The main proposals that tie consciousness to quantum physics, whic
 # Quantum theories of mind
 {: .no_toc }
 
+> **In plain words**
+>
+> Do quantum theories of mind tie consciousness to entanglement? The best-known, Orch OR, identifies each conscious moment with the collapse of a quantum state into one definite outcome, not with entanglement, and so needs physics beyond standard quantum mechanics. As far as the evidence goes, none of them has a confirmed experimental foothold in neural tissue. This does not show that consciousness is a matter of ordinary (classical) physics. On this site's reading, the proposals that give entanglement a central role each leave that entanglement's creation, survival, scale and link to neurons in the brain to be shown.
+{: .plain }
+
 Quantum theories of mind differ widely. Some place experience in the collapse of a quantum state, some in entangled spins, some in the formation of superpositions, and one field borrows quantum mathematics with no claim about the brain. None has a confirmed experimental foothold in neural tissue.
 
-> [Strange loops](strange-loops.md) showed Gödel's theorem read as a model of how a mechanism gets a self. Penrose reads it the other way, and that reading opens this page's map of quantum proposals: which quantum ingredient each one needs, and how each has fared against the evidence so far.
+> None of the scientific theories compared in [What each theory requires](theories.md) asks for entanglement. The strongest case that consciousness needs it is [The unity argument for entanglement](unity-argument.md), and on this site's reading three of its four premises are disputed. Within standard quantum mechanics, this site argues in [Function or substrate](function-or-substrate.md), requiring entanglement is a claim about what a mind is made of, about what counts as the same computation, or about speed. This page asks who actually ties consciousness to something quantum, and which quantum ingredient each proposal needs. It starts with Penrose, whose route runs not through unity but through an argument from Gödel's theorem, an argument widely judged to fail.
 {: .thread }
 
 ## In brief
@@ -50,6 +55,9 @@ Entanglement plays two supporting parts. Among microtubules and neurons it "allo
 
 ### The theory's numbers
 
+**Technical detail, in short:** In its later version, Orch OR ties one conscious moment to 25 milliseconds, which on its own figures needs one quantum state across about 20,000 neurons, and by its rule a briefer moment needs a larger quantum state.
+{: .es-gist }
+
 The 2014 version ties one conscious moment to 25 ms, a cycle of the 40 Hz gamma rhythm, which needs about 2 × 10^10 tubulins in superposition. With about 10^9 tubulins per neuron and 0.1 percent of them taking part, that is about 20,000 neurons ([Hameroff and Penrose 2014](../appendix/references.md#hameroff2014)). The 1996 version, on other assumptions, took 500 ms and about 1,000 neurons ([Hameroff and Penrose 1996](../appendix/references.md#hameroff1996b)).
 
 > **From tubulins to neurons, and what a briefer event would take.** The 2014 figures chain together by two divisions.
@@ -57,10 +65,13 @@ The 2014 version ties one conscious moment to 25 ms, a cycle of the 40 Hz gamma 
 > - Tubulins taking part in each neuron: about 10^9 tubulins × 0.1 percent = 10^6.
 > - Neurons needed for a 25 ms event: 2 × 10^10 tubulins ÷ 10^6 in each neuron = 2 × 10^4, the 20,000 quoted above.
 >
-> Penrose's rule makes the lifetime shorter as more mass is superposed, so a briefer event needs a larger superposition. The proponents' suggestion that events of about 10^-6 s might suffice, reported under [Shared challenges](#shared-challenges), comes with about 10^14 tubulins by their own figures: 10^14 ÷ 10^6 = 10^8 neurons, against 2 × 10^4 for the 25 ms event, about 5,000 times as many. On these figures, shortening the event so that it fits inside a shorter decoherence time moves the difficulty from protection (E2) to scale (E3). That last step is **Project inference**; the numbers are the theory's and its proponents'.
+> Penrose's rule makes the lifetime shorter as more mass is superposed, so a briefer event needs a larger superposition. The proponents' suggestion that events of about 10^-6 s might suffice, reported under [Shared challenges](#shared-challenges), comes with about 10^14 tubulins by their own figures: 10^14 ÷ 10^6 = 10^8 neurons, against 2 × 10^4 for the 25 ms event, about 5,000 times as many. On these figures, shortening the event so that it fits inside a shorter decoherence time moves the difficulty from protection (E2) to scale (E3), the second and third of the six requirements listed in that section. That last step is **Project inference**; the numbers are the theory's and its proponents'.
 {: .example }
 
 ### The Gödel argument and its reception
+
+**Technical detail, in short:** Penrose's motive is an argument that human understanding is not computation. As far as the evidence goes, that argument is widely judged to fail, chiefly because it assumes people can know their own reasoning is consistent.
+{: .es-gist }
 
 Penrose's motive is understanding, not unity: "The human ability to achieve conscious understanding is argued to be a non-computational process" ([Penrose 2022](../appendix/references.md#penrose2022)). By Gödel's incompleteness theorem, any consistent formal system rich enough for arithmetic has true statements it cannot prove; Penrose argues that mathematicians can see such truths, so their understanding is not the working of any one formal system.
 
@@ -145,7 +156,7 @@ David Chalmers and Kelvin McQueen built a collapse model on integrated informati
 - **E5, specificity.** The anesthesia evidence is behavioral and mixed: one unreplicated xenon result, a negative calcium test, microtubule-drug effects in both directions.
 - **E6, individuation.** Proposals that give entanglement the job of binding do not say where one subject's entanglement ends.
 
-![A table of six requirements, each with what it demands and a mark for how far the evidence goes. E1, creation, an interaction that makes the entanglement at a known rate: met in chemistry by radical pairs, with no entangling step observed in neural tissue. E2, protection, lasting long enough to matter or being remade often enough: possible in principle only for nuclear spins prepared far from equilibrium. E3, scale, spanning enough of the system to account for unity: proposals only, since nerve impulses are classical signals and it would need quantum carriers. E4, coupling, a physical path from the entangled parts to neuronal firing: proposed for several candidates and shown for none. E5, specificity, differing between conscious and unconscious states: the leads are behavioral, unreplicated or mixed in sign. E6, individuation, something that marks which entangled system is one subject: answered only by postulate, with no evidence. E1 and E2 are marked as met elsewhere or possible in principle, the other four as proposed only, and none as shown in neural tissue. A bracket joins E2 and E4 as in tension.](../assets/figures/six-requirements.svg)
+![A table of six requirements, each with what it demands and a mark for how far the evidence goes. E1, creation, an interaction that makes the entanglement at a known rate: met in chemistry by radical pairs, with no entangling step observed in neural tissue. E2, protection, lasting long enough to matter or being remade often enough: possible in principle only for nuclear spins prepared far from equilibrium. E3, scale, spanning enough of the system to account for unity: proposals only, since nerve impulses are classical signals and it would need quantum carriers. E4, coupling, a physical path from the entangled parts to neuronal firing: proposed for several candidates and shown for none. E5, specificity, differing between conscious and unconscious states: the leads are behavioral, unreplicated or mixed in sign. E6, individuation, something that marks which entangled system is one subject: answered only by postulate, with no evidence. E1 and E2 are marked as met elsewhere or possible in principle, the other four as proposed only, and none as shown in neural tissue. A bracket joins E2 and E4 as in tension.](../assets/figures/six-requirements.svg){: .es-fig-wide }![A table of six requirements, each with what it demands and a mark for how far the evidence goes. E1, creation, an interaction that makes the entanglement at a known rate: met in chemistry by radical pairs, with no entangling step observed in neural tissue. E2, protection, lasting long enough to matter or being remade often enough: possible in principle only for nuclear spins prepared far from equilibrium. E3, scale, spanning enough of the system to account for unity: proposals only, since nerve impulses are classical signals and it would need quantum carriers. E4, coupling, a physical path from the entangled parts to neuronal firing: proposed for several candidates and shown for none. E5, specificity, differing between conscious and unconscious states: the leads are behavioral, unreplicated or mixed in sign. E6, individuation, something that marks which entangled system is one subject: answered only by postulate, with no evidence. E1 and E2 are marked as met elsewhere or possible in principle, the other four as proposed only, and none as shown in neural tissue. A bracket joins E2 and E4 as in tension.](../assets/figures/six-requirements-narrow.svg){: .es-fig-narrow }
 *The six requirements at a glance. The figure is drawn from [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md), where "Six requirements" states each one and "Assessment" gives the marks across every candidate carrier; the list above says where the proposals on this page stand on each.*
 
 ## Where this leaves the question
@@ -202,4 +213,4 @@ This does not show that consciousness is classical; it shows hypotheses with spe
 
 ---
 
-Previous: [Strange loops: Gödel, Escher, Bach](strange-loops.md) · Next: [Beyond mechanism](../beyond/index.md)
+Previous: [Strange loops: Gödel, Escher, Bach](strange-loops.md) · Next: [Beyond mechanism](../beyond/index.md) · Main line resumes at: [Beyond mechanism](../beyond/index.md)

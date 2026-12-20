@@ -15,6 +15,10 @@ This directory is the working record behind the site in `docs/`. It is kept so t
 | `plan/RESEARCH_BRIEF.md`, `plan/MODELS_SPEC.md`, `plan/SPINE_WAVE2.md` | The instructions given to the research, modeling and synthesis agents |
 | `open-items/` | The item-level lists behind the page "Status and future evaluation" on the site: what review left open, page by page; the future-evaluation agenda; the check of the last hand edits; and the computed figures. Working lists as of 30 November 2026 |
 | `sources/` | Model-written digests of the two articles the inquiry started from |
+| `review-2026-12-19/` | The critical review of 19 December 2026: 22 reports by independent readers. Eleven read every page in full, part by part; four read as a general reader, a physicist, a philosopher of mind and a clinician-scientist; one edited the narrative; one harvested the site's own plain wordings; two judged the rendered pages and the figures; three proposed designs for graduated depth. The reports are kept as written and name screenshots and working files that are not kept |
+| `open-items/review-2026-12-19.md` | Every defect those reports claimed, each checked against the files by a second reader: what was confirmed, what was fixed in the pass that followed, and what was left for the owner because it lies in the reviewed text |
+| `plan/DEPTH_BRIEF.md` | The rules the plain-words layer was written to: the "In plain words" boxes, the gists that mark technical detail, and the glossary's plain lines |
+| `plain-layer/trace.json` | For every sentence of that layer, the exact words of the page it restates and the status label that governs it. `python3 tools/depth_register.py --check-trace` confirms that it still matches the pages |
 
 ## Reading a dossier entry
 
@@ -30,6 +34,7 @@ Each claim checked against the source carries a tag: `CONFIRMED`, `CORRECTED`, `
 
 - The plan files are working documents. Where a plan file and a page disagree, the page is later.
 - `dossiers/C25.md` was not independently audited, and neither were `dossiers/C30.md` to `C35.md`.
+- The plain-words layer and the framing pages rewritten on 19 December 2026 were each checked by a second agent against the pages they restate, and by nobody outside that process. The review reports record what their readers found on that date; pages have changed since.
 - Many sources were read at abstract level only. Each entry says how it was verified.
 - The files under `plan/` and `open-items/` mention working files (`KEYS.md`, per-dossier digests, raw note files) that were scratch files and are not kept. `python3 tools/build_references.py index` and `digest` regenerate the key index and the digests under `research/_generated/`, which git ignores.
 - `python3 tools/build_references.py build` regenerates `docs/appendix/references.md` from the dossiers. `python3 tools/build_references.py index` writes a key index to `research/_generated/`, which git ignores.

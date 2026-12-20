@@ -8,6 +8,11 @@ description: "The tests, done and proposed, that could confirm or refute each fa
 # Experiments that could decide
 {: .no_toc }
 
+> **In plain words**
+>
+> The positive hints of a quantum ingredient doing work in a brain are unrepeated, disputed or mixed. On this site's reading, several experiments that could separate rival answers about consciousness are within reach of existing laboratories, but most have not been run, or have been run once. The ordinary (classical) account leads by default, this site argues, not by decisive refutation of its rivals.
+{: .plain }
+
 Arguments narrow the question; experiments must settle the rest. This page asks, for each family of answer, which experiments could confirm or refute it, which have been done, and what a decisive version would look like. No experiment has yet shown a quantum or non-physical ingredient doing work in a brain, and the most discriminating experiments have not been run.
 
 > The pages before this one found hints, not demonstrations: an isotope effect seen once, a disputed MRI signal, optics in purified protein. This page asks which experiments could separate the remaining [families of answer](../question/answers.md), and what a decisive version of each would look like.
@@ -49,10 +54,13 @@ A decisive replication would be blinded and independent, measure brain xenon lev
 > - Sort the isotopes by nuclear spin: the two without spin sit at 15% and 16%, the two with spin at 22% and 23%. Spin divides the four cleanly.
 > - Sort them by mass: the two lightest sit at 22% and 23%, the two heaviest at 15% and 16%. Mass divides them just as cleanly, because the two isotopes with spin were also the two lightest.
 >
-> Four points cannot choose between two labels that divide them in the same way. A fifth could. Xenon-128 or xenon-130 has no spin and a mass next to that of xenon-129: if it fell with the spin-free pair, mass could not be what separates the groups, and if it fell with its neighbors in mass, spin could not be. Until such an isotope is run, in the blinded and independent repeat the paragraph above describes, the four numbers fit a spin effect and a mass effect equally well (**Project inference**, restating that paragraph case by case).
+> Four points cannot choose between two labels that divide them in the same way. A fifth could. Xenon-128 or xenon-130 has no spin and a mass next to that of xenon-129: if it fell with the spin-free pair, mass could not be what separates the groups, and if it fell with its neighbors in mass, spin could not be. Until such an isotope is run, in the blinded and independent repeat the paragraph above describes, sorting the four numbers cannot say whether spin or mass separates them (**Project inference**, restating that paragraph case by case).
 {: .example }
 
 ## Witnessing entanglement in a living brain
+
+**Technical detail, in short:** As far as the evidence goes, no experiment has certified entanglement in living brain tissue. The one claim, from an MRI study, is disputed, and no independent repeat of it has been reported.
+{: .es-gist }
 
 An entanglement witness is a measurable quantity that every unentangled ([separable](../appendix/glossary.md#separable-state)) state keeps below a known bound; exceeding the bound certifies entanglement.
 
@@ -70,11 +78,17 @@ A sympathetic author calls measuring decoherence times in microtubules "a necess
 
 ## Collapse searches
 
+**Technical detail, in short:** One proposed gravity-related change to quantum theory (a collapse model) predicts faint radiation, and searches for it have ruled out the model's version with no adjustable settings. Penrose's criterion by itself predicts no radiation, so it was not tested.
+{: .es-gist }
+
 Collapse models add a small random, nonlinear term to quantum dynamics so that superpositions of large masses end by themselves. In Orch OR such a collapse is the conscious event, needing about 2 × 10¹⁰ tubulins in superposition for 25 ms ([Hameroff and Penrose 2014](../appendix/references.md#hameroff2014)). Diósi's dynamical version of gravity-related collapse predicts faint radiation from charged particles. A germanium detector under Gran Sasso led its authors to conclude: "This rules out the natural parameter-free version of the Diósi-Penrose model" ([Donadi et al. 2021](../appendix/references.md#donadi2021)). Later searches, most recently XENONnT, tightened the bound ([Aprile et al. 2026](../appendix/references.md#aprile2026)).
 
 Three Gran Sasso authors, in an unreviewed 2026 preprint, state the scope: "The proper conclusion is not that 'nothing was ruled out', but equally not that 'DP was ruled out'." Penrose's criterion by itself predicts no radiation, so it was not tested ([Curceanu et al. 2026](../appendix/references.md#curceanu2026)). Derakhshani with four Gran Sasso authors, Diósi among them, judged Orch OR on the simplest collapse dynamics "highly implausible in all the cases analyzed" ([Derakhshani et al. 2022](../appendix/references.md#derakhshani2022)); a philosopher of physics agreed that variant is refuted but replied that it "was never advocated by anyone" ([McQueen 2023](../appendix/references.md#mcqueen2023)). Testing Penrose's criterion itself needs a specified dynamics. **Project inference.** See [Quantum theories of mind](../consciousness/quantum-mind.md).
 
 ## Testing whether consciousness collapses the wave function
+
+**Technical detail, in short:** In one precise model, which its authors explore without endorsing, the structure of a conscious state resists being in a combination of alternatives (superposition). How testable it is remains disputed, and no experiment has been run.
+{: .es-gist }
 
 [Chalmers and McQueen 2022](../appendix/references.md#chalmers2022) give a precise model in which the structure of a conscious state resists superposition; they are "exploring consciousness-collapse models rather than endorsing them". The quantum Zeno effect falsifies the simplest version. Their proposed test superposes a two-unit feedback system on a quantum computer: "In principle, versions of the theory can be tested by experiments with quantum computers." A 2026 paper co-written by McQueen finds that collapse dynamics of the standard (Lindblad) kind would need "a rapid proliferation of collapse terms even for very simple systems", undercutting easy testability ([McQueen et al. 2026](../appendix/references.md#mcqueen2026)). [Yu and Nikolić 2011](../appendix/references.md#yu2011) say existing results "suggest falsification"; [de Barros and Oas 2017](../appendix/references.md#debarros2017) call such tests "fundamentally flawed". No experiment has been run.
 
@@ -102,6 +116,9 @@ Because which theory a study supports "can be predicted solely from methodologic
 
 ## Bell tests of primordial perturbations
 
+**Technical detail, in short:** Entanglement from the universe's beginning has not been observed, and one test on the sky (a Bell test) is judged impractical. A positive result, this site argues, would show a quantum origin of cosmic structure, not a consciousness force.
+{: .es-gist }
+
 Inflation should leave pairs of modes in an entangled but [Gaussian](../appendix/glossary.md#gaussian-state) [squeezed state](../appendix/glossary.md#squeezed-state) ([Martin and Vennin 2016](../appendix/references.md#martin2016)), a description some theorists dispute as depending on how the modes are chosen ([Agullo et al. 2022](../appendix/references.md#agullo2022)). The entanglement has not been observed: "current cosmological data is consistent with either possibility" ([Green and Porto 2020](../appendix/references.md#green2020)), and obstacles to a Bell test on the sky "are probably insurmountable" ([Martin and Vennin 2017](../appendix/references.md#martin2017)). The "cosmic Bell test" used quasars only to choose settings for laboratory photons ([Rauch et al. 2018](../appendix/references.md#rauch2018)). A positive result would need non-Gaussian measurements ([toy model m10](../appendix/toy-models.md#m10)) and would establish a quantum origin of structure, not a consciousness force. **Project inference.** See [Entanglement from the beginning](../beyond/cosmic-entanglement.md).
 
 ## The experiments at a glance
@@ -128,7 +145,7 @@ Inflation should leave pairs of modes in an entangled but [Gaussian](../appendix
 > - Proposed and not yet run: two rows (the collapse test on a quantum computer, a brain or organoid joined to a quantum processor).
 > - No decisive test specified, or judged impractical: two rows (Levin's own criterion, primordial Bell tests).
 >
-> Three, three, one, two and two make eleven, and no row records a replicated positive result for a quantum or non-physical ingredient. That is the sense in which the classical account "leads by default": its rivals have mostly not been tested hard, which is different from their having been tested and found wanting (**Project inference**).
+> Three, three, one, two and two make eleven, and no row records a replicated positive result for a quantum or non-physical ingredient. That is the sense in which, as this page concludes below, the classical account leads by default: its rivals have mostly not been tested hard, which is different from their having been tested and found wanting (**Project inference**).
 {: .example }
 
 ## What would change this project's assessment
@@ -166,9 +183,9 @@ The seed question asks whether kinetic, linear dynamics can do what entanglement
 ### Try it
 {: .no_toc }
 
-- Run `python3 models/m07_chsh.py` and read the first table of its report: every local model stops at 2, the entangled singlet reaches 2.828, and the same pair with its coherence removed is back at 2.
+- Run `python3 models/m07_chsh.py` and read the first table of its report: every local model stops at 2, the entangled singlet reaches 2.828, and the same pair with its coherence removed is back at 2. To read the results without running anything, see the model's write-up on [Toy models](../appendix/toy-models.md#m07).
 - In that script, give one side a single measurement direction: in `REFERENCE_SETTINGS`, change the last entry from `-PI / 4.0` to `PI / 4.0`. Predict the singlet's score before running it. It changes from −2.828 to −1.414, inside the local bound, and two self-checks fail and say why. A Bell test needs each side to choose between two different measurements; in the BIG Bell Test, people generated those choices.
-- Run `python3 models/m10_squeezed_pairs.py` and find the largest CHSH value reached with position and momentum measurements at each squeezing: 1.448, 1.910, 1.998 and, at the strongest, 2 minus 10⁻⁸. That is the obstacle to a Bell test on primordial perturbations in one table: the state is entangled, yet with these measurements it never beats the bound that every local classical model obeys.
+- Run `python3 models/m10_squeezed_pairs.py` and find the largest CHSH value reached with position and momentum measurements at each squeezing: 1.448, 1.910, 1.998 and, at the strongest, 2 minus 10⁻⁸. That is the obstacle to a Bell test on primordial perturbations in one table: the state is entangled, yet with these measurements it never beats the bound that every local classical model obeys. To read the results without running anything, see the model's write-up on [Toy models](../appendix/toy-models.md#m10).
 
 ### Questions to take further
 {: .no_toc }
@@ -197,4 +214,4 @@ The seed question asks whether kinetic, linear dynamics can do what entanglement
 
 ---
 
-Previous: [Isotopes, spins and radical pairs](isotopes-and-spins.md) · Next: [Synthesis](../synthesis/index.md)
+Previous: [Isotopes, spins and radical pairs](isotopes-and-spins.md) · Next: [Synthesis](../synthesis/index.md) · Main line, stop 11 of 13. Next stop: [Verdict](../synthesis/verdict.md)

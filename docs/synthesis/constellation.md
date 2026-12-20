@@ -8,6 +8,14 @@ description: "The hypothesis that entanglement anchors or fuels experience in a 
 # A lasting constellation of knowledge?
 {: .no_toc }
 
+> **Not independently reviewed.** This page was added on 6 December 2026, after the rest of the site had been reviewed. It examines a hypothesis put to the site by its owner. Its new sources were checked once, and no second reader has checked the page against the research record. [Status and future evaluation](../appendix/status.md#five-pages-added-on-6-december-2026) says what was read and what to check first.
+{: .note }
+
+> **In plain words**
+>
+> One proposal, so far without direct evidence, ties experience by quantum entanglement to a lasting store of knowledge, held in a still unidentified structure of the universe. Within standard quantum theory, entanglement delivers no knowledge from such a store to a brain unless an ordinary signal travels beside it. Nothing in physics rules out a tie that only anchors experience and passes nothing along, but making one would need an interaction nobody has found. On this site's reading, the proposal leaves open what kind of process can give rise to experience, moving that question from the brain to the store.
+{: .plain }
+
 This page examines a hypothesis put to this site: that quantum entanglement is the mechanism that anchors or fuels conscious experience in an ongoing, long-preserved constellation of integrated knowledge, held in a structure of the universe that has not yet been identified. It is the opposite pole from the hypothesis the site is named for, which makes entanglement brief and local. This one ties experience to something lasting and far larger than a brain. Taken apart, it makes five claims, and physics bears on each differently: it allows lasting records, it makes a tie of entanglement hard to form and harder to keep, and it forbids such a tie to deliver anything by itself.
 
 > [A thread held against chaos?](thread.md) asked whether a particular pattern of entanglement could be kept up inside a living system. This page asks the larger version: could experience be tied by entanglement to a lasting store of knowledge outside it?
@@ -46,6 +54,9 @@ Two words in the last row need care, because they call on different physics. To 
 Among this site's [four families of answer](../question/answers.md), the hypothesis belongs to two. It makes entanglement necessary, as the third family does, and it adds a structure that physics has not identified, as the fourth does. On the [types of fundamental view](../beyond/index.md) it splits the same way. Read as an anchor it adds nothing to the dynamics of matter, and so faces no measurement. Read as fuel it adds an influence on matter and must face the tests that such influences face.
 
 ## An old idea in a new medium
+
+**Technical detail, in short:** The idea is much older than quantum theory, and on this site's reading almost none of its versions uses entanglement as the tie to a brain, and none names a tested mechanism.
+{: .es-gist }
 
 The thought that a mind draws on, or is kept in, something larger and more lasting than its brain is much older than quantum theory. What the constellation hypothesis adds is the medium: entanglement.
 
@@ -91,7 +102,7 @@ A tie of entanglement between a brain and a store has to be made, kept and share
 > - If N systems are all tied to one another alike, no pair can exceed 2/N ([Koashi et al. 2000](../appendix/references.md#koashi2000)). For three, that is 0.667, the value [toy model m11](../appendix/toy-models.md#m11) finds for the W state (key `w_C_AB`). For a billion, it is 2 ÷ 10⁹ = 2 × 10⁻⁹.
 > - If one two-level part of the store is tied equally to N others and they need not be tied to each other, the squares of its ties can add up to at most 1 ([Coffman et al. 2000](../appendix/references.md#coffman2000); [Osborne and Verstraete 2006](../appendix/references.md#osborne2006)). Each tie is then at most 1 ÷ √N. For a billion that is 1 ÷ 31,623 = 3.2 × 10⁻⁵.
 >
-> The way out is for the store to give each tie a part of its own, and then each tie can be full. But a brain's part that is fully tied to the store has, by the same rule, nothing left to share with other parts of the brain, and the store's parts are no longer tied to one another by anything: their integration has to come from somewhere else. Applying the bounds to the hypothesis is **Project inference**; the bounds are the cited results.
+> The way out is for the store to give each tie a part of its own, and then each tie can be full. But a brain's part that is fully tied to the store has, by the same rule, nothing left to share with other parts of the brain, and the store's parts are no longer tied to one another by anything: their integration has to come from somewhere else. Both bounds are specific to two-level parts and to this measure of entanglement; they do not cover a store whose parts have more levels. Applying the bounds to the hypothesis is **Project inference**; the bounds are the cited results.
 {: .example }
 
 **Dividing it.** Entanglement is defined only relative to a division of the world into parts, which is "relative and observable-induced" ([Zanardi et al. 2004](../appendix/references.md#zanardi2004)); the problem of which division nature uses is unsolved ([Tegmark 2015](../appendix/references.md#tegmark2015); [It depends on how the world is divided](../physics/entanglement.md#it-depends-on-how-the-world-is-divided)). If the store is defined only as whatever a brain is entangled with, the claim comes true cheaply and emptily: every brain is entangled with its surroundings, all the time, and that entanglement is the one that makes it behave classically (**Project inference**). The hypothesis needs a store that can be identified independently of the tie.
@@ -138,6 +149,9 @@ So a store of integrated, growing knowledge would be a dynamical system in its o
 Meanwhile the knowledge that people demonstrably have is found where it was laid down. On the current account, an experience "activates a subset of cells that undergo off-line, persistent chemical and/or physical changes to become an engram", and such findings "are beginning to define an engram as the basic unit of memory" ([Josselyn and Tonegawa 2020](../appendix/references.md#josselyn2020)). In mice, switching on the particular neurons that were active when a fear was learned is "sufficient for the recall of that memory" ([Liu et al. 2012](../appendix/references.md#liu2012)). This does not show that there is no further store. It shows what a further store would have to do to be noticed: supply something that the brain's own traces do not.
 
 ## Candidates for the structure
+
+**Technical detail, in short:** No candidate from physics or the literature supplies all parts of the hypothesis, and on this site's reading the vacuum and the wider surroundings, which certainly exist, least resemble a store one could draw on.
+{: .es-gist }
 
 The hypothesis leaves the structure unnamed. These are the candidates that physics or the literature offers, with what each could and could not be.
 
@@ -211,7 +225,7 @@ What stands against it is the pattern this site has met at every scale (**Projec
 ### Questions to take further
 {: .no_toc }
 
-- If the tie is an anchor and nothing passes along it, what observation could ever distinguish a brain that has one from a brain that does not?
+- If the tie is an anchor and nothing passes along it, which of the items under [What would count as evidence](#what-would-count-as-evidence) could still distinguish a brain that has one from a brain that does not, and what would each measurement need access to?
 - The universe keeps ordinary records without effort and organized entanglement only with protection. Is there any reason, other than the wish to connect it with quantum theories of mind, for a lasting store of knowledge to be made of the second?
 - A store that integrates knowledge is a system that does something. What would it run on, and where would its waste heat go?
 - James allowed "many minds behind the scenes as well as one". Which of the two does a tie of entanglement favor, given that entanglement shared among many is thin for each?

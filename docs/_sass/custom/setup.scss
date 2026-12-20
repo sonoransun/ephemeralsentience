@@ -10,10 +10,10 @@ $mono-font-family: ui-monospace, "SFMono-Regular", "SF Mono", menlo, consolas, "
 
 // Running prose and headings (applied in custom.scss).
 $es-serif: charter, "Bitstream Charter", "Iowan Old Style", "Sitka Text", cambria, georgia, serif;
-$es-display: "Iowan Old Style", "Palatino Linotype", palatino, charter, "Bitstream Charter", "Sitka Heading",
+$es-display: "Iowan Old Style", "Sitka Heading", "Palatino Linotype", palatino, charter, "Bitstream Charter",
   cambria, georgia, serif;
 
-$content-line-height: 1.68;
+$content-line-height: 1.6;
 $border-radius: 6px;
 
 // The reading column. Paragraphs are held to a comfortable measure inside it (custom.scss);

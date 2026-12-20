@@ -1,8 +1,9 @@
-// EphemeralSentience, dark. The site's default color scheme (color_scheme in _config.yml).
+// EphemeralSentience, dark. The scheme the site's main stylesheet is compiled with (color_scheme in _config.yml).
 //
 // Surfaces are warm near-blacks so that the figures, which tools/make_figures.py draws on #1a1a19,
 // sit on the page as raised cards. Accent hues are the figures' series colors, in lighter steps where
-// they are used for text. The light counterpart is ephemeral-light.scss.
+// they are used for text. The light counterpart is ephemeral-light.scss, which readers get when their
+// device asks for light or when they choose it (see _includes/head_custom.html).
 
 $color-scheme: dark;
 
@@ -46,5 +47,6 @@ $es-violet-ink: #b9acf6;
 $es-amber: #c98500;
 $es-amber-ink: #e6b450;
 $es-tint: 0.15; // how strongly a hue tints the surface behind a label or callout
+$es-link-rule: 0.52; // how much of the link color its underline carries: 3:1 against the page
 
 @import "./vendor/accessible-pygments/github-dark";

@@ -165,4 +165,4 @@ The seed question asks whether kinetic, linear dynamics could do what entangleme
 
 ---
 
-Previous: [MRI, PET and nuclear spins](imaging.md) · Next: [Experiments that could decide](experiments.md)
+Previous: [MRI, PET and nuclear spins](imaging.md) · Next: [Experiments that could decide](experiments.md) · Main line resumes at: [Experiments that could decide](experiments.md)

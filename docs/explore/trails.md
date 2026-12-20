@@ -18,7 +18,7 @@ The site cites nearly nine hundred sources, and no one should start with the ref
 
 ## How to use a trail
 
-Read the pages first: they say what each source does and does not show, name its critics, and mark how firm each claim is. Then read the sources in the order given, which runs from the foundational to the recent and, where there is a dispute, sets the claim beside its critic. Resting the pointer on any citation shows the full reference, and the [References](../appendix/references.md) page links each one to its record. Where a source is behind a paywall, its abstract is usually free, and [Status and future evaluation](../appendix/status.md) says which sources the site itself could read only at that level.
+Read the pages first: they say what each source does and does not show, name its critics, and mark how firm each claim is. Then read the sources in the order given, which runs from the foundational to the recent and, where there is a dispute, sets the claim beside its critic. Resting the pointer on any citation, or tapping it on a touch screen, shows the full reference, and the [References](../appendix/references.md) page links each one to its record. Where a source is behind a paywall, its abstract is usually free, and [Status and future evaluation](../appendix/status.md) says which sources the site itself could read only at that level.
 
 ## From Bell to the brain
 
@@ -35,11 +35,11 @@ What entanglement is, why it is hard to keep, and whether any has been found in 
 **In the sources**
 
 - [Schrödinger 1935](../appendix/references.md#schrodinger1935): the paper that named entanglement and called it "the characteristic trait of quantum mechanics".
-- [Clauser et al. 1969](../appendix/references.md#clauser1969): the form of Bell's theorem that experiments can test.
+- [Clauser et al. 1969](../appendix/references.md#clauser1969): the form of [Bell's theorem](../appendix/glossary.md#bell-nonlocality) that experiments can test.
 - [Hensen et al. 2015](../appendix/references.md#hensen2015): one of the three loophole-free tests of 2015, with electron spins 1.3 km apart.
 - [Horodecki et al. 2009](../appendix/references.md#horodecki2009): the standard review, for everything in between.
 - [Gao et al. 2026](../appendix/references.md#gao2026) with [Braunstein et al. 1999](../appendix/references.md#braunstein1999): Bell states of two spins in a room-temperature crystal, pumped far from equilibrium by a laser, and the bound that says how far from random such a state must be before it is entangled.
-- [Tegmark 2000](../appendix/references.md#tegmark2000) with [Hagan et al. 2002](../appendix/references.md#hagan2002): the calculation that brain states decohere far too fast, and the proponents' recalculation.
+- [Tegmark 2000](../appendix/references.md#tegmark2000) with [Hagan et al. 2002](../appendix/references.md#hagan2002): the calculation that brain states [decohere](../appendix/glossary.md#decoherence) far too fast, and the proponents' recalculation.
 - [Kerskens and López Pérez 2022](../appendix/references.md#kerskens2022) with [Warren 2023](../appendix/references.md#warren2023): the MRI report read as a witness of entanglement, and the published comment that finds no evidence for that reading.
 - [Arias-Carrión et al. 2026](../appendix/references.md#ariascarrion2026): a recent review of where the experimental record stands.
 
@@ -77,11 +77,11 @@ The entanglement that linear dynamics makes, and the exact classical model that 
 
 - [Hillery et al. 1984](../appendix/references.md#hillery1984): the review of phase-space distributions, for why quantum and classical motion coincide when the energy is at most quadratic.
 - [Bell 1986](../appendix/references.md#bell1986): four pages observing that the original Einstein-Podolsky-Rosen state has a local account.
-- [Bartlett et al. 2002](../appendix/references.md#bartlett2002): Gaussian processes can be simulated efficiently, entangling ones included.
+- [Bartlett et al. 2002](../appendix/references.md#bartlett2002): [Gaussian](../appendix/glossary.md#gaussian-state) processes can be simulated efficiently, entangling ones included.
 - [Bartlett et al. 2012](../appendix/references.md#bartlett2012): the classical theory that matches Gaussian quantum mechanics prediction for prediction, and its authors' list of what it leaves out.
 - [Banaszek and Wódkiewicz 1998](../appendix/references.md#banaszek1998): the same state violating a Bell inequality under a non-Gaussian measurement.
 - [Julsgaard et al. 2001](../appendix/references.md#julsgaard2001): the founding entangled ensemble, in a Gaussian state.
-- [Martin and Vennin 2016](../appendix/references.md#martin2016) with [Green and Porto 2020](../appendix/references.md#green2020): the squeezed states left by inflation, and a proposal for how their quantum origin might still be shown.
+- [Martin and Vennin 2016](../appendix/references.md#martin2016) with [Green and Porto 2020](../appendix/references.md#green2020): the [squeezed states](../appendix/glossary.md#squeezed-state) left by inflation, and a proposal for how their quantum origin might still be shown.
 
 ## Unity and its rivals
 
@@ -97,11 +97,11 @@ The strongest argument that only entanglement could support consciousness, and t
 **In the sources**
 
 - [James 1890](../appendix/references.md#james1890): the classic text on the unity of consciousness and on the passing thought as the thinker.
-- [Albantakis et al. 2023](../appendix/references.md#albantakis2023): integrated information theory in its current form, a classical account of intrinsic unity.
-- [Albantakis et al. 2023](../appendix/references.md#albantakis2023b): the same theory applied to quantum mechanisms, with its statement that entanglement is not required for integration.
+- [Albantakis et al. 2023](../appendix/references.md#albantakis2023), in *PLOS Computational Biology*: integrated information theory in its current form, a classical account of intrinsic unity.
+- [Albantakis et al. 2023](../appendix/references.md#albantakis2023b), a second paper under the same label, in *Entropy*: the same theory applied to quantum mechanisms, with its statement that entanglement is not required for integration.
 - [Zanardi et al. 2004](../appendix/references.md#zanardi2004): entanglement depends on how a system is divided into subsystems.
-- [Chalmers 2016](../appendix/references.md#chalmers2016) and [Chalmers 2020](../appendix/references.md#chalmers2020): the combination problem, and the worry that entanglement does not stay at the scale of a person.
-- [Tegmark 2015](../appendix/references.md#tegmark2015): the factorization problem stated by a physicist, and left unsolved.
+- [Chalmers 2016](../appendix/references.md#chalmers2016) and [Chalmers 2020](../appendix/references.md#chalmers2020): the [combination problem](../appendix/glossary.md#combination-problem), and the worry that entanglement does not stay at the scale of a person.
+- [Tegmark 2015](../appendix/references.md#tegmark2015): the [factorization problem](../appendix/glossary.md#tensor-product-structure) stated by a physicist, and left unsolved.
 
 ## Collapse and consciousness
 
@@ -109,7 +109,7 @@ The proposals on which the conscious event is the collapse of a quantum state, a
 
 **On this site**
 
-1. [Quantum theories of mind](../consciousness/quantum-mind.md) for Orch OR and its relatives.
+1. [Quantum theories of mind](../consciousness/quantum-mind.md) for [Orch OR](../appendix/glossary.md#orch-or) and its relatives.
 2. [A fundamental force of consciousness?](../beyond/consciousness-as-force.md) for collapse laws tied to consciousness.
 3. [Coherence in neuronal microtubules](../evidence/microtubules.md) for the measurements offered.
 4. [Experiments that could decide](../evidence/experiments.md) for the collapse searches and what they exclude.
@@ -157,7 +157,7 @@ The views on which no physical mechanism is enough, sorted by what each adds to 
 
 - [Chalmers 1995](../appendix/references.md#chalmers1995): the hard problem, the reason anyone looks beyond mechanism.
 - [Levin 2026](../appendix/references.md#levin2026) with [Wolchover 2026](../appendix/references.md#wolchover2026): the paper and the column this inquiry began from.
-- [Kim 2005](../appendix/references.md#kim2005): the exclusion argument, behind the site's idle-wheel test.
+- [Kim 2005](../appendix/references.md#kim2005): the exclusion argument, behind the site's [idle-wheel test](../appendix/glossary.md#idle-wheel-test).
 - [Carroll 2021](../appendix/references.md#carroll2021): a physicist's case for skepticism about changes to the known rules.
 - [Chalmers 2003](../appendix/references.md#chalmers2003): a map of the positions, including those on which experience is the intrinsic nature of the physical.
 - [Wong et al. 2023](../appendix/references.md#wong2023): a proposed law of increasing functional information, which adds no force and does not single out mind.
@@ -176,7 +176,7 @@ What each theory implies for computers, and how to act when the theories disagre
 **In the sources**
 
 - [Searle 1980](../appendix/references.md#searle1980): the argument that no program by itself suffices for thinking.
-- [Butlin et al. 2023](../appendix/references.md#butlin2023): indicator properties drawn from the leading theories and applied to AI systems.
+- [Butlin et al. 2023](../appendix/references.md#butlin2023): indicator properties drawn from the leading theories and applied to AI systems, in a report posted as a preprint.
 - [Tononi and Koch 2015](../appendix/references.md#tononi2015): integrated information theory's verdict on digital computers.
 - [Seth 2025](../appendix/references.md#seth2025): the case that consciousness depends on being alive.
 - [Birch 2024](../appendix/references.md#birch2024) with [Sebo and Long 2025](../appendix/references.md#sebo2025): precaution in proportion to the chance of sentience.

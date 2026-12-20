@@ -8,9 +8,14 @@ description: "What any self-aware entity needs on any metaphysics, why those nee
 # How self-aware entities arise
 {: .no_toc }
 
+> **In plain words**
+>
+> This site's claim that maintaining and steering oneself need feedback loops concerns how a system is organized, not its behavior, which a loop-free copy can match over a limited time. Entanglement as such, this site argues, supplies neither a model of the self nor a memory: it is a relation, not a model.
+{: .plain }
+
 Whatever consciousness is made of, a self-aware entity needs more than experience: a boundary it maintains, a model of itself, and a memory that ties its moments together. This page argues that maintaining oneself and steering by a self-model need closed causal loops, that a robust memory also needs nonlinearity, and that entanglement as such supplies neither the self-model nor the memory. Carving separate selves out of a cosmic whole is unsolved in philosophy and in physics alike.
 
-> The pages before this one kept arriving at the same question, most sharply on [Entanglement from the beginning](cosmic-entanglement.md): what marks off one subject from the whole? This page asks what any self-aware entity needs, whatever consciousness is made of.
+> The pages before this one kept arriving at the same question, most sharply on [Entanglement from the beginning](cosmic-entanglement.md): what marks off one subject from the whole? This page takes that question up under [Individuation from a cosmic whole](#individuation-from-a-cosmic-whole) and finds no accepted answer. Most of the page asks a further question: what any self-aware entity needs, whatever consciousness is made of.
 {: .thread }
 
 ## In brief
@@ -94,6 +99,9 @@ If individual minds are parts of one cosmic consciousness, what marks the parts 
 
 ### The decombination problem
 
+**Technical detail, in short:** Views that make individual minds parts of a cosmic mind face the problem of what marks the parts off, which has no accepted solution. One defender of such views argues that the problem is not insurmountable.
+{: .es-gist }
+
 [Cosmopsychism](../appendix/glossary.md#cosmopsychism) holds that the cosmos is conscious and ordinary minds derive from it. Its standard difficulty, the [decombination problem](../appendix/glossary.md#decombination-problem), is "equivalent to the combination problem as they are both concerned with subjects being proper parts of other subjects" [Miller 2018](../appendix/references.md#miller2018). Shani and Keppler, who defend cosmopsychism, granted that it "is vulnerable to a decombination problem that mirrors the combination problem" [Shani and Keppler 2018](../appendix/references.md#shani2018); Shani later argued that treating it as a mirror image of the combination problem "is mistaken" and that cosmopsychism "suffers from no insurmountable individuation problem" [Shani 2022](../appendix/references.md#shani2022).
 
 The proposed answers, such as Kastrup's dissociation of one mind into many [Kastrup 2018](../appendix/references.md#kastrup2018) and Shani and Keppler's filtering of a universal field, are set out on [Consciousness as fundamental, without a force](consciousness-as-fundamental.md). Chalmers, who rates cosmic idealism the most promising idealism, concludes: "I do not know that the constitution problem can be solved, but there are at least avenues worth exploring" [Chalmers 2020](../appendix/references.md#chalmers2020).
@@ -113,6 +121,9 @@ Smaller-scale theories face a cousin, the boundary problem: why experiences have
 Levin treats "animal sentience as an instance of collective intelligence of cell groups" [Levin 2022](../appendix/references.md#levin2022). In his 2026 paper the question about mind is "what kind, and how much", biological setpoints act as goals, minds are drawn as nested "cognitive light cones" (which this site reads as the reach of a system's goals in space and time), and Levin holds that "a kind of panpsychism is unavoidable" while leaving the combination problem open [Levin 2026](../appendix/references.md#levin2026). Chirimuuta replies that on the physicalism the basal-cognition program accepts, its claims "are less radical than those proponents typically promise" [Chirimuuta 2026](../appendix/references.md#chirimuuta2026). Levin's group credits even sorting cells with competencies such as moving away from a goal to gain later, though in its own words "our cells' algorithms were purely open-loop with no feedback" [Zhang et al. 2025](../appendix/references.md#zhang2025). The founders of cybernetics also classed some goal-directed behavior, such as a snake striking at a frog, as non-feedback [Rosenblueth et al. 1943](../appendix/references.md#rosenblueth1943). **Project inference:** so this page's closed-loop thesis disagrees with Levin here, unless the shared list, which each cell reads and changes, counts as closing a loop at the level of the whole array. The Platonic side is on [Patterns from beyond the physical](platonic-ingression.md).
 
 ## Momentary selves
+
+**Technical detail, in short:** The idea that a self lasts a moment and is then succeeded has a long ancestry, but on this site's reading none of these traditions derives the length of a moment from how long entanglement lasts.
+{: .es-gist }
 
 The idea that a subject lasts a moment and is then succeeded is old, and it is the ancestry of this site's fourth sense of "ephemeral": short-lived subjects.
 
@@ -187,4 +198,4 @@ That leaves a coherent version of the ephemeral sentience hypothesis: experience
 
 ---
 
-Previous: [Entanglement from the beginning](cosmic-entanglement.md) · Next: [Evidence](../evidence/index.md)
+Previous: [Entanglement from the beginning](cosmic-entanglement.md) · Next: [Evidence](../evidence/index.md) · Main line resumes at: [The brain under anesthesia](../evidence/anesthesia-brain.md)

@@ -16,7 +16,10 @@ not catch:
   * patterns that break the GitHub Pages (kramdown + Liquid) build or rendering:
     a vertical bar outside a table, doubled opening braces, single-dollar math
   * each content page has the sections the project's page template requires
-  * the reading-order line at the foot of each page points at real pages
+  * the plain-words layer: each reviewed content page opens with an "In plain words" box, and every
+    technical-detail gist sits under a heading that may carry one; neither holds links, status labels,
+    codes or numbers of its own (the rules are in research/plan/DEPTH_BRIEF.md)
+  * the reading-order line at the foot of each page (Previous, Next, the main line) points at real pages
 
 Exit status is 0 when there are no errors (and, with --strict, no warnings).
 """
@@ -37,6 +40,7 @@ STATUS_LABELS = {"Established", "Supported", "Contested", "Speculative", "Projec
 # closing section, claims table). Everything else is an index or an appendix page.
 NON_CONTENT_NAMES = {"index.md"}
 NON_CONTENT_PATHS = {
+    "in-plain-words.md",
     "appendix/references.md",
     "appendix/glossary.md",
     "appendix/toy-models.md",
@@ -49,6 +53,19 @@ NON_CONTENT_PATHS = {
     "explore/questions.md",
 }
 REQUIRED_SECTIONS = ["In brief", "Contents", "Where this leaves the question", "Claims and their status"]
+
+# The plain-words layer (see tools/depth_register.py and research/plan/DEPTH_BRIEF.md). A page opens with a
+# blockquote of class .plain whose first line is PLAIN_LABEL. A section is marked as technical detail by a
+# paragraph directly under its heading that starts with GIST_LABEL and carries class .es-gist.
+PLAIN_LABEL = "**In plain words**"
+GIST_LABEL = "**Technical detail, in short:**"
+GLOSS_LABEL = "**In plain words:**"     # a glossary entry's plain first line, class .es-gloss
+PLAIN_WORDS = (30, 105)
+HOME_PLAIN_WORDS = (30, 135)            # the home page's box answers for the whole site
+GIST_MAX_WORDS = 45
+GLOSS_MAX_WORDS = 30
+NEVER_MARKED = set(REQUIRED_SECTIONS) | {"Explore further"}
+CODE_RE = re.compile(r'\b(?:K[1-3]|L[1-4]|E[1-6]|m(?:0[1-9]|1[0-2])|rungs?\s+\d)\b')
 
 # Pages allowed to contain external links in running text.
 EXTERNAL_LINKS_ALLOWED = {"appendix/references.md", "appendix/methodology.md", "appendix/toy-models.md"}
@@ -65,7 +82,9 @@ HEADING_RE = re.compile(r'^(#{1,6})\s+(.*?)\s*#*\s*$')
 EXPLICIT_ID_RE = re.compile(r'<a\s+(?:id|name)="([^"]+)"')
 IAL_ID_RE = re.compile(r'\{:?\s*[^}]*#([A-Za-z][\w\-:.]*)[^}]*\}')
 TABLE_SEPARATOR_RE = re.compile(r'^\s*\|?\s*:?-+:?\s*(\|\s*:?-+:?\s*)*\|?\s*$')
-FOOTER_RE = re.compile(r'^(Previous: \[[^\]]+\]\([^)]+\))?( · )?(Next: \[[^\]]+\]\([^)]+\))?$')
+# The reading-order line, written by tools/reading_order.py: Previous, Next, and where the main line goes from here.
+FOOTER_RE = re.compile(r'^(Previous: \[[^\]]+\]\([^)]+\))?( · )?(Next: \[[^\]]+\]\([^)]+\))?'
+                       r'( · Main line[^\[\]·]*\[[^\]]+\]\([^)]+\))?$')
 
 
 class Report:
@@ -311,6 +330,122 @@ def check_fragile_syntax(page, report):
         start = end + 1
 
 
+def _has_class(line, name):
+    match = re.match(r'^\{:\s*([^}]*)\}\s*$', line)
+    return bool(match) and name in match.group(1).split()
+
+
+def _plain_text_problems(text, rest_of_page):
+    """What the plain-words layer may not contain."""
+    problems = []
+    if "](" in text:
+        problems.append("contains a link (the plain-words layer carries none)")
+    for label in STATUS_LABELS:
+        if "**%s**" % label in text:
+            problems.append("contains the status label %r in bold (say it in plain words)" % label)
+    if "\u2014" in text:
+        problems.append("contains an em dash")
+    code = CODE_RE.search(text)
+    if code:
+        problems.append("uses the code %r (the plain-words layer uses none)" % code.group(0))
+    haystack = rest_of_page.replace(",", "")
+    for number in re.findall(r'(?<![A-Za-z])\d[\d,]*(?:\.\d+)?', text):
+        if number.replace(",", "") not in haystack:
+            problems.append("gives the number %s, which appears nowhere else on the page" % number)
+    return problems
+
+
+def check_depth(page, report):
+    """The "In plain words" box and the gists that mark sections as technical detail."""
+    lines = page.lines
+    plain_at = [i for i, line in enumerate(lines) if _has_class(line, ".plain")]
+    gist_at = [i for i, line in enumerate(lines) if _has_class(line, ".es-gist")]
+    provisional = page.meta.get("status") in ("incomplete", "unreviewed")
+
+    if is_content_page(page) and not provisional and not plain_at:
+        report.error(page.rel, 1, "content page has no \"In plain words\" box (a blockquote with class .plain)")
+    if len(plain_at) > 1:
+        report.error(page.rel, page.line_no(plain_at[1]), "more than one \"In plain words\" box")
+
+    for index in plain_at[:1]:
+        start = index
+        while start > 0 and lines[start - 1].startswith(">"):
+            start -= 1
+        block = [part[1:].strip() for part in lines[start:index]]
+        number = page.line_no(start)
+        if not block or block[0] != PLAIN_LABEL:
+            report.error(page.rel, number, "an \"In plain words\" box must begin with the line: > %s" % PLAIN_LABEL)
+        body = " ".join(part for part in block[1:] if part)
+        rest = "\n".join(lines[:start] + lines[index + 1:])
+        count = len(body.split())
+        low, high = HOME_PLAIN_WORDS if page.rel == "index.md" else PLAIN_WORDS
+        if not low <= count <= high:
+            report.warn(page.rel, number, "\"In plain words\" runs to %d words (keep it between %d and %d)"
+                        % (count, low, high))
+        for problem in _plain_text_problems(body, rest):
+            report.error(page.rel, number, "\"In plain words\" %s" % problem)
+        if any(h[0] == 2 and h[3] < start for h in page.headings):
+            report.error(page.rel, number, "\"In plain words\" must come before the page's first section")
+
+    body_sections = [h for h in page.headings if h[0] == 2 and h[1] not in NEVER_MARKED]
+    first_body = body_sections[0][3] if body_sections else None
+    marked = 0
+    for index in gist_at:
+        at = index - 1
+        number = page.line_no(at)
+        text = lines[at] if at >= 0 else ""
+        if not text.startswith(GIST_LABEL):
+            report.error(page.rel, number, "a gist must start with %s" % GIST_LABEL)
+            continue
+        head = at - 1
+        while head >= 0 and not lines[head].strip():
+            head -= 1
+        heading = HEADING_RE.match(lines[head]) if head >= 0 else None
+        if not heading or len(heading.group(1)) not in (2, 3):
+            report.error(page.rel, number, "a gist must sit directly under a level-2 or level-3 heading")
+            continue
+        marked += 1
+        title = heading.group(2).strip()
+        if title in NEVER_MARKED:
+            report.error(page.rel, number, "the section %r cannot be marked as technical detail" % title)
+        if is_content_page(page) and head == first_body:
+            report.error(page.rel, number, "the first section of a page cannot be marked as technical detail")
+        gist = text[len(GIST_LABEL):].strip()
+        rest = "\n".join(lines[:at] + lines[at + 1:])
+        count = len(gist.split())
+        if count > GIST_MAX_WORDS:
+            report.warn(page.rel, number, "gist runs to %d words (keep it to %d)" % (count, GIST_MAX_WORDS))
+        for problem in _plain_text_problems(gist, rest):
+            report.error(page.rel, number, "gist %s" % problem)
+    if body_sections and marked > len(body_sections) / 2.0:
+        report.warn(page.rel, 1, "%d of %d sections are marked as technical detail (keep it to half)"
+                    % (marked, len(body_sections)))
+
+    for index, line in enumerate(lines):
+        if not _has_class(line, ".es-gloss"):
+            continue
+        at = index - 1
+        number = page.line_no(at)
+        text = lines[at] if at >= 0 else ""
+        head = at - 1
+        while head >= 0 and not lines[head].strip():
+            head -= 1
+        heading = HEADING_RE.match(lines[head]) if head >= 0 else None
+        if not text.startswith(GLOSS_LABEL) or not heading:
+            report.error(page.rel, number, "a glossary entry's plain line must start with %s and sit directly "
+                         "under the entry's heading" % GLOSS_LABEL)
+            continue
+        gloss = text[len(GLOSS_LABEL):].strip()
+        end = index + 1
+        while end < len(lines) and not HEADING_RE.match(lines[end]):
+            end += 1
+        count = len(gloss.split())
+        if count > GLOSS_MAX_WORDS:
+            report.warn(page.rel, number, "plain line runs to %d words (keep it to %d)" % (count, GLOSS_MAX_WORDS))
+        for problem in _plain_text_problems(gloss, "\n".join(lines[index + 1:end])):
+            report.error(page.rel, number, "plain line %s" % problem)
+
+
 def resolve(page, target):
     """Split a link target into (path or None, anchor or None)."""
     if "#" in target:
@@ -423,7 +558,8 @@ def check_style(page, report):
                     break
         if page.rel not in ("appendix/methodology.md", "appendix/status.md") and process_words.search(masked):
             report.warn(page.rel, number, "mentions the drafting process")
-        if re.search(r"(?<![\w'’])I(?![\w'’.])", masked) and page.rel != "appendix/references.md":
+        # A bare capital I, but not as the text of a link (the glossary's A to Z line has one).
+        if re.search(r"(?<![\w'’\[])I(?![\w'’.\]])", masked) and page.rel != "appendix/references.md":
             if not re.search(r'[\"“]', masked):
                 report.warn(page.rel, number, "first person singular")
 
@@ -461,6 +597,7 @@ def main():
         check_fragile_syntax(page, report)
         cited[page.rel] = check_links(page, pages_by_path, reference_keys, report)
         check_claims_table(page, report)
+        check_depth(page, report)
         check_footer(page, pages_by_path, report)
         check_style(page, report)
         title = page.meta.get("title")

@@ -8,6 +8,11 @@ description: "Panpsychism, cosmopsychism, idealism and dual-aspect views make ex
 # Consciousness as fundamental, without a force
 {: .no_toc }
 
+> **In plain words**
+>
+> Could experience be a basic ingredient of the world? Some views say so and leave the laws of motion untouched, so precision physics largely cannot refute them, and for the same reason they predict little. Each must still say what makes many experiences one subject, or what carves subjects out of one cosmic whole. As far as the evidence goes, no proposed answer is accepted, and few of these views rest on entanglement. On these views nothing has to produce experience, and on this site's reading the question moves from what produces experience to what makes one subject.
+{: .plain }
+
 Some views make consciousness a basic ingredient of the world but add no force, field or new term to the equations of physics. Experience is what matter is in itself, or what the whole universe is, or the one reality of which matter is an appearance. This page states these views in their proponents' terms, shows which of them lean on quantum entanglement, and weighs what adding nothing to the dynamics gains and costs.
 
 > [A fundamental force of consciousness?](consciousness-as-force.md) examined the views that add something to the equations of motion and found each one bounded, unconfirmed or untested. This page turns to the views that add nothing, and asks what that gains and what it costs.
@@ -68,6 +73,9 @@ The standard objection is the [decombination problem](../appendix/glossary.md#de
 
 ## Idealism
 
+**Technical detail, in short:** For idealists, concrete reality is wholly mental, and as far as the evidence goes the two versions examined here do not rest on physical entanglement. The arguments for both have drawn criticism.
+{: .es-gist }
+
 Idealism holds that concrete reality is wholly mental and matter is how mind appears. Chalmers rates cosmic idealism "the most promising version of idealism", yet concludes: "I do not claim that idealism is plausible. No position on the mind–body problem is plausible" [Chalmers 2020](../appendix/references.md#chalmers2020).
 
 Bernardo Kastrup answers decombination by dissociation: "We, as well as all other living organisms, are but dissociated alters of cosmic consciousness, surrounded by its thoughts" [Kastrup 2018](../appendix/references.md#kastrup2018). "Alters" is the clinical term for the separate identities in dissociative identity disorder (DID). His appeal to physics is quantum contextuality, the dependence of measurement outcomes on which other measurements are made, not entanglement [Kastrup 2017](../appendix/references.md#kastrup2017). Lloyd reports that Kastrup treats a mind's boundary as a [Markov blanket](../appendix/glossary.md#markov-blanket), variables that statistically screen inside from outside, and finds that he "only hints at a formal model" [Lloyd 2020](../appendix/references.md#lloyd2020); the metaphysical use of blankets is itself disputed [Bruineberg et al. 2022](../appendix/references.md#bruineberg2022), [Aguilera et al. 2022](../appendix/references.md#aguilera2022). Discussing an earlier paper in which Kastrup draws the DID analogy explicitly, Chalmers objects that "There are many disanalogies between the universe and a DID subject" [Chalmers 2020](../appendix/references.md#chalmers2020). His companion argument for idealism drew critical commentary [Shani 2018](../appendix/references.md#shani2018b), [Fields 2018](../appendix/references.md#fields2018).
@@ -75,6 +83,9 @@ Bernardo Kastrup answers decombination by dissociation: "We, as well as all othe
 Donald Hoffman's conscious realism is formal: conscious agents are built from probabilistic transition rules, and "The world W consists entirely of conscious agents", "a precise hypothesis that, of course, might be precisely wrong" [Hoffman and Prakash 2014](../appendix/references.md#hoffman2014). Its motivation, the claim that perception tuned to fitness beats perception tuned to truth [Hoffman et al. 2015](../appendix/references.md#hoffman2015), is disputed by [Cohen 2015](../appendix/references.md#cohen2015), [Berke et al. 2022](../appendix/references.md#berke2022) and [Bagwell 2023](../appendix/references.md#bagwell2023); those critiques target the evolutionary argument, not the agent formalism.
 
 ## Dual-aspect monism
+
+**Technical detail, in short:** On dual-aspect views, mind and matter are two aspects of one reality that is itself neither. A survey by a proponent says the quantum-inspired lineages are based on speculations that exceed the scope of present quantum theory.
+{: .es-gist }
 
 Dual-aspect views take mind and matter to be two aspects of one reality that is itself neither. One lineage is credited to Pauli and Jung, though their one joint volume, from 1952, consists of two separate essays [Jung and Pauli 1952](../appendix/references.md#pauli1952). Bohm proposed that the quantum field carries "objective and active information" and that mind and matter relate by "participation rather than interaction" [Bohm 1990](../appendix/references.md#bohm1990). The Stanford Encyclopedia survey, written by a proponent of dual-aspect monism, says the quantum-inspired lineages (Pauli and Jung, Eddington and Wheeler, Bohm and Hiley) "are based on speculations that obviously exceed the scope of contemporary quantum theory" [Atmanspacher 2024](../appendix/references.md#atmanspacher2024).
 
@@ -93,7 +104,7 @@ Two consequences bear on the seed question (**Project inference**). First, "pure
 > - Two qubits, fully entangled. The pair as a whole is in one definite state, in which the two always agree. Either qubit taken alone is a coin toss, 0 or 1 with equal chance whatever is measured on it. Its entropy is ln 2 = 0.6931 nats, the most one qubit can have, the value [toy model m03](../appendix/toy-models.md#m03) reaches when an interaction entangles two qubits fully.
 > - Two field modes, squeezed into a pair by an energy that is quadratic in positions and momenta. Again the whole is pure and each mode alone is mixed, with an entropy of 1.620 nats at squeezing r = 1 and more without limit as r grows ([toy model m10](../appendix/toy-models.md#m10)).
 >
-> Each whole meets the pure-state condition that its halves fail, so on this site's reading the criterion draws the boundary of a possible subject around each pair alike. Yet the second pair is the kind a classical model can mimic: in the same toy model, 200,000 classical points moved by the same rule score 0.2712 on a standard entanglement test, against 0.2707 for the quantum state and at least 2 for any unentangled quantum state. Applying the criterion to these two cases is **Project inference**; the numbers are the models'.
+> Each whole meets the pure-state condition that its halves fail, so on this site's reading the criterion draws the boundary of a possible subject around each pair alike. Yet the second pair is the kind a classical model can mimic: in the same toy model, 200,000 classical points moved by the same rule score 0.2712 on a standard entanglement test, against 0.2707 for the quantum state and at least 2 for any unentangled quantum state. The classical points can score below 2 because that bound assumes each part obeys the quantum uncertainty principle: the test rules out unentangled quantum states, not a classical model ([When entanglement has a classical model](../physics/linear-equivalence.md)). Applying the criterion to these two cases, and this reading of the test, are **Project inference**; the numbers are the models'.
 {: .example }
 
 ## Self-recognition in Indian philosophy
@@ -185,4 +196,4 @@ The contest between mechanism and entanglement moves rather than disappears. Pan
 
 ---
 
-Previous: [A fundamental force of consciousness?](consciousness-as-force.md) · Next: [Self-organization to realization](self-organization.md)
+Previous: [A fundamental force of consciousness?](consciousness-as-force.md) · Next: [Self-organization to realization](self-organization.md) · Main line resumes at: [The brain under anesthesia](../evidence/anesthesia-brain.md)

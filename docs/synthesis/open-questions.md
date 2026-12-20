@@ -8,7 +8,15 @@ description: "What this inquiry could not settle, in order of how much an answer
 # Open questions
 {: .no_toc }
 
+> **In plain words**
+>
+> This site's verdict leaves twelve questions open, ordered by how much an answer would change it. The first is whether any part of a living brain stays entangled for a millisecond or more and acts on the firing of neurons, which no study has shown. In this site's judgment, settling it would take a certified measurement of entanglement in living tissue, repeated, that drops under anesthesia. Even that would not show that experience needs entanglement. By the same judgment, some of the others need a principle and not only a measurement, and the last needs policy more than evidence.
+{: .plain }
+
 The [verdict](verdict.md) leaves twelve questions open, listed here in order of how much an answer would change it. Under each, what would settle it is this site's own judgment (**Project inference**), drawn from the pages linked.
+
+> The [Verdict](verdict.md) has been given, and [The ephemeral sentience hypothesis](ephemeral-sentience.md), which the site is named for, has been examined and not endorsed. This page lists what the inquiry could not settle. With it the argument ends.
+{: .thread }
 
 ## Contents
 {: .no_toc .text-delta }
@@ -20,7 +28,7 @@ The [verdict](verdict.md) leaves twelve questions open, listed here in order of 
 
 | | Question | What would settle it, in brief |
 |--:|:--|:--|
-| 1 | [Is any part of a living brain entangled for a millisecond or more, and coupled to firing?](#is-any-part-of-a-living-brain-entangled-for-a-millisecond-or-more-and-coupled-to-firing) | A certified entanglement witness in living tissue, replicated, that falls under anesthesia |
+| 1 | [Is any part of a living brain entangled for a millisecond or more, and coupled to firing?](#is-any-part-of-a-living-brain-entangled-for-a-millisecond-or-more-and-coupled-to-firing) | A certified measurement of entanglement in living tissue, replicated, with a signal that drops under anesthesia |
 | 2 | [Is the nuclear-spin isotope effect on anesthesia real?](#is-the-nuclear-spin-isotope-effect-on-anesthesia-real) | A blinded replication with spin-zero isotopes matched in mass |
 | 3 | [Is wave-function collapse real, and is it tied to anything mental?](#is-wave-function-collapse-real-and-is-it-tied-to-anything-mental) | Collapse searches, or missing interference in a quantum computer running a system the theory counts as conscious |
 | 4 | [Could any evidence decide between function and substrate?](#could-any-evidence-decide-between-function-and-substrate) | A design that changes physical constitution while holding classical function fixed, in a system that can report |
@@ -123,6 +131,14 @@ The right-hand column compresses each section's "What would settle it"; the sect
 - Each question as a line of reading through the sources: [Trails through the sources](../explore/trails.md).
 - Small versions of some of these questions that can be run on a laptop: [Experiments with the toy models](../explore/lab.md).
 - Questions for a seminar or reading group, part by part: [Questions for discussion](../explore/questions.md).
+
+## Where the inquiry rests
+
+This site is very confident of what physics settles by theorem, under stated conditions. It is confident, on its own reasoning, that neither parts that never interact nor entanglement alone is enough for consciousness. It is moderately confident that nothing found so far requires a quantum mechanism. Whether a mind needs entanglement stays open. Ordinary (classical) parts joined in loops, whose effects do more than add up, lead by default, not by decisive refutation of their rivals. This site takes no position on whether such organization is enough, or on why any physical process comes with experience at all.
+
+Some findings would move this site's view toward a quantum ingredient. One is an independent, blinded repeat, with spin and mass separated, confirming a result seen once, in mice: forms of xenon with nuclear spin were weaker anesthetics. Another is a certified measurement of entanglement in living brain tissue, lasting a millisecond or more, repeated at several sites and dropping under anesthesia.
+
+The site opens with a modeled pulse of entanglement that dies and is remade. If a mind depended on entanglement kept within a warm brain, this site argues, it would come mostly in brief episodes, remade again and again: the hypothesis the site is named for, examined, not endorsed. The argument ends here. Three ways lead on: check it ("Check it yourself" on [Explore](../explore/index.md#check-it-yourself)), discuss it ([Questions for discussion](../explore/questions.md)), or go further into the sources ([Trails through the sources](../explore/trails.md)).
 
 ---
 

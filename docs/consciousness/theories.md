@@ -8,6 +8,11 @@ description: "The property each scientific theory of consciousness treats as nec
 # What each theory requires
 {: .no_toc }
 
+> **In plain words**
+>
+> As their main proponents state them, none of the scientific theories of consciousness compared here requires entanglement, though some theorists leave the question open. On this site's reasoning, the theories built on a threshold or on life rule out systems whose effects only add up. The evidence does not yet decide among the theories, and a case for entanglement must show that they leave something out.
+{: .plain }
+
 Every scientific theory of consciousness names something a system must have, and every requirement stated by these theories' main proponents is classical; some field theorists leave open whether a classical field suffices ([Poom 2026](../appendix/references.md#poom2026)). This page gives each requirement, its rung on the [ladder of regimes](../question/regimes.md), and each theory's verdict on strictly feedforward and strictly linear systems. Several theories rule out one-way wiring on their own terms; linear systems are ruled out mainly by this site's inference, except on integrated information theory, where loops of simple copying units can count.
 
 > [Physics](../physics/index.md) said what kinetic, linear and entangled systems can do. It could not say which of those abilities consciousness needs. That depends on the theory, so this page asks each in turn what a system must have, and on which rung that first exists.
@@ -126,6 +131,9 @@ The evidence tests where and when brains do what the theories predict, not their
 
 ### The adversarial collaboration
 
+**Technical detail, in short:** The first collaboration in which rivals agreed in advance on tests that could count against them challenged both workspace theory and integrated information theory, and named no winner. Whether the failed predictions were core to either theory is disputed.
+{: .es-gist }
+
 In an adversarial collaboration, rivals agree in advance on tests that could count against them. Cogitate pitted workspace theory against IIT in 256 participants viewing clearly visible pictures, and tested the theories' proposed brain regions because "it is difficult to test the mathematical or computational core of either theory directly" ([Cogitate Consortium et al. 2025](../appendix/references.md#cogitate2025)). "These results align with some predictions of IIT and GNWT, while substantially challenging key tenets of both theories." The sustained synchrony IIT predicted did not appear, and "none of the 655 electrodes measured the temporal profile predicted by GNWT (that is, onset and offset)". The consortium named no winner.
 
 **Contested**: whether the failed predictions were core to either theory. Both camps dispute the failures. IIT's proponents blame "sparse electrode coverage" (supplement to [Cogitate Consortium et al. 2025](../appendix/references.md#cogitate2025)). The workspace group says offset ignition was not a core prediction and that visible stimuli alone cannot test its central contrast between conscious and non-conscious processing ([Naccache et al. 2025](../appendix/references.md#naccache2025)). Hakwan Lau, who had helped conceptualize the experiments, questioned the choice of brain regions in an open review of the preprint ([Lau 2023](../appendix/references.md#lau2023)), and an unreviewed re-analysis of the MEG data reports prefrontal ignition at onset and offset ([Bandara et al. 2026](../appendix/references.md#bandara2026)). Further collaborations testing IIT have published protocols but no results ([experiments](../evidence/experiments.md)).
@@ -137,6 +145,9 @@ The [perturbational complexity index](../appendix/glossary.md#perturbational-com
 Nonlinearity alone is not enough. Bistability, the tendency of cortical neurons to fall silent after brief activation, is nonlinear, and it breaks the response in sleep ([Pigorini et al. 2015](../appendix/references.md#pigorini2015)); such silences appeared in 16 unresponsive patients and in none of 20 healthy awake people ([Rosanova et al. 2018](../appendix/references.md#rosanova2018)). **Supported** as a marker, with limits: values depend on protocol; nearly all of the work, including the one separately collected patient sample, involves one research network ([Sinitsyn et al. 2020](../appendix/references.md#sinitsyn2020)); and IIT's critics say such studies do "not lend support to IIT", since rival theories predict the same ([IIT-Concerned et al. 2025](../appendix/references.md#iitconcerned2025)). See also [anesthesia](../evidence/anesthesia.md).
 
 ### The dispute over integrated information theory
+
+**Technical detail, in short:** Critics have argued that integrated information theory is unscientific because its core claims are untestable even in principle, and its authors have replied. The dispute is unresolved.
+{: .es-gist }
 
 In 2023 a letter with 124 signatories argued that the "pseudoscience" label should apply to IIT until the theory as a whole is testable ([IIT-Concerned et al. 2023](../appendix/references.md#fleming2023)). In 2025, 103 authors argued that IIT "is indeed unscientific because its core claims are untestable even in principle" ([IIT-Concerned et al. 2025](../appendix/references.md#iitconcerned2025)); IIT's authors replied that the charge exposes "a crisis in the dominant computational-functionalist paradigm" ([Tononi et al. 2025](../appendix/references.md#tononi2025)), and a third Comment assessed the charge critically ([Gomez-Marin and Seth 2025](../appendix/references.md#gomezmarin2025)). The [unfolding argument](../appendix/glossary.md#unfolding-argument), treated on the [function or substrate page](function-or-substrate.md), calls causal-structure theories "either false or outside the realm of science" ([Doerig et al. 2019](../appendix/references.md#doerig2019)); IIT's authors grant that recurrent and feedforward systems can behave identically and hold that only the recurrent one is conscious ([Albantakis et al. 2023](../appendix/references.md#albantakis2023)), and a published reply calls one of the argument's premises "unwarranted" ([Kleiner 2020](../appendix/references.md#kleiner2020)). **Contested**: no ruling on the label by a journal, society or funder has been reported.
 
@@ -197,4 +208,4 @@ For entanglement the answer is plainer: every requirement these theories' main p
 
 ---
 
-Previous: [Consciousness](index.md) · Next: [The unity argument for entanglement](unity-argument.md)
+Previous: [Consciousness](index.md) · Next: [The unity argument for entanglement](unity-argument.md) · Main line, stop 6 of 13. Next stop: [The unity argument for entanglement](unity-argument.md)

@@ -8,7 +8,7 @@ description: "A lab notebook for the twelve toy models: for each, something to p
 # Experiments with the toy models
 {: .no_toc }
 
-The site's physics claims come with twelve short programs that anyone can run. Reading their output checks the site; changing them teaches more. This page gives one experiment for each model: a prediction to make, a line to change, and what to look for. Every change below was run before it was written down, and the outcome is folded away under each experiment so that you can commit to a prediction first.
+The site's physics claims come with twelve programs that anyone can run, each a single file of about 650 to 1,200 lines that needs only Python. Reading their output checks the site; changing them teaches more. This page gives one experiment for each model: a prediction to make, a line to change, and what to look for. Every change below was run before it was written down, and the outcome is folded away under each experiment so that you can commit to a prediction first.
 
 ## Contents
 {: .no_toc .text-delta }
@@ -34,7 +34,9 @@ Three habits make the experiments worth doing:
 - **Predict before you run.** Write the number down. A prediction that turns out wrong is the useful kind.
 - **Read a failed check as a result.** Each model tests its own output against an independent expectation and exits with an error if a test fails. Several experiments below make a check fail on purpose. The check is telling you which of the model's assumptions your change broke, and that is usually the point of the experiment.
 
-Each model keeps its adjustable numbers in capital letters near the top of the file, with a comment saying what each is. The experiments change one of them at a time.
+Four terms recur below, and [Toy models](../appendix/toy-models.md) explains each. A qubit is a two-level quantum system. Concurrence measures the entanglement of two qubits, from 0 (none) to 1 (maximal). Entropies are in nats, the natural-logarithm unit of information: one bit is 0.6931 nats. The CHSH test combines four correlations into one score, which no local model can push past 2.
+
+Each model keeps its adjustable numbers in capital letters near the top of the file, after its opening description. Some carry a comment saying what they are, and the quickest way to find one is to search the file for its name. Most experiments change one of them at a time.
 
 ## m01: does motion alone ever entangle?
 
@@ -98,7 +100,7 @@ The ceiling halves to 8 ln 2 = 5.545 nats, and the steady growth ends at about t
 
 ## m05: what does renewal buy?
 
-Two qubits lose energy to their surroundings, and for some starting states their entanglement ends at a finite time. The model then asks, as bookkeeping, what happens if the pair is prepared afresh at a fixed interval.
+Two qubits lose energy to their surroundings, and for some starting states their entanglement ends at a finite time. Call that time the pair's lifetime (the model and its tables call it the death time). The model then asks, as bookkeeping, what happens if the pair is prepared afresh at a fixed interval.
 
 **Predict.** Re-prepared every five lifetimes, the pair is entangled 20% of the time with mean concurrence 0.0368; every twenty, 5% and 0.00921. What are the figures for every ten?
 
@@ -113,7 +115,7 @@ Two qubits lose energy to their surroundings, and for some starting states their
 
 ## m06: where is the edge between two memories?
 
-A system with one cubic term settles at −1 from every negative start and at +1 from every positive one: a one-bit memory, which no linear system has.
+A system with one cubic term settles at −1 from every negative start and at +1 from every positive one: two stable states, a one-bit memory of a kind that no linear system with finitely many variables has.
 
 **Predict.** What happens to a start placed exactly at zero?
 
@@ -122,7 +124,7 @@ A system with one cubic term settles at −1 from every negative start and at +1
 <details markdown="1">
 <summary>What happens</summary>
 
-The start at zero stays at zero, so the report counts three end states and one self-check fails: the one asserting that every start ends at −1 or +1. Zero is a balance point between the two memories. Nothing pushes a state away from it, and the smallest disturbance would tip it one way or the other for good. Two stable states with an unstable point between them is the simplest structure a linear system cannot have. For a second experiment in the same file, change `RHYTHM_STARTS = [0.1, 4.0]` to `[0.5, 3.0]`: the linear oscillators end six-fold apart, as they began, and the nonlinear one still ends at 2.009 from both. See [What linear systems cannot do](../physics/kinetic-and-linear.md#what-linear-systems-cannot-do).
+The start at zero stays at zero, so the report counts three end states and one self-check fails: the one asserting that every start ends at −1 or +1. Zero is a balance point between the two memories. Nothing pushes a state away from it, and the smallest disturbance would tip it one way or the other for good. Two stable states with an unstable point between them is the simplest structure a linear system with finitely many variables cannot have. For a second experiment in the same file, change `RHYTHM_STARTS = [0.1, 4.0]` to `[0.5, 3.0]`: the linear oscillators end six-fold apart, as they began, and the nonlinear one still ends at 2.009 from both. See [What linear systems cannot do](../physics/kinetic-and-linear.md#what-linear-systems-cannot-do).
 
 </details>
 
@@ -167,7 +169,7 @@ A network of 4 nodes with a loop tracks the parity of its input bits. Unfolded o
 <details markdown="1">
 <summary>What happens</summary>
 
-49 nodes, 72 connections and a depth of 24, agreeing with the looped network on all 4,096 sequences; all 19 checks pass. The loop-free copy needs four nodes for every step it covers, plus one. That growth is the price of removing the loop: the looped network handles inputs of any length with the same four nodes, and the unfolded one must be rebuilt for each length. Whether that difference matters for consciousness is the dispute on [Function or substrate](../consciousness/function-or-substrate.md).
+49 nodes, 72 connections and a depth of 24, agreeing with the looped network on all 4,096 sequences; all 19 checks pass. The loop-free copy needs four nodes for every step it covers (an input line and the three threshold units that [Toy models](../appendix/toy-models.md#m09) counts), plus one node for the starting state. That growth is the price of removing the loop: the looped network handles inputs of any length with the same four nodes, and the unfolded one must be rebuilt for each length. Whether that difference matters for consciousness is the dispute on [Function or substrate](../consciousness/function-or-substrate.md).
 
 </details>
 
@@ -197,13 +199,13 @@ In random states of several qubits, the share of pairs that are entangled with e
 <details markdown="1">
 <summary>What happens</summary>
 
-Zero: none of the pairs in the 20 random 7-qubit states is entangled, and all 24 checks pass. Meanwhile each qubit's entanglement with all the others together keeps rising toward its maximum. For a second experiment, change `CIRCUIT_LAYERS = 12` to `20`: once the pairwise entanglement in the circuit has gone, after the sixth layer, eight more layers of interaction do not bring it back. See [Monogamy](../physics/entanglement.md#monogamy) and [Entanglement from the beginning](../beyond/cosmic-entanglement.md).
+Zero: none of the pairs in the 20 random 7-qubit states is entangled, and all 24 checks pass. Meanwhile each qubit's entanglement with all the others together keeps rising toward its maximum. For a second experiment, change `CIRCUIT_LAYERS = 12` to `20`: in this circuit the pairwise entanglement is gone after the sixth layer, and eight more layers of interaction do not bring it back. That is one random circuit, fixed by the seed. In others an entangled pair sometimes reappears briefly after a layer with none, then vanishes again: of seeds 1 to 20, seven show this, the latest at layer 11. To see one, also change `SEED = 11` to `SEED = 8`. See [Monogamy](../physics/entanglement.md#monogamy) and [Entanglement from the beginning](../beyond/cosmic-entanglement.md).
 
 </details>
 
 ## m12: can cooling entangle nuclear spins?
 
-At body temperature in a 3 tesla scanner, about ten protons in a million are aligned with the field, and two uncoupled proton spins are not entangled.
+At body temperature in a 3 tesla scanner, only about ten protons in a million are net aligned with the field (of a million, about 500,005 point along it and 499,995 against it), and two uncoupled proton spins are not entangled.
 
 **Predict.** Cool the sample to 4 kelvin, the temperature of liquid helium. The polarization rises. Do the two spins become entangled?
 

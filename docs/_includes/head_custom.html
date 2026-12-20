@@ -1,14 +1,38 @@
-<!-- The site defaults to its dark color scheme (color_scheme: ephemeral in _config.yml). This tells the browser to
-     draw its own controls, scrollbars and the page background in dark too, before the stylesheet loads. If the scheme
-     in _config.yml is changed to ephemeral-light, change both lines below to "light" and "#f7f6f2". -->
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#131312">
+{% comment %}
+  Color scheme. The site's stylesheet is the dark scheme (color_scheme: ephemeral in _config.yml). The light
+  scheme is a second stylesheet, linked here so that it applies when the reader's device asks for light, and
+  always for print. With scripts off that is all there is, and it needs none. With scripts on, the script at the
+  foot of this block applies a choice the reader made with the switch in the page header (assets/js/ephemeral.js)
+  before the page is first drawn, so a page never flashes the other scheme. Set color_scheme_follows_device: false
+  in _config.yml to open dark on every device; the switch and the light print-out remain.
+{% endcomment %}
+{% assign es_follow = true %}{% if site.color_scheme_follows_device == false %}{% assign es_follow = false %}{% endif %}
+{% if es_follow %}{% assign es_media = "(prefers-color-scheme: light), print" %}{% else %}{% assign es_media = "print" %}{% endif %}
+<meta name="color-scheme" content="{% if es_follow %}dark light{% else %}dark{% endif %}" id="es-color-scheme">
+<meta name="theme-color" content="#131312"{% if es_follow %} media="(prefers-color-scheme: dark)"{% endif %}>
+{% if es_follow %}<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">{% endif %}
+<link rel="stylesheet" href="{{ '/assets/css/just-the-docs-ephemeral-light.css' | relative_url }}" media="{{ es_media }}" data-default-media="{{ es_media }}" id="es-light-sheet">
+<script>
+  (function () {
+    var root = document.documentElement;
+    {% unless es_follow %}root.setAttribute("data-es-default", "dark"); root.setAttribute("data-es-forced-default", "dark");{% endunless %}
+    try {
+      var choice = window.localStorage.getItem("es-scheme");
+      if (choice !== "light" && choice !== "dark") { return; }
+      document.getElementById("es-light-sheet").media = choice === "light" ? "all" : "print";
+      document.getElementById("es-color-scheme").setAttribute("content", choice);
+      root.setAttribute("data-es-scheme", choice);
+    } catch (error) { /* storage unavailable: the device's setting decides */ }
+  })();
+</script>
 
 <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="icon" href="{{ '/assets/images/favicon-32.png' | relative_url }}" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
 
-<!-- MathJax renders the equations that kramdown emits for $$ ... $$ blocks. -->
+<!-- MathJax renders the equations that kramdown emits for $$ ... $$ blocks. It is loaded only on the pages that have
+     one, which kramdown writes out between \[ and \] or \( and \). -->
+{% if content contains '\[' or content contains '\(' or page.content contains '$$' %}
 <script>
   window.MathJax = {
     tex: {
@@ -22,7 +46,8 @@
   };
 </script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+{% endif %}
 
-<!-- Reading aids: status labels, the "On this page" rail, citation and glossary previews, figure zoom.
-     Every page reads correctly without it. -->
+<!-- Reading aids: status labels, the "On this page" rail, previews of citations and glossary terms, figure zoom,
+     a way past technical sections, the color scheme switch. Every page reads correctly and completely without it. -->
 <script defer src="{{ '/assets/js/ephemeral.js' | relative_url }}"></script>

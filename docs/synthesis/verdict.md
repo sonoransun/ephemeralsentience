@@ -8,9 +8,14 @@ description: "The site's answer to the seed question, reading by reading and fam
 # Verdict
 {: .no_toc }
 
+> **In plain words**
+>
+> On the question's strict reading, parts never affect one another and create nothing between them, so on this site's reasoning the answer is no on every theory of consciousness reviewed. On broader readings, the evidence points to ordinary parts joined in loops, whose effects do more than add up, but it does not show that this is enough. This site argues that entanglement alone is not enough. Present evidence neither supports nor rules out a need for it.
+{: .plain }
+
 This page answers the seed question. Read strictly, "kinetic and linear only" describes parts that never interact; physics shows that such dynamics creates no correlation, computation or entanglement between its parts, and no theory of consciousness reviewed here finds anything in it to work with. On broader readings the answer depends on which sense is meant and on which theory of consciousness is right. Of the three kinds of "more" that remain, classical nonlinear organization is the field's working assumption and has the best evidence; entanglement is not sufficient, and as a requirement it is a claim about substrate, about what counts as the same computation, or about speed, which present evidence neither supports nor excludes; views beyond mechanism are constrained in proportion to what they add to physics.
 
-> Five parts have done the work: the question was made precise, the physics settled what it can, the theories of consciousness stated their requirements, the views beyond mechanism were sorted by what they add, and the evidence was weighed. This page collects the result.
+> Five parts lead here, and three of their findings carry into the verdict. Where nothing interacts, physics shows by theorem that the parts create nothing between them, and on this site's reading no theory of consciousness reviewed finds anything there to work with. Every requirement stated by the main proponents of the scientific theories is classical, though some field theorists leave open whether a classical field suffices, and on this site's reading the best argument for entanglement, from the unity of experience, rests on contested premises. No study has demonstrated entanglement in neural tissue, and the experiments this site judges most discriminating have not been run. This page draws the answer from them and grades how sure each step is.
 {: .thread }
 
 ## In brief
@@ -29,8 +34,8 @@ This page answers the seed question. Read strictly, "kinetic and linear only" de
 - TOC
 {:toc}
 
-![A flow diagram. The seed question divides into two readings. Read strictly, nothing interacts: free motion creates no correlation, computation or entanglement between its parts, and the answer is no on every theory reviewed. Read broadly, effects only add: weighted sums only, and entanglement with an exact classical model; not on threshold theories, open on two. So the real choice is among three kinds of more: classical nonlinear organization, which has the evidence; quantum entanglement, which is not enough by itself and as a requirement is a claim about substrate, sameness of computation or speed; and something beyond physical mechanism, constrained in proportion to what it adds to physics. From entanglement an arrow leads to the ephemeral sentience hypothesis, examined and not endorsed.](../assets/figures/argument-map.svg)
-*The verdict as a map. The two tables below give it reading by reading and family by family, with the status of each step.*
+![A flow diagram. The seed question divides into two readings. Read strictly, nothing interacts: free motion creates no correlation, computation or entanglement between its parts, and the answer is no on every theory reviewed. Read broadly, effects only add: weighted sums only, and entanglement with an exact classical model when made from Gaussian states and measured in position and momentum; not on threshold theories, open on two. So the real choice is among three kinds of more: classical nonlinear organization, which has the evidence; quantum entanglement, which on this site's reasoning is not enough by itself and as a requirement is a claim about substrate, sameness of computation or speed; and something beyond physical mechanism, constrained in proportion to what it adds to physics. From entanglement an arrow leads to the ephemeral sentience hypothesis: if entanglement kept within a system were required, then on this site's reasoning warm matter would make it mostly brief and in need of constant renewal. The hypothesis is examined and not endorsed.](../assets/figures/argument-map.svg){: .es-fig-wide }![A flow diagram. The seed question divides into two readings. Read strictly, nothing interacts: free motion creates no correlation, computation or entanglement between its parts, and the answer is no on every theory reviewed. Read broadly, effects only add: weighted sums only, and entanglement with an exact classical model when made from Gaussian states and measured in position and momentum; not on threshold theories, open on two. So the real choice is among three kinds of more: classical nonlinear organization, which has the evidence; quantum entanglement, which on this site's reasoning is not enough by itself and as a requirement is a claim about substrate, sameness of computation or speed; and something beyond physical mechanism, constrained in proportion to what it adds to physics. From entanglement an arrow leads to the ephemeral sentience hypothesis: if entanglement kept within a system were required, then on this site's reasoning warm matter would make it mostly brief and in need of constant renewal. The hypothesis is examined and not endorsed.](../assets/figures/argument-map-narrow.svg){: .es-fig-narrow }
+*The verdict as a map. The discs numbered 0 and 1 mark the bottom two rungs of the [ladder of regimes](../appendix/glossary.md#ladder-of-regimes): free motion, where nothing interacts, and linear coupling, where effects add. The colored tabs tell the three kinds of "more" apart and are not the status colors used in the text. The two tables below give the verdict reading by reading and family by family, with the status of each step.*
 
 ## The verdict by reading
 
@@ -190,10 +195,11 @@ If entanglement did matter, warm matter would make most of it brief and in need 
 {: .no_toc }
 
 - The conditional this site is named for: [The ephemeral sentience hypothesis](ephemeral-sentience.md).
+- Two further hypotheses about what entanglement might hold, put to the site by its owner: [A thread held against chaos?](thread.md) and [A lasting constellation of knowledge?](constellation.md).
 - What stays unsettled, in order of importance: [Open questions](open-questions.md).
 - The strongest objections to this verdict, from four directions: [Objections and replies](../appendix/objections.md).
 - The findings to watch, and what news would change each: the watch list on [Status and future evaluation](../appendix/status.md#watch-list).
 
 ---
 
-Previous: [Synthesis](index.md) · Next: [The ephemeral sentience hypothesis](ephemeral-sentience.md)
+Previous: [Synthesis](index.md) · Next: [The ephemeral sentience hypothesis](ephemeral-sentience.md) · Main line, stop 12 of 13. Next stop: [The ephemeral sentience hypothesis](ephemeral-sentience.md)

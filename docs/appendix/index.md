@@ -1,6 +1,6 @@
 ---
 title: Appendix
-nav_order: 9
+nav_order: 10
 has_toc: false
 description: "Methodology, toy models, objections and replies, status and future evaluation, glossary and references."
 ---
@@ -14,7 +14,7 @@ Supporting material for the rest of the site.
 1. [Methodology](methodology.md)\
    How the question was broken down, how sources were checked, how pages were drafted and reviewed, what went wrong, and what the process does and does not guarantee.
 2. [Toy models](toy-models.md)\
-   Twelve short programs that make the physics claims concrete. Each prints its result and checks itself.
+   Twelve single-file programs that make the physics claims concrete. Each prints its result and checks itself.
 3. [Objections and replies](objections.md)\
    The strongest objections to the site's conclusions, from four directions, each answered after conceding what it gets right.
 4. [Status and future evaluation](status.md)\

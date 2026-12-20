@@ -8,9 +8,14 @@ description: "What each family of answer implies for digital computers, for obse
 # Implications for machines, transient observers and ethics
 {: .no_toc }
 
+> **In plain words**
+>
+> Could a conventional computer be conscious, and how should people treat beings whose capacity for experience is uncertain? As far as the evidence goes, theories split over whether consciousness depends on what a system does or on what it is made of. If consciousness needed entanglement, this site argues, a conventional computer would be ruled out whatever it ran, and a quantum computer would remain an open case, untested so far. Experts disagree about how much short-lived or copied minds would matter morally. On this site's reasoning, any policy should hold up whichever kind of answer is right.
+{: .plain }
+
 The families of answer weighed on the earlier pages give opposite verdicts on the same systems. This page follows each to its consequences for conventional computers, for observers that exist only for a moment, and for how to treat beings whose capacity for experience is uncertain. It does not choose among the families; it sets out what each implies and what follows for acting while the question stays open.
 
-> The [Verdict](verdict.md) left the choice among families open, and three hypotheses, [the site's own](ephemeral-sentience.md) and [two](thread.md) that were [put to it](constellation.md), showed what the entanglement family would demand. This page asks what the disagreement means for things that exist now: computers, short-lived systems, and decisions that cannot wait.
+> The [Verdict](verdict.md) left the choice among families open. Three hypotheses then showed what the entanglement family would demand: the one this site is named for, [The ephemeral sentience hypothesis](ephemeral-sentience.md), and two proposed by the site's owner, [A thread held against chaos?](thread.md) and [A lasting constellation of knowledge?](constellation.md). This page asks what the disagreement among the families means for things that exist now: computers, short-lived systems, and decisions that cannot wait.
 {: .thread }
 
 ## In brief
@@ -91,6 +96,9 @@ Proposed resolutions include a vacuum that decays before such brains form ([Page
 
 ### What a brain must physically be
 
+**Technical detail, in short:** As far as the evidence goes, how many randomly assembled brains a model of the universe predicts depends on what an observer must physically be. One reply holds that a change of definition rarely changes the verdict on a model.
+{: .es-gist }
+
 The estimates depend on what counts as a brain: "It is unclear how to characterize the requirements for an object to be a Boltzmann brain" ([Bousso and Freivogel 2007](../appendix/references.md#bousso2007)). The most detailed treatment defines a minimal one functionally, as something sharing an observer's memories that need only last long enough to register one observation, about a second, and adopts substrate independence as a working hypothesis, adding "Some of us are skeptical" ([De Simone et al. 2010](../appendix/references.md#desimone2010)). Carroll replies that under any reasonable criterion the ratio of such brains to ordinary observers "is almost always going to be very close to either 0 or 1" ([Carroll 2017](../appendix/references.md#carroll2017)), so a change of definition rarely changes the verdict on a model.
 
 A few authors make the answer turn on what an observer physically is, and none settles it. Davenport and Olum note that brains arising as vacuum fluctuations "can never be decoherent" and leave open whether they count ([Davenport and Olum 2010](../appendix/references.md#davenport2010)). Aaronson argues that if being an observer requires a kind of freedom rooted in quantum uncertainty about the universe's initial state, "the Boltzmann brain problem would immediately go away", in a framework he says he remains skeptical of ([Aaronson 2016](../appendix/references.md#aaronson2016)). Saad argues that on a form of phenomenal externalism, on which experience depends on more than what is inside the head, the proliferation "turns out to be benign" ([Saad 2025](../appendix/references.md#saad2025)). This site found no published estimate that uses an entanglement-based or integrated-information criterion.
@@ -167,7 +175,7 @@ The Boltzmann brain shows what chance can do where kinetic, linear dynamics cann
 {: .no_toc }
 
 - The claim that depth is wasted without nonlinearity is part (a) of `python3 models/m06_linear_limits.py`: twelve linear layers reduce to one matrix, and a single rectifying unit breaks the reduction.
-- The claim that a loop and a loop-free network can behave alike is `python3 models/m09_unfolding.py`. In that script, change `T_UNFOLD = 10` to `12` and add two bits to `EXAMPLE_INPUT`; the unfolded network grows to 49 nodes and still matches the looped one, now on 4,096 sequences.
+- Whether a network is chain-like or looped is, on this page, the recurrent-processing question. `python3 models/m09_unfolding.py` shows why behavior alone cannot answer it: a looped network and a loop-free one give the same outputs on every input up to a fixed length. In that script, change `T_UNFOLD = 10` to `12` and add two bits to `EXAMPLE_INPUT`; the unfolded network grows to 49 nodes and still matches the looped one, now on 4,096 sequences.
 - Take the table of theories at the top of this page and a system you know well, and fill in a column for it. Where two theories give opposite verdicts, note which fact about the system each one is looking at.
 
 ### Questions to take further

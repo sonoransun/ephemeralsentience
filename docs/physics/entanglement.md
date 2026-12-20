@@ -8,6 +8,11 @@ description: "What entanglement is, how it differs from ordinary correlation, ho
 # Entanglement and entangled ensembles
 {: .no_toc }
 
+> **In plain words**
+>
+> Quantum entanglement is a precise property, not a loose word for connection. Two systems are entangled when their joint state cannot be made by preparing each separately and sharing random numbers. The strongest forms of entanglement defeat every model in which each particle carries its own instructions and nothing passes between them, yet entanglement cannot by itself carry a message. How much entanglement a system holds depends on how it is divided into parts. On this site's reading, entanglement is cheap, while the kind that might matter for a mind is expensive: usable entanglement kept within a system.
+{: .plain }
+
 Entanglement is a precise property of a joint quantum state, not a loose word for connection. This page says what it is, what it can and cannot do, and what laboratory "entangled ensembles" are. Some entanglement is common, though how common depends on how a system is divided into parts, so, this project infers, whatever might matter for a mind would be a particular, usable kind of it.
 
 > [The last page](kinetic-and-linear.md) found the classical limit in linearity, not in motion. The seed question sets that regime against entanglement, so before the two can be compared this page says exactly what entanglement is, and what it is not.
@@ -72,7 +77,7 @@ Some entangled correlations cannot be reproduced by any model in which each part
 >
 > B and B′ are either equal or opposite. If equal, the second bracket is 0 and the first is ±2; if opposite, the first is 0 and the second is ±2. Either way S is +2 or −2 for every pair, so its average over any mixture of instruction sheets lies between −2 and 2. That is the whole bound.
 >
-> The singlet's correlation for directions an angle θ apart is −cos θ. With settings at 0°, 90°, 45° and −45°, three of the four pairs of directions are 45° apart and the fourth is 135° apart, so S = −0.7071 − 0.7071 − 0.7071 − 0.7071 = −2.828. The bound is **Established** ([Clauser et al. 1969](../appendix/references.md#clauser1969)); the derivation is the standard one, and the numbers are those of toy model m07.
+> The singlet is another Bell state, the one in which two spins measured along the same direction always give opposite results. Its correlation for directions an angle θ apart is −cos θ. With settings at 0°, 90°, 45° and −45°, three of the four pairs of directions are 45° apart and the fourth is 135° apart, so S = −0.7071 − 0.7071 − 0.7071 − 0.7071 = −2.828. The bound is **Established** ([Clauser et al. 1969](../appendix/references.md#clauser1969)); the derivation is the standard one, and the numbers are those of toy model m07.
 {: .example }
 
 ![Two line charts against angle from 0 to 180 degrees. Left: the correlation of two spin measurements. A local model with a shared hidden direction gives a straight line from −1 to 1; the entangled singlet gives minus the cosine. They agree at 0, 90 and 180 degrees and differ between: at 45 degrees the local model gives −0.5 and the singlet −0.707. Right: the CHSH combination of four such correlations. The local model stays between −2 and 2; the singlet reaches −2.828 at 45 degrees and 2.828 at 135 degrees.](../assets/figures/bell-correlations.svg)
@@ -89,6 +94,9 @@ Three experiments in 2015 agreed with quantum mechanics while closing the main l
 What these results exclude is local hidden-variable theories (**Established**). They do not show a controllable faster-than-light influence, and no experiment can exclude a correlation between hidden variables and the experimenters' choice of settings; that minority view, superdeterminism, is defended by [Hossenfelder and Palmer 2020](../appendix/references.md#hossenfelder2020).
 
 ## A ladder of correlations
+
+**Technical detail, in short:** Entanglement comes in ordered strengths: a state mixed with random noise can be entangled and still lack the two stronger kinds of correlation.
+{: .es-gist }
 
 Entanglement, steering and Bell nonlocality are successively stronger, and for mixed states each is a strict subset of the one before (**Established**). **Steering**, a word from the same 1935 paper ("steered or piloted"), means one party's choice of measurement shapes the other's system in ways no local description of it explains. **[Bell nonlocality](../appendix/glossary.md#bell-nonlocality)** means violating a Bell inequality. The Werner state, a singlet of weight p mixed with random noise, shows the rungs:
 
@@ -120,6 +128,9 @@ Whatever one party does to their half of an entangled pair, the statistics of th
 Its importance here runs the other way: it constrains changes to quantum dynamics. With the usual rules for states and probabilities, excluding signals forces linear dynamics for density matrices ([Simon et al. 2001](../appendix/references.md#simon2001)). So a modification that is to avoid signaling must keep the density matrix evolving linearly at the statistical level ([Bassi and Hejazi 2015](../appendix/references.md#bassi2015)), which stochastic collapse models are built to do. The conclusion holds generically, not always: schemes that change a premise of the argument escape it ([Kent 2005](../appendix/references.md#kent2005); [Bielińska et al. 2025](../appendix/references.md#bielinska2025)). The consequence for proposals that a mind biases quantum outcomes is taken up in [A fundamental force of consciousness?](../beyond/consciousness-as-force.md), and the story of how attempts to signal with entanglement led to the no-cloning theorem is on [The dancing Wu Li masters](../beyond/wu-li.md#what-theorems-closed-the-connection-carries-no-message).
 
 ## Monogamy
+
+**Technical detail, in short:** By one measure, entanglement among two-level systems (qubits) cannot be freely shared: in typical states of many such systems, almost no pair is entangled, while each is entangled with the rest. Another measure does not obey this limit.
+{: .es-gist }
 
 Entanglement cannot be freely shared. For a pure state of three qubits, [Coffman et al. 2000](../appendix/references.md#coffman2000) proved that the squared concurrence ("tangle") of A with B plus that of A with C cannot exceed the tangle of A with the pair:
 
@@ -268,4 +279,4 @@ For the seed question, entanglement is a joint state that no local preparation p
 
 ---
 
-Previous: [What kinetic, linear dynamics can and cannot do](kinetic-and-linear.md) · Next: [Interactions create, kinetics carries, environments dilute](create-carry-dilute.md)
+Previous: [What kinetic, linear dynamics can and cannot do](kinetic-and-linear.md) · Next: [Interactions create, kinetics carries, environments dilute](create-carry-dilute.md) · Main line resumes at: [When entanglement has a classical model](linear-equivalence.md)

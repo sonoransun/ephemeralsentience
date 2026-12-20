@@ -8,9 +8,14 @@ description: "Why entanglement in warm, wet matter is short-lived, why the estim
 # Decoherence and ephemerality
 {: .no_toc }
 
+> **In plain words**
+>
+> Estimates of how long entanglement could last in a warm brain are calculated, not measured, and those for protein tubes in neurons are disputed. If experience needed entanglement in warm matter, this site argues, that entanglement would be brief and need continual remaking by ordinary driven processes whose effects do more than add up.
+{: .plain }
+
 In warm matter, entanglement private to a system does not stay private: interactions with the surroundings share it out, usually very fast. This page says how fast, reports the disputed estimates for brains, describes the exceptions, and sets these lifetimes beside the timescales of neurons and experience.
 
-> The last three pages found that entanglement needs an interaction to make it, that linear dynamics makes only a kind with a classical model, and that the surroundings dilute it. This page puts numbers on the dilution: how long does entanglement last in warm matter, and what is exempt?
+> [Interactions create, kinetics carries, environments dilute](create-carry-dilute.md) found that entanglement needs an interaction to make it and that the surroundings dilute it. [When entanglement has a classical model](linear-equivalence.md) found that entanglement made by linear dynamics from ordinary (Gaussian) starting states, and measured in positions and momenta, has an exact classical model. This page puts numbers on the dilution: how long does entanglement last in warm matter, and what is exempt?
 {: .thread }
 
 ## In brief
@@ -37,6 +42,9 @@ The global state of system plus environment loses nothing: the coherence becomes
 
 ## How fast, and what sets the rate
 
+**Technical detail, in short:** The leaking into the surroundings (decoherence) is observed, and its calculated rate grows with the distance between the alternatives, until one collision is enough, and with the number of particles struck independently. The calculated figures are rough.
+{: .es-gist }
+
 Decoherence is observed, not only calculated. When gas was let into an interferometer carrying C70 fullerene molecules, the fringes faded as theory predicts; the authors found that "each collision leads to a complete loss of coherence" ([Hornberger et al. 2003](../appendix/references.md#hornberger2003)).
 
 In the founding calculation, coherence across a distance d decays at a rate Λd², where the "localization rate" Λ depends on the environment and the object; the formula holds while the scattered particles' wavelength exceeds d ([Joos and Zeh 1985](../appendix/references.md#joos1985)). A worked example from their table: for a dust grain of radius 10 micrometers, the cosmic background radiation alone gives Λ ≈ 10⁶ per square centimeter per second. Across its own radius, d² = 10⁻⁶ cm², so coherence is lost in about 1/(10⁶ × 10⁻⁶) = 1 s, even in intergalactic space. These are order-of-magnitude figures ([Schlosshauer 2019](../appendix/references.md#schlosshauer2019)).
@@ -59,8 +67,8 @@ One comparison puts the dispute in proportion (this site's arithmetic). Orch OR 
 
 Yu and Eberly studied two atoms that never interact, each losing energy to its own surroundings ([Yu and Eberly 2004](../appendix/references.md#yu2004)). Each atom's coherence decays smoothly and never quite reaches zero. Yet for a family of entangled starting states, labeled by a number a that sets the weight of both atoms being excited, the entanglement between them reaches exactly zero at a finite time whenever a > 1/3. This [entanglement sudden death](../appendix/glossary.md#entanglement-sudden-death) has been seen experimentally ([Almeida et al. 2007](../appendix/references.md#almeida2007)), and when the surroundings have a memory, entanglement can revive after vanishing ([Bellomo et al. 2007](../appendix/references.md#bellomo2007)).
 
-![Line chart of entanglement (concurrence) against time for four starting states labeled by a parameter a. For a = 0 and a = 1/3 it decays smoothly and never reaches zero. For a = 0.5 it reaches exactly zero at time 1.04, and for a = 1 at time 0.53, while each qubit's own coherence is still decaying smoothly.](../assets/figures/sudden-death.svg)
-*Two qubits that each lose energy to their own surroundings: for some starting states the entanglement does not just fade but ends at a finite time, while each qubit on its own still has most of its coherence (toy model m05; time in units of the one-qubit decay time).*
+![Line chart of entanglement (concurrence) against time for four starting states labeled by a parameter a. For a = 0 and a = 1/3 it decays smoothly and never reaches zero. For a = 0.5 it reaches exactly zero at time 1.04, and for a = 1 at time 0.53, while the coherence of a single qubit under the same noise is still decaying smoothly.](../assets/figures/sudden-death.svg)
+*Two qubits that each lose energy to their own surroundings, modeled as empty and at zero temperature: for some starting states the entanglement does not just fade but ends at a finite time. By then a single qubit prepared in a superposition and exposed to the same noise would still keep 60% (a = 0.5) or 77% (a = 1) of its coherence; taken alone, each qubit of these pairs has no coherence to lose (toy model m05; a labels the starting state and sets the weight of both qubits being excited; time in units of the one-qubit decay time).*
 
 | Starting state | Concurrence at start | Reaches zero at | Own coherence then |
 |:--|--:|--:|--:|
@@ -134,7 +142,7 @@ Every demonstration of a held entangled state uses a reservoir designed for the 
 ## Lifetimes beside the timescales of experience
 
 ![Range chart on a logarithmic time axis from 10⁻²¹ seconds to 10⁶ seconds, in four groups: calculated decoherence times of charge superpositions in the brain (10⁻²⁰ to 10⁻⁴ s); measured lifetimes in warm matter and laboratory ensembles (60 femtoseconds to 300 minutes); lifetimes proposed by quantum theories of mind (25 milliseconds to about a day); and timescales of the brain and of experience (0.1 milliseconds to 3 seconds).](../assets/figures/timescales.svg)
-*"Short-lived" depends on what carries the quantum order: published lifetimes near body temperature span more than twenty orders of magnitude. Spin relaxation times and nuclear singlet order measure spin order, the 7 ps diamond value a phonon's coherence, and the boron nitride value one electron spin's coherence under control pulses; none of these is a lifetime of entanglement. The value for nuclear spins in diamond is one, as its abstract reports it. Hydrogen's para fraction passes the entanglement threshold of one half for a singlet mixed with noise only when prepared cold; reading it as entangled assumes the three triplet states are equally populated (this site's reading), and the abstract of the one report of such entanglement gives no lifetime for it. Calculated and proposed values are labeled as such.*
+*"Short-lived" depends on what carries the quantum order: published lifetimes, nearly all of them at room or body temperature, span more than twenty orders of magnitude. Spin relaxation times and nuclear singlet order measure spin order, the 7 ps diamond value a phonon's coherence, and the boron nitride value one electron spin's coherence under control pulses; none of these is a lifetime of entanglement. The value for nuclear spins in diamond is a lifetime of entanglement, as its abstract reports it. Hydrogen's para fraction passes the entanglement threshold for a singlet mixed with noise (a singlet fraction of one half, the same threshold as a singlet weight of one third on [Entanglement and entangled ensembles](entanglement.md#a-ladder-of-correlations)) only when prepared cold; reading it as entangled assumes the three triplet states are equally populated (this site's reading), and the abstract of the one report of such entanglement gives no lifetime for it. Calculated and proposed values are labeled as such.*
 
 | Group | Item | Value | Basis | Source |
 |:--|:--|:--|:--|:--|
@@ -230,4 +238,4 @@ This does not refute the entanglement family; it says what it must show. This si
 
 ---
 
-Previous: [When entanglement has a classical model](linear-equivalence.md) · Next: [Consciousness](../consciousness/index.md)
+Previous: [When entanglement has a classical model](linear-equivalence.md) · Next: [Consciousness](../consciousness/index.md) · Main line, stop 5 of 13. Next stop: [What each theory requires](../consciousness/theories.md)

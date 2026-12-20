@@ -1,0 +1,5 @@
+---
+# The light color scheme as a stylesheet of its own, linked from _includes/head_custom.html for readers whose
+# device asks for light, for a reader who chooses light, and for print.
+---
+{% include css/just-the-docs.scss.liquid color_scheme="ephemeral-light" %}

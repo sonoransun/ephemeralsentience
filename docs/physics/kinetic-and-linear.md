@@ -8,6 +8,11 @@ description: "Free motion creates no correlations, and finite linear systems com
 # What kinetic, linear dynamics can and cannot do
 {: .no_toc }
 
+> **In plain words**
+>
+> Motion is not the limit, since an idealized, very fragile machine of colliding balls can compute anything a computer can. Adding is: with finitely many variables, a system whose effects only add up cannot compute beyond adding up its inputs with fixed weights. At least one theory of consciousness, this site argues, would exclude such systems, and for some others the question is open.
+{: .plain }
+
 This page answers the classical half of the seed question. Read strictly, "kinetic and linear only" describes matter that moves without interacting; read broadly, it also allows interaction whose effects add in proportion to causes. Free motion only carries what is already there. Linear coupling can also mix and correlate, but a system that is linear in its own, finitely many variables cannot compute beyond weighted sums, store a bit in two stable states, sustain a rhythm of its own or organize itself. Motion is not the limit, since idealized colliding balls can compute anything a computer can. Linearity is.
 
 > [The question](../question/index.md) ended with two rungs set against three kinds of "more". This page tests the two rungs on classical ground: what can a system do when nothing in it interacts, and what changes when its parts are coupled but their effects only add?
@@ -127,6 +132,9 @@ This bears on the third sense of linear (L3), Levin's comparison of knowing line
 
 ## A pattern only nonlinear systems show
 
+**Technical detail, in short:** Across a class of systems whose effects do more than add up, cycles keep doubling as a setting is raised, at gaps whose ratio tends to the same number, and where effects only add up no such cascade appears.
+{: .es-gist }
+
 Period doubling yields a pattern shared by different nonlinear systems and absent from linear ones. In the logistic map, a population model where next year's value is r x (1 − x), raising r makes the long-run behavior repeat every 1, 2, 4, 8 years, until the cascade ends at r = 3.570. The gaps between doublings shrink by a ratio tending to δ ≈ 4.669. Feigenbaum found the same δ for maps with a single smooth maximum of quadratic shape; "the universal details depend only upon" the order of the maximum, so other orders give other constants. He called that treatment "heuristic" ([Feigenbaum 1978](../appendix/references.md#feigenbaum1978)); an exact theory, resting on one conjecture, followed ([Feigenbaum 1979](../appendix/references.md#feigenbaum1979)), and then rigorous treatments ([Collet et al. 1980](../appendix/references.md#collet1980)).
 
 In [toy model m08](../appendix/toy-models.md#m08) the logistic map gives δ = 4.669201 at the tenth doubling, against the literature value 4.669202, and a sine map, which doubles at quite different parameter values, gives 4.669199. The linear map x → r x, over 601 values of r, has no attracting cycle longer than period 1. Convection in mercury gave 4.4 ± 0.1 from three doublings ([Libchaber et al. 1982](../appendix/references.md#libchaber1982)).
@@ -181,7 +189,7 @@ In its broader form, that matter in motion is enough, the thesis survives this p
 
 - The billiard-ball computer is kinetic and universal, and its errors double at every collision. Is there a way to have the logic without the fragility, or do the two come from the same place?
 - A code can hide a nonlinearity: the four-slot code in [Linear at one level, nonlinear at another](#linear-at-one-level-nonlinear-at-another) makes exclusive-or a weighted sum. What, then, makes one set of variables a system's own? The question returns, for quantum states, on [When entanglement has a classical model](linear-equivalence.md), and for subjects on [Function or substrate](../consciousness/function-or-substrate.md).
-- The page ends by noting that nonlinearity is not enough: a cortex that falls silent after each input is as nonlinear as one that does not. What would have to be added to nonlinearity to make a sufficient condition, and which theory on [What each theory requires](../consciousness/theories.md) names it?
+- The page notes, under [Real neurons work through thresholds](#real-neurons-work-through-thresholds), that nonlinearity is not enough: a cortex that falls silent after each input is as nonlinear as one that does not. What would have to be added to nonlinearity to make a sufficient condition, and which theory on [What each theory requires](../consciousness/theories.md) names it?
 
 ### Sources to start with
 {: .no_toc }
@@ -202,4 +210,4 @@ In its broader form, that matter in motion is enough, the thesis survives this p
 
 ---
 
-Previous: [Physics](index.md) · Next: [Entanglement and entangled ensembles](entanglement.md)
+Previous: [Physics](index.md) · Next: [Entanglement and entangled ensembles](entanglement.md) · Main line, stop 3 of 13. Next stop: [When entanglement has a classical model](linear-equivalence.md)

@@ -8,9 +8,14 @@ description: "Names the four families of answer to the seed question, shows how 
 # Four families of answer
 {: .no_toc }
 
+> **In plain words**
+>
+> This site argues for a test: if a baseline account already explains what a system does, an added ingredient must predict something new or explain experience itself. A principle the test draws on is disputed. Read strictly, the family that adds nothing describes systems where nothing interacts, which create nothing between their parts. That leaves, on this site's reading, a contest among the other three families.
+{: .plain }
+
 Answers to the seed question sort into four families by what they say must be added to matter in motion for there to be experience: nothing, classical organization, quantum entanglement, or something beyond physical mechanism. This page states each family as its proponents would, shows how their theses constrain one another, and introduces the site's "idle wheel" test.
 
-> The [ladder of regimes](regimes.md) says what each kind of dynamics adds. This page turns the rungs into positions that people hold, and asks of each position what it commits its holder to.
+> The [ladder of regimes](regimes.md) says what each kind of dynamics adds. This page turns the rungs into positions that people hold, and asks of each position what it commits its holder to. Rungs and families do not match one to one: rung 5, objective collapse, holds both Orch OR, which this page discusses under family 3, and a collapse law tied to consciousness or its correlate, which belongs to family 4.
 {: .thread }
 
 ## In brief
@@ -41,7 +46,7 @@ Rungs are the lowest steps each thesis needs on the [ladder of dynamical regimes
 | 4. Beyond mechanism | Beyond-mechanism thesis | Some ingredient outside physical dynamics is required | 5 for a collapse law; otherwise 6, or none for views that add no dynamics |
 
 ![Four cards rising like steps from left to right. Family 1, kinetic, linear mechanism, adds nothing to matter in motion: read strictly, nothing interacts, so nothing arises; read loosely, collisions are already nonlinear and it merges into family 2. Family 2, classical organization, adds nonlinear, recurrent organization: the mainstream bet in neuroscience, split over whether the right computation is enough or the material matters. Family 3, quantum entanglement, adds states of the whole that are not built from states of the parts: as a requirement it is a claim about substrate, sameness of computation or speed; as enough by itself it implies experience wherever there is entanglement. Family 4, beyond mechanism, adds something outside physical dynamics and divides by what it adds. An arrow at each step marks the idle-wheel test.](../assets/figures/four-families.svg)
-*The four families as steps, each adding something to the one below. The arrows mark the test introduced later on this page: an added ingredient has to earn its place against the step beneath it.*
+*The four families as steps. Each card says what its family adds to matter in motion, not to the family below it: family 4 need not build on family 3, and Levin's view, for one, does not require quantum effects. The arrows mark the test introduced later on this page: an added ingredient has to earn its place against the step beneath it.*
 
 ## Family 1: kinetic, linear mechanism
 
@@ -72,7 +77,7 @@ A quantum computer's special properties "do not include the computation of non-r
 > 3. So if some entangled system were conscious because of the computation it runs, a classical machine running that computation would be conscious too, with no entanglement among its relevant parts.
 > 4. Entanglement necessity says no such machine is conscious. Steps 1 and 4 cannot both stand.
 >
-> A defender of necessity therefore has three ways out: deny step 1, so that the material matters and not only the computation; deny that the classical run is the same computation; or keep the computation and make the requirement one of speed.
+> The next paragraph sets out what a defender of necessity can do about that.
 {: .example }
 
 So if the right computation sufficed for consciousness, a classical computer running it would be conscious too, and entanglement would not be necessary. Necessity must therefore reject computational functionalism, becoming a claim about substrate; define the right algorithm so only quantum hardware can run it; or retreat to a claim about speed. That retreat is insecure: no quantum speed-up over classical probabilistic computers has been proved outside idealized "oracle" settings [Bernstein and Vazirani 1997](../appendix/references.md#bernstein1997). This consequence is **Project inference**, developed on [Function or substrate](../consciousness/function-or-substrate.md).
@@ -182,4 +187,4 @@ Entanglement is two theses. Necessity becomes a claim about substrate, about wha
 
 ---
 
-Previous: [A ladder of dynamical regimes](regimes.md) · Next: [Physics](../physics/index.md)
+Previous: [A ladder of dynamical regimes](regimes.md) · Next: [Physics](../physics/index.md) · Main line resumes at: [What kinetic, linear dynamics can and cannot do](../physics/kinetic-and-linear.md)

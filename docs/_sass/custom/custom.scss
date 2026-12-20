@@ -6,13 +6,18 @@
 // max() or clamp() with mixed units outside calc().
 //
 // Contents
-//   1. Tokens            5. Page furniture (lede, In brief, contents, pager)
-//   2. Base and layout   6. Tables and status labels
-//   3. Sidebar, header   7. Figures
-//   4. Prose             8. Callouts
-//                        9. Home page and section pages
-//                       10. Previews, progress, lightbox (need assets/js/ephemeral.js)
-//                       11. Print and reduced motion
+//   1. Tokens            6. Tables and status labels
+//   2. Base and layout   7. Figures
+//   3. Sidebar, header   8. Callouts
+//   4. Prose             9. Home page and section pages
+//   5. Page furniture   10. Reading depth: the plain-words box and technical-detail gists
+//      (lede, thread,   11. Built by assets/js/ephemeral.js: rail, previews, lightbox, tallies, switches
+//      In brief, pager) 12. Print and reduced motion
+//
+// Two rules run through all of it. Type: the reviewed text is set in the serif; everything added around it
+// (labels, tables, captions, the plain-words layer) is set in the sans. Containers: a filled box marks text
+// that stands apart from the argument (the plain-words box, worked examples, notices) or something to click
+// (cards, the pager); the argument's own apparatus (In brief, tables, the thread note) is held by rules and space.
 
 // ---------------------------------------------------------------------------------------------
 // 1. Tokens
@@ -41,10 +46,11 @@ $es-violet-ink: #8f7de8 !default;
 $es-amber: #c98500 !default;
 $es-amber-ink: #c98500 !default;
 $es-tint: 0.14 !default;
+$es-link-rule: 0.45 !default; // how much of the link color its underline carries (3:1 against the page)
 
-$es-measure: 43rem; // the widest a paragraph runs
+$es-measure: 40rem; // the widest a paragraph runs: about 74 characters of the reading face at 19px
 $es-rail-gap: 2rem;
-$es-rail-at: 90rem; // the "On this page" rail appears from this viewport width
+$es-rail-at: 81.5rem; // the "On this page" rail appears from this viewport width: exactly the three columns
 $es-trio: $nav-width + $content-width + $es-rail-width; // sidebar + reading column + rail
 
 :root {
@@ -80,10 +86,10 @@ $es-mark: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox=
 @mixin es-eyebrow {
   @include es-sans;
 
-  font-size: 0.6875rem !important;
+  font-size: 0.75rem !important;
   font-weight: 650;
   line-height: 1.3;
-  letter-spacing: 0.09em;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
 }
 
@@ -97,16 +103,30 @@ $es-mark: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox=
 // 2. Base and layout
 // ---------------------------------------------------------------------------------------------
 
+// The theme shrinks every size to seven-eighths on a phone. Long-form text needs the opposite.
 html {
+  font-size: 100% !important;
   scroll-padding-top: 1.5rem;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
 
 body {
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
+}
+
+// Light text on a dark ground is drawn thinner; dark text on paper is left as the platform draws it. Both are
+// stated because a reader who prefers light is served this stylesheet's light twin on top of the dark one.
+@if $color-scheme == dark {
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+} @else {
+  body {
+    -webkit-font-smoothing: auto;
+    -moz-osx-font-smoothing: auto;
+  }
 }
 
 ::selection {
@@ -134,12 +154,29 @@ summary:focus-visible,
   .side-bar + .main {
     margin-left: calc((100% - #{$es-trio}) / 2 + #{$nav-width});
   }
+
+  // The frame is as wide as all three columns, so the rule under the header runs over the rail too.
+  .main {
+    max-width: $content-width + $es-rail-width;
+  }
+
+  .main-content-wrap {
+    max-width: $content-width;
+  }
+
+  // On a page with no rail (the home page, the part pages) a block marked .es-wide takes the rail's column.
+  .main-content .es-wide {
+    width: calc(100% + #{$es-rail-width});
+    max-width: none;
+  }
 }
 
 .main-content-wrap {
+  padding-right: 1.25rem;
+  padding-left: 1.25rem;
+
   @include mq(md) {
-    padding-top: 2.25rem;
-    padding-bottom: 3rem;
+    padding: 2.25rem 2rem 3rem;
   }
 }
 
@@ -251,6 +288,69 @@ summary:focus-visible,
   }
 }
 
+// The six parts of the argument are numbered in the navigation; Home and "In plain words" stand before them,
+// Explore and the Appendix after, below a rule. The numbers come from a counter on items 3 to 8 of the top list.
+.site-nav > .nav-list {
+  counter-reset: es-part;
+
+  > .nav-list-item:nth-child(n + 3):nth-child(-n + 8) > .nav-list-link {
+    counter-increment: es-part;
+
+    &::before {
+      display: inline-block;
+      flex: 0 0 auto;
+      width: 1.55rem;
+      font-size: 0.6875rem;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      color: var(--es-text-3);
+      content: counter(es-part, upper-roman);
+    }
+  }
+
+  > .nav-list-item:nth-child(9) {
+    padding-top: 0.6rem;
+    margin-top: 0.6rem;
+    border-top: 1px solid var(--es-border);
+  }
+
+  // The expander of the ninth item sits below the rule with it.
+  > .nav-list-item:nth-child(9) > .nav-list-expander {
+    top: 0.6rem;
+  }
+}
+
+// A page on the main line (tools/reading_order.py holds the list) carries a small mark in the navigation,
+// and the words "Main line" on its card on a part page.
+@each $stop in "question/readings", "question/regimes", "physics/kinetic-and-linear", "physics/linear-equivalence",
+  "physics/ephemerality", "consciousness/theories", "consciousness/unity-argument",
+  "consciousness/function-or-substrate", "beyond/", "evidence/anesthesia-brain", "evidence/experiments",
+  "synthesis/verdict", "synthesis/ephemeral-sentience" {
+  $tail: if(str-slice($stop, -1) == "/", $stop, $stop + ".html");
+
+  .site-nav .nav-list .nav-list .nav-list-link[href$="/#{$tail}"]::after {
+    display: inline-block;
+    width: 0.3125rem;
+    height: 0.3125rem;
+    margin-left: 0.45rem;
+    vertical-align: 0.14em;
+    content: "";
+    background-color: var(--es-accent);
+    border-radius: 50%;
+    opacity: 0.85;
+  }
+
+  .main-content ol.es-cards:not(.es-parts) > li:has(> a:first-child[href$="/#{$tail}"])::after {
+    @include es-eyebrow;
+
+    position: absolute;
+    top: 1.05rem;
+    right: 1.2rem;
+    color: var(--es-text-3);
+    content: "Main line";
+  }
+}
+
 .site-footer {
   color: var(--es-text-3);
   line-height: 1.5;
@@ -264,6 +364,11 @@ summary:focus-visible,
   @include mq(md) {
     background-color: transparent;
   }
+
+  &::placeholder {
+    color: var(--es-text-3);
+    opacity: 1;
+  }
 }
 
 .search-result-title,
@@ -271,6 +376,7 @@ summary:focus-visible,
   color: var(--es-ink);
 }
 
+// The breadcrumb names the part; the page's own title is the heading directly beneath, so it is not repeated.
 .breadcrumb-nav-list-item {
   @include es-eyebrow;
 
@@ -288,6 +394,14 @@ summary:focus-visible,
   &::after {
     color: var(--es-border-strong);
   }
+
+  &:last-child {
+    display: none;
+  }
+
+  &:nth-last-child(2)::after {
+    content: none;
+  }
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -297,12 +411,12 @@ summary:focus-visible,
 .main-content {
   font-family: $es-serif;
   font-size: 1.0625rem;
-  font-variant-numeric: oldstyle-nums proportional-nums;
+  font-variant-numeric: lining-nums proportional-nums;
   line-height: $content-line-height;
   color: var(--es-text);
 
-  @include mq(sm) {
-    font-size: 1.09375rem;
+  @include mq(md) {
+    font-size: 1.1875rem;
   }
 
   // Hold running text to a readable measure; tables, figures and cards take the full column.
@@ -336,18 +450,18 @@ summary:focus-visible,
   h1 {
     margin-top: 0.25em !important;
     margin-bottom: 0.45em;
-    font-size: 2.25rem !important;
+    font-size: 2.125rem !important;
     font-weight: 500;
     line-height: 1.12;
     letter-spacing: -0.015em;
 
     @include mq(sm) {
-      font-size: 2.875rem !important;
+      font-size: 3rem !important;
     }
   }
 
   h2 {
-    margin-top: 2.6em;
+    margin-top: 2.4em;
     margin-bottom: 0.45em;
     font-size: 1.5rem !important;
     font-weight: 600;
@@ -355,19 +469,19 @@ summary:focus-visible,
     letter-spacing: -0.008em;
 
     @include mq(sm) {
-      font-size: 1.6875rem !important;
+      font-size: 1.8125rem !important;
     }
   }
 
   h3 {
-    margin-top: 2em;
+    margin-top: 1.9em;
     margin-bottom: 0.35em;
-    font-size: 1.1875rem !important;
+    font-size: 1.25rem !important;
     font-weight: 600;
     line-height: 1.3;
 
     @include mq(sm) {
-      font-size: 1.25rem !important;
+      font-size: 1.375rem !important;
     }
   }
 
@@ -385,14 +499,44 @@ summary:focus-visible,
 
   a:not([class]) {
     color: var(--es-link);
-    text-decoration-color: rgba($link-color, 0.38);
+    text-decoration-color: rgba($link-color, $es-link-rule);
     text-decoration-thickness: 1px;
     text-underline-offset: 0.18em;
-    transition: text-decoration-color 120ms ease;
+    transition: text-decoration-color 120ms ease, color 120ms ease;
 
     &:hover {
       text-decoration-color: currentColor;
     }
+  }
+
+  // Three of every five links on the site are apparatus: a citation, a glossary term, a toy model. They take
+  // the color of the text around them and a dotted rule, so that a colored link means "go somewhere" and a page
+  // of argument is not a page of blue. Hover or focus shows them as links (and, with the script, previews them).
+  a[href*="/appendix/references.html#"],
+  a[href*="/appendix/glossary.html#"],
+  a[href*="/appendix/toy-models.html#"] {
+    color: inherit;
+    text-decoration-style: dotted;
+    text-decoration-color: var(--es-text-3);
+
+    &:hover,
+    &:focus-visible {
+      color: var(--es-link);
+      text-decoration-style: solid;
+      text-decoration-color: currentColor;
+    }
+  }
+
+  a[href*="/appendix/glossary.html#"] {
+    cursor: help;
+  }
+
+  // A code such as L1 or E4, linked by the script to the glossary's tables of codes: the same quiet rule.
+  a.es-code {
+    text-decoration-line: underline;
+    text-decoration-style: dotted;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
   }
 
   // Lists: quieter markers than the theme's.
@@ -444,7 +588,7 @@ summary:focus-visible,
 
   code {
     padding: 0.12em 0.36em;
-    font-size: 0.8em;
+    font-size: 0.78em;
     font-variant-numeric: normal;
     color: var(--es-ink);
     background-color: var(--es-surface-2);
@@ -460,7 +604,7 @@ summary:focus-visible,
 
     code {
       padding: 0;
-      font-size: 0.8125rem;
+      font-size: 0.875rem;
       line-height: 1.6;
       background: none;
     }
@@ -470,13 +614,20 @@ summary:focus-visible,
     }
   }
 
-  // Displayed equations scroll sideways on a phone rather than overflow the page.
+  // Displayed equations scroll sideways on a phone rather than overflow the page; the right edge fades, which
+  // says that there is more that way.
   mjx-container[display="true"] {
     max-width: 100%;
     padding: 0.35em 0;
     margin: 1.2em 0 !important;
     overflow-x: auto;
     overflow-y: hidden;
+
+    @media (max-width: 49.99rem) {
+      padding-right: 1.75rem;
+      -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 1.75rem), transparent);
+      mask-image: linear-gradient(to right, #000 calc(100% - 1.75rem), transparent);
+    }
   }
 
   .anchor-heading svg {
@@ -489,9 +640,11 @@ summary:focus-visible,
     > summary {
       @include es-sans;
 
+      padding: 0.45rem 0;
       font-size: 0.875rem;
       font-weight: 600;
       color: var(--es-link);
+      cursor: pointer;
       list-style-position: inside;
     }
 
@@ -509,54 +662,59 @@ summary:focus-visible,
 }
 
 // ---------------------------------------------------------------------------------------------
-// 5. Page furniture: the lede, "In brief", the contents list, the reading-order line
+// 5. Page furniture: the lede, the thread note, "In brief", the contents list, the reading-order line
 // ---------------------------------------------------------------------------------------------
+//
+// A content page opens: title, the plain-words box (section 10), the page's own opening paragraph, the thread
+// note, "In brief", then the sections. Only the first of these is a filled box.
 
 .main-content {
-  // The lede: the paragraph under the page title (or under a status notice that follows the title).
+  // The lede: the page's own opening paragraph. It follows the title, or the notes and the plain-words box
+  // that follow the title.
   h1 + p,
-  h1 + blockquote.notice + p {
+  h1 + blockquote.notice + p,
+  h1 + blockquote.note + p {
     margin-top: 0;
-    font-size: 1.17em;
+    font-size: 1.06em;
     line-height: 1.56;
     color: var(--es-ink);
   }
 
-  // "In brief": the page's conclusions, set as a card.
+  // Under a box in plain words the page's own opening is the first paragraph of the argument, set as text.
+  h1 + blockquote.plain + p,
+  h1 + blockquote.notice + blockquote.plain + p,
+  h1 + blockquote.note + blockquote.plain + p {
+    margin-top: 0;
+  }
+
+  // "In brief": the page's conclusions, under a rule. The points are parallel, so they are set with dashes.
   h2#in-brief {
     @include es-eyebrow;
 
-    max-width: none;
-    padding: 1.15rem 1.4rem 0;
-    margin: 2rem 0 0;
+    max-width: $es-measure;
+    padding: 0.9rem 0 0;
+    margin: 2.2rem 0 0;
     color: var(--es-accent-ink);
-    background-color: var(--es-surface);
-    border: 1px solid var(--es-border);
-    border-bottom: 0;
-    border-radius: 10px 10px 0 0;
+    border-top: 2px solid var(--es-accent);
 
     .anchor-heading {
       display: none;
     }
 
-    + ul {
-      max-width: none;
-      padding: 0.5rem 1.4rem 1.05rem 2.75rem;
-      margin: 0 0 2rem;
-      font-size: 0.97em;
-      line-height: 1.58;
-      background-color: var(--es-surface);
-      border: 1px solid var(--es-border);
-      border-top: 0;
-      border-radius: 0 0 10px 10px;
+    + ul,
+    + p.es-claims-bar + ul {
+      max-width: $es-measure;
+      padding: 0 0 0 1.35rem;
+      margin: 0.55rem 0 2.2rem;
+      line-height: 1.55;
 
       > li {
-        margin: 0.55em 0;
+        margin: 0.5em 0;
 
         &::before {
-          margin-left: -1.35em;
+          margin-left: -1.35rem;
           color: var(--es-accent);
-          content: "\2192"; // rightwards arrow
+          content: "\2013"; // en dash
         }
       }
     }
@@ -576,7 +734,7 @@ summary:focus-visible,
     padding-left: 0;
     margin-top: 0.6rem;
     margin-bottom: 2.25rem;
-    font-size: 0.875rem;
+    font-size: 0.9375rem;
     line-height: 1.4;
     column-gap: 2rem;
 
@@ -600,7 +758,7 @@ summary:focus-visible,
 
     a {
       display: block;
-      padding: 0.28rem 0;
+      padding: 0.45rem 0;
       color: var(--es-text-2);
       text-decoration: none;
 
@@ -608,20 +766,36 @@ summary:focus-visible,
         color: var(--es-ink);
       }
     }
+
+    // On a phone the list is shorter: top-level sections only, a little closer together.
+    @media (max-width: 31.24rem) {
+      ul {
+        display: none;
+      }
+
+      a {
+        padding: 0.32rem 0;
+      }
+    }
   }
 }
 
-// The reading-order line ("Previous: ... · Next: ...") that closes each page, set as two cards.
+// The reading-order line ("Previous: ... · Next: ... · Main line ...") that closes each page, set as cards.
 // The script adds .es-pager; without it the line stays a sentence.
 .main-content p.es-pager {
   @include es-sans;
 
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.9rem;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
   max-width: none;
   margin: 0;
   font-size: 0.9375rem;
+
+  @include mq(sm) {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.9rem;
+  }
 
   a {
     @include es-card;
@@ -648,14 +822,36 @@ summary:focus-visible,
     }
   }
 
+  // On a phone the way forward comes first.
   a.es-pager-next {
-    grid-column: 2;
-    align-items: flex-end;
-    text-align: right;
+    order: -1;
   }
 
-  a.es-pager-prev {
-    grid-column: 1;
+  @include mq(sm) {
+    a.es-pager-next {
+      grid-column: 2;
+      order: 0;
+      align-items: flex-end;
+      text-align: right;
+    }
+
+    a.es-pager-prev {
+      grid-column: 1;
+    }
+  }
+
+  // The next stop on the main line, where that is not simply the next page.
+  a.es-pager-main {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.75rem;
+    align-items: baseline;
+    border-style: dashed;
+
+    > span {
+      color: var(--es-accent-ink);
+    }
   }
 }
 
@@ -678,15 +874,63 @@ footer {
 // 6. Tables and status labels
 // ---------------------------------------------------------------------------------------------
 
+// A table is text, held by rules: one above the head, one beneath it, one at the foot. Head cells are set in
+// sentence case, not capitals, because a table of physics has symbols in its heads and "r" is not "R".
 .main-content table {
+  min-width: 0;
   border-spacing: 0;
 }
 
 .table-wrapper {
-  margin: 1.5em 0 2em;
-  border: 1px solid var(--es-border);
-  border-radius: 10px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.6em 0 2.1em;
+  border: 0;
+  border-top: 1px solid var(--es-text-3);
+  border-bottom: 1px solid var(--es-border-strong);
+  border-radius: 0;
   box-shadow: none;
+
+  // A table too wide for the column scrolls sideways. A shadow at an edge says there is more that way: the two
+  // covers travel with the table and hide the shadows when it is scrolled to that end.
+  background:
+    linear-gradient(to right, var(--es-bg) 40%, transparent) left center / 2.5rem 100% no-repeat local,
+    linear-gradient(to left, var(--es-bg) 40%, transparent) right center / 2.5rem 100% no-repeat local,
+    linear-gradient(to right, var(--es-border-strong), transparent) left center / 0.9rem 100% no-repeat scroll,
+    linear-gradient(to left, var(--es-border-strong), transparent) right center / 0.9rem 100% no-repeat scroll;
+}
+
+// On a narrow screen a table of sentences needs columns wide enough to read; it scrolls sideways instead of
+// squeezing each cell to a few words a line.
+@media (max-width: 49.99rem) {
+  .main-content tr:has(> :nth-child(3)) > th,
+  .main-content tr:has(> :nth-child(3)) > td {
+    min-width: 8.5rem;
+  }
+
+  .main-content tr:has(> :nth-child(4)) > th,
+  .main-content tr:has(> :nth-child(4)) > td {
+    min-width: 10rem;
+  }
+
+  // Columns of numbers stay as narrow as their numbers.
+  .main-content tr > td[style*="text-align: right"],
+  .main-content tr > th[style*="text-align: right"] {
+    min-width: 4.5rem;
+  }
+
+  // The glossary's tables of codes: the code itself is a word or two, the meaning a sentence.
+  .main-content h2#codes-and-conventions ~ .table-wrapper tr > :first-child {
+    min-width: 3.25rem;
+  }
+
+  .main-content h2#codes-and-conventions ~ .table-wrapper tr > :nth-child(2) {
+    min-width: 7.5rem;
+  }
+
+  .main-content h2#codes-and-conventions ~ .table-wrapper tr > :nth-child(3) {
+    min-width: 14rem;
+  }
 }
 
 .main-content {
@@ -694,29 +938,37 @@ footer {
   td {
     @include es-sans;
 
-    padding: 0.65rem 0.9rem;
-    font-size: 0.84375rem !important;
+    min-width: 5.5rem;
+    padding: 0.6rem 1.4rem 0.6rem 0;
+    font-size: 0.9375rem !important;
     font-variant-numeric: tabular-nums lining-nums;
     line-height: 1.5;
+    color: var(--es-text);
     vertical-align: top;
-    background-color: var(--es-surface);
+    background: none;
     border-bottom: 1px solid var(--es-border);
     border-left: 0;
   }
 
-  thead th {
-    @include es-eyebrow;
+  th:last-child,
+  td:last-child {
+    padding-right: 0;
+  }
 
-    padding-top: 0.7rem;
-    padding-bottom: 0.7rem;
-    color: var(--es-text-3);
+  thead th {
+    padding-top: 0.6rem;
+    padding-bottom: 0.55rem;
+    font-size: 0.8125rem !important;
+    font-weight: 650;
+    letter-spacing: 0.01em;
+    color: var(--es-text-2);
     vertical-align: bottom;
-    background-color: var(--es-surface-2);
-    border-bottom: 1px solid var(--es-border);
+    border-bottom: 1px solid var(--es-border-strong);
   }
 
   tbody tr:last-of-type td {
-    padding-bottom: 0.65rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 0;
   }
 
   // The first column names the row.
@@ -726,11 +978,11 @@ footer {
 
   td code {
     font-size: 0.92em;
+    overflow-wrap: anywhere;
   }
 
-  // Tables of numbers set tight columns.
-  td[style*="text-align: right"],
-  th[style*="text-align: right"] {
+  // Columns of numbers keep each number on one line; their headings may wrap.
+  td[style*="text-align: right"] {
     white-space: nowrap;
   }
 }
@@ -746,7 +998,7 @@ footer {
 .es-status {
   @include es-sans;
 
-  display: inline-block;
+  display: inline;
   padding: 0.08em 0.5em 0.1em;
   font-size: 0.78em;
   font-weight: 650;
@@ -754,10 +1006,13 @@ footer {
   letter-spacing: 0.01em;
   white-space: nowrap;
   vertical-align: 0.06em;
+  cursor: help;
   border-radius: 999px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 
   td & {
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
   }
 }
 
@@ -777,8 +1032,14 @@ footer {
   @include es-status($es-violet, $es-violet-ink);
 }
 
+// Project inference says who is speaking, not how firm the ground is, so it takes no hue: ink on a raised
+// ground with a dashed edge. The amber is then the site's own voice and the reader's place, and nothing else.
 .main-content strong.es-status-inference {
-  @include es-status($es-amber, $es-amber-ink);
+  color: var(--es-ink);
+  background-color: var(--es-surface-2);
+  box-shadow: none;
+  outline: 1px dashed var(--es-text-3);
+  outline-offset: -1px;
 }
 
 // The legend of the five labels (a list with class .es-legend).
@@ -807,6 +1068,12 @@ footer {
 
     &::before {
       content: none;
+    }
+
+    // The label hugs its word instead of stretching across the column.
+    > .es-status {
+      display: inline-block;
+      justify-self: start;
     }
   }
 }
@@ -843,7 +1110,7 @@ footer {
     max-width: $es-measure;
     padding-left: 0.85rem;
     margin-top: 0.85rem;
-    font-size: 0.84375rem;
+    font-size: 0.875rem;
     font-style: normal;
     line-height: 1.55;
     color: var(--es-text-2);
@@ -852,6 +1119,111 @@ footer {
 
   p.es-figure > img {
     cursor: zoom-in;
+  }
+
+  // On a narrow screen a figure scaled to the column has text too small to read. It is shown at a readable
+  // size instead and scrolls sideways inside its own frame; the caption stays put.
+  @media (max-width: 49.99rem) {
+    p.es-figure:not(.es-figure-fit) {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+
+      > img {
+        width: 43rem;
+        max-width: none;
+      }
+
+      > em,
+      > .es-figure-tools,
+      > .es-figure-text {
+        position: sticky;
+        left: 0;
+        width: calc(100vw - 2.5rem);
+        max-width: $es-measure;
+      }
+
+      > em {
+        display: block;
+      }
+    }
+  }
+
+  // A figure drawn twice: wide, and stacked in one column for a narrow screen, where the wide drawing would
+  // have to scroll. Only one is shown at a time, so a screen reader meets one.
+  img.es-fig-narrow {
+    display: none;
+  }
+
+  @media (max-width: 49.99rem) {
+    img.es-fig-wide {
+      display: none;
+    }
+
+    img.es-fig-narrow {
+      display: block;
+      width: 100%;
+      max-width: 27.5rem;
+      height: auto;
+    }
+  }
+
+  // Under each figure the script adds a line: open it larger, or read its description as text.
+  .es-figure-tools {
+    @include es-sans;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.1rem;
+    align-items: baseline;
+    margin-top: 0.6rem;
+    font-size: 0.8125rem;
+    color: var(--es-text-3);
+
+    button {
+      @include es-sans;
+
+      min-height: 1.75rem;
+      padding: 0;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--es-text-2);
+      text-decoration: underline dotted;
+      text-decoration-color: var(--es-text-3);
+      text-underline-offset: 0.18em;
+      cursor: pointer;
+      background: none;
+      border: 0;
+
+      &:hover {
+        color: var(--es-ink);
+      }
+    }
+
+    .es-figure-hint {
+      display: none;
+
+      @media (max-width: 49.99rem) {
+        display: inline;
+      }
+    }
+  }
+
+  p.es-figure-fit .es-figure-hint {
+    display: none;
+  }
+
+  .es-figure-text {
+    @include es-sans;
+
+    display: block;
+    max-width: $es-measure;
+    padding: 0.7rem 0 0.2rem 0.85rem;
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    font-style: normal;
+    line-height: 1.55;
+    color: var(--es-text-2);
+    border-left: 2px dotted var(--es-border-strong);
   }
 }
 
@@ -868,7 +1240,8 @@ footer {
 // argument), .ask (questions to think about), .note, and .notice (a status notice on a provisional page).
 
 @mixin es-callout($hue, $ink, $label) {
-  border-left-color: $hue;
+  // On paper the mark colors are too pale for a rule that carries meaning, so the light scheme uses the ink step.
+  border-left-color: if($color-scheme == light, $ink, $hue);
   background-color: rgba($hue, $es-tint * 0.55);
 
   &::before {
@@ -929,7 +1302,26 @@ footer {
 }
 
 .main-content blockquote.thread {
-  @include es-callout($es-accent, $es-accent-ink, "The thread so far");
+  @include es-callout($es-accent, $es-accent-ink, "The argument so far");
+
+  max-width: $es-measure;
+  padding: 0.1rem 0 0.15rem 1.15rem;
+  margin: 1.6em 0;
+  font-size: 0.94em;
+  line-height: 1.58;
+  background: none;
+  border: 0;
+  border-left: 2px solid var(--es-accent);
+  border-radius: 0;
+
+  &::before {
+    margin-bottom: 0.35rem;
+  }
+}
+
+// Arithmetic lines up.
+.main-content blockquote.example {
+  font-variant-numeric: tabular-nums lining-nums;
 }
 
 .main-content blockquote.ask {
@@ -948,96 +1340,169 @@ footer {
 // 9. Home page and section pages
 // ---------------------------------------------------------------------------------------------
 
-// The opening of the home page.
+// The opening of the home page: the question as the headline, the answer beside it (beneath it on a narrow
+// screen), then the picture the site is named for.
 .es-hero {
   position: relative;
-  padding: 0.5rem 0 0.25rem;
-  margin-bottom: 1.5rem;
+  padding: 0.25rem 0 0;
+  margin-bottom: 2.75rem;
 
   .es-hero-kicker {
     @include es-eyebrow;
 
-    margin: 0 0 1rem;
+    margin: 0 0 1.1rem;
     color: var(--es-accent-ink);
   }
 
   h1 {
-    max-width: 46rem;
+    max-width: 44rem;
     margin: 0 0 1.1rem !important;
-    font-size: 2.375rem !important;
-    line-height: 1.08;
-    letter-spacing: -0.02em;
+    font-size: 2rem !important;
+    line-height: 1.13;
+    letter-spacing: -0.018em;
 
     @include mq(sm) {
-      font-size: 3.5rem !important;
+      font-size: 2.625rem !important;
     }
   }
 
   .es-hero-question {
-    max-width: 41rem;
-    margin: 0 0 1rem;
-    font-size: 1.32em;
-    line-height: 1.5;
+    max-width: 40rem;
+    margin: 0 0 1.25rem;
+    font-size: 1.2em;
+    line-height: 1.45;
     color: var(--es-ink);
   }
 
   .es-hero-sub {
-    max-width: 39rem;
+    @include es-sans;
+
+    max-width: 38rem;
     margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.55;
     color: var(--es-text-2);
+  }
+
+  blockquote.plain {
+    margin: 0 0 1.5rem;
+  }
+
+  // The picture: a band across the whole canvas.
+  p.es-hero-band {
+    max-width: none;
+    margin: 2.25rem 0 0;
   }
 
   img.es-hero-art {
     display: block;
     width: 100%;
     height: auto;
-    margin: 2rem 0 0;
     border-radius: 10px;
   }
 
-  .es-hero-art-note {
-    @include es-sans;
+  // The picture is drawn twice: wide, and narrow for a phone, where the wide drawing's words would be too small.
+  img.es-hero-art-wide {
+    display: none;
 
+    @include mq(sm) {
+      display: block;
+    }
+  }
+
+  img.es-hero-art-narrow {
+    max-width: 27.5rem;
+
+    @include mq(sm) {
+      display: none;
+    }
+  }
+
+  .es-hero-art-note {
     max-width: $es-measure;
-    margin: 0.7rem 0 0;
-    font-size: 0.8125rem;
-    line-height: 1.5;
-    color: var(--es-text-3);
+    margin: 0.9rem 0 0;
+    font-size: 1em;
+    line-height: 1.55;
+    color: var(--es-text);
+
+    strong {
+      font-weight: 600;
+    }
   }
 }
 
-// Buttons in the hero and elsewhere.
+// From the width at which the rail's column is free, the hero is two columns: question left, answer right.
+@media (min-width: $es-rail-at) {
+  .es-hero.es-wide {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    column-gap: 2.5rem;
+    align-items: start;
+
+    > * {
+      grid-column: 1;
+    }
+
+    > blockquote.plain {
+      grid-row: 1 / span 5;
+      grid-column: 2;
+      margin: 0.35rem 0 0;
+    }
+
+    > p.es-hero-band,
+    > .es-hero-art-note {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+// Actions under the hero: one button, then links.
 .es-actions {
   @include es-sans;
 
   display: flex;
   flex-wrap: wrap;
-  gap: 0.7rem;
-  margin: 1.6rem 0 0;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  margin: 1.5rem 0 0;
 
-  a {
+  a,
+  a:not([class]) {
     display: inline-flex;
     align-items: center;
-    padding: 0.6rem 1.05rem;
+    min-height: 2.75rem;
     font-size: 0.9375rem;
     font-weight: 600;
     line-height: 1.2;
     color: var(--es-ink);
-    text-decoration: none;
-    background-color: var(--es-surface);
-    border: 1px solid var(--es-border-strong);
-    border-radius: 999px;
-    transition: background-color 120ms ease, border-color 120ms ease;
+    text-decoration: underline;
+    text-decoration-color: var(--es-border-strong);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.3em;
+    transition: text-decoration-color 120ms ease;
+
+    &::after {
+      margin-left: 0.35em;
+      color: var(--es-accent-ink);
+      content: "\2192"; // rightwards arrow
+    }
 
     &:hover {
-      background-color: var(--es-surface-2);
+      text-decoration-color: var(--es-accent);
     }
   }
 
   a.es-primary {
+    padding: 0 1.1rem;
     color: #14110a;
+    text-decoration: none;
     background-color: var(--es-accent);
-    border-color: var(--es-accent);
+    border-radius: 999px;
+    transition: filter 120ms ease;
+
+    &::after {
+      color: inherit;
+    }
 
     &:hover {
       filter: brightness(1.08);
@@ -1063,7 +1528,7 @@ footer {
     position: relative;
     padding: 1.05rem 1.2rem 1.15rem;
     margin: 0;
-    font-size: 0.875rem;
+    font-size: 0.9375rem;
     line-height: 1.5;
     color: var(--es-text-2);
     counter-increment: es-card;
@@ -1109,6 +1574,20 @@ footer {
   }
 }
 
+// In a grid of two columns an odd last card takes the whole row, so no card sits beside an empty cell; in the
+// three-column grid of a wide page, a last card left alone does the same.
+@media (min-width: 31.25rem) and (max-width: 81.49rem) {
+  .main-content .es-cards > li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: $es-rail-at) {
+  .main-content .es-cards.es-wide > li:last-child:nth-child(3n + 1) {
+    grid-column: 1 / -1;
+  }
+}
+
 // Numbered cards: the page's number within its part, or (with .es-parts) the part's number, in the corner.
 .main-content ol.es-cards > li {
   padding-top: 2.5rem;
@@ -1126,6 +1605,110 @@ footer {
 
 .main-content ol.es-cards.es-parts > li::before {
   content: "Part " counter(es-card, upper-roman);
+}
+
+// A part's card carries the question the part answers, in italics, before its description.
+.main-content ol.es-cards.es-parts > li > em:first-of-type {
+  display: block;
+  margin: 0 0 0.4rem;
+  font-family: $es-display;
+  font-size: 1.0625rem;
+  line-height: 1.35;
+  color: var(--es-accent-ink);
+}
+
+@media (min-width: $es-rail-at) {
+  .main-content .es-cards.es-wide {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+// The three depths at which the site can be read, as three cards. The label above each title says whom it is for.
+.main-content ol.es-cards.es-depths {
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+
+  > li {
+    padding-top: 2.6rem;
+
+    &::before {
+      color: var(--es-text-3);
+    }
+
+    &:nth-child(1)::before {
+      content: "For any reader";
+    }
+
+    &:nth-child(2)::before {
+      content: "For the full case";
+    }
+
+    &:nth-child(3)::before {
+      content: "For specialists and checkers";
+    }
+  }
+}
+
+// Three turns in the argument: three cards, each a claim, how firm it is, and the page that earns it.
+.main-content ol.es-turns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+  max-width: none;
+  padding: 0;
+  margin: 1.4em 0 2.4em;
+  counter-reset: es-turn;
+
+  @media (min-width: $es-rail-at) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  > li {
+    @include es-card;
+
+    position: relative;
+    padding: 3.1rem 1.25rem 1.2rem;
+    margin: 0;
+    counter-increment: es-turn;
+
+    &::before {
+      position: absolute;
+      top: 0.95rem;
+      left: 1.25rem;
+      font-family: $es-display;
+      font-size: 1.75rem !important;
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--es-accent-ink);
+      content: counter(es-turn);
+      font-variant-numeric: lining-nums;
+    }
+
+    > p {
+      @include es-sans;
+
+      margin: 0 0 0.6rem;
+      font-size: 0.9375rem;
+      line-height: 1.55;
+      color: var(--es-text);
+    }
+
+    > p:first-child {
+      font-family: $es-display;
+      font-size: 1.25rem;
+      font-weight: 600;
+      line-height: 1.26;
+      color: var(--es-ink);
+    }
+
+    > p:last-child {
+      @include es-sans;
+
+      margin: 0.9rem 0 0;
+      font-size: 0.875rem;
+      line-height: 1.5;
+      color: var(--es-text-2);
+    }
+  }
 }
 
 // A card's title and its description are written on two lines joined by a line break; the title is
@@ -1176,9 +1759,13 @@ footer {
       margin-top: 0;
       font-family: $es-display;
       font-size: 1.3125rem;
-      font-weight: 600;
+      font-weight: 500;
       line-height: 1.3;
       color: var(--es-ink);
+
+      strong {
+        font-weight: 500;
+      }
     }
 
     > details {
@@ -1193,12 +1780,52 @@ footer {
   }
 }
 
+// The seven findings on the home page sit behind one line, since the three turns above compress them.
+.main-content details.es-findings-fold {
+  max-width: none;
+  margin: 1.2rem 0 2.4rem;
+
+  > summary {
+    @include es-sans;
+
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0 1.1rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--es-ink);
+    cursor: pointer;
+    list-style: none;
+    border: 1px solid var(--es-border-strong);
+    border-radius: 999px;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::after {
+      margin-left: 0.5rem;
+      color: var(--es-accent-ink);
+      content: "\25be"; // down-pointing triangle
+    }
+  }
+
+  &[open] > summary::after {
+    content: "\25b4"; // up-pointing triangle
+  }
+
+  > ol.es-findings {
+    margin-top: 1.2rem;
+  }
+}
+
 // A row of headline figures.
 .es-stats {
   @include es-sans;
 
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(8.25rem, 1fr));
   gap: 0;
   padding: 0;
   margin: 1.6em 0 2.2em;
@@ -1220,14 +1847,20 @@ footer {
     > strong {
       display: block;
       margin-bottom: 0.15rem;
+      font-family: $es-display;
       font-size: 1.75rem;
-      font-weight: 600;
+      font-weight: 500;
       line-height: 1.15;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.01em;
       color: var(--es-ink);
       font-variant-numeric: lining-nums proportional-nums;
     }
   }
+}
+
+.main-content ul.es-stats {
+  max-width: none;
+  padding: 0;
 }
 
 // Reading paths: a definition list of "if you are ..." and "read ...".
@@ -1240,7 +1873,7 @@ footer {
   max-width: none;
   margin: 1.4em 0 2.2em;
   font-size: 0.9375rem;
-  line-height: 1.55;
+  line-height: 1.6;
 
   @include mq(md) {
     grid-template: auto / 13.5rem 1fr;
@@ -1311,10 +1944,125 @@ footer {
 }
 
 // ---------------------------------------------------------------------------------------------
-// 10. Previews, progress, lightbox (all built by assets/js/ephemeral.js)
+// 10. Reading depth: the plain-words box and the technical-detail gists
+// ---------------------------------------------------------------------------------------------
+//
+// A page can be read at three depths. Two of them are marked; the argument itself, the page as reviewed,
+// carries no mark.
+//
+//   In plain words     a box under the title, for any reader. Written in Markdown as
+//
+//                        > **In plain words**
+//                        >
+//                        > Three to five sentences.
+//                        {: .plain }
+//
+//   Technical detail   a section a reader may skip. It is marked by one line under its heading:
+//
+//                        **Technical detail, in short:** One sentence that carries the section's result.
+//                        {: .es-gist }
+//
+// Both are text added after the pages were reviewed (research/plan/DEPTH_BRIEF.md has the rules), so both are
+// set in the sans, like the rest of the furniture, and never in the serif of the reviewed text. Depth is a
+// different thing from the status of a claim (section 6): it uses no hue of its own. The rule beside each is
+// the accent, which on this site marks the site's own voice: the thread note, these lines, the current place.
+// Nothing here is hidden or folded; with the script off the page is the same.
+
+.main-content blockquote.plain {
+  @include es-sans;
+
+  max-width: $es-measure;
+  padding: 1rem 1.3rem 1.1rem;
+  margin: 0.4rem 0 1.7rem;
+  font-size: 1.0625rem;
+  font-style: normal;
+  line-height: 1.55;
+  color: var(--es-ink);
+  background-color: var(--es-surface);
+  border: 0;
+  border-left: 3px solid var(--es-accent);
+  border-radius: 0 10px 10px 0;
+
+  > p {
+    margin: 0;
+  }
+
+  // The label is the block's first line, typed in the Markdown so that it is there with styles off.
+  > p:first-child {
+    margin-bottom: 0.45rem;
+
+    > strong:first-child {
+      @include es-eyebrow;
+
+      color: var(--es-accent-ink);
+    }
+  }
+}
+
+.main-content p.es-gist {
+  @include es-sans;
+
+  max-width: $es-measure;
+  padding: 0.05rem 0 0.1rem 1.15rem;
+  margin: 0.5rem 0 1.4rem;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--es-ink);
+  border-left: 2px solid var(--es-accent);
+
+  > strong:first-child {
+    @include es-eyebrow;
+
+    margin-right: 0.3rem;
+    color: var(--es-text-3);
+  }
+
+  // "Skip this section", added by the script.
+  .es-skip {
+    margin-left: 0.5rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--es-text-2);
+    text-decoration: underline dotted;
+    text-decoration-color: var(--es-text-3);
+    text-underline-offset: 0.18em;
+    white-space: nowrap;
+
+    &:hover {
+      color: var(--es-ink);
+    }
+  }
+}
+
+// In the glossary, an entry that is hard from its first clause opens with a line in plain words:
+//
+//   **In plain words:** One sentence.
+//   {: .es-gloss }
+.main-content p.es-gloss {
+  @include es-sans;
+
+  max-width: $es-measure;
+  padding: 0.05rem 0 0.1rem 1.15rem;
+  margin: 0.35rem 0 0.9rem;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--es-ink);
+  border-left: 2px solid var(--es-accent);
+
+  > strong:first-child {
+    @include es-eyebrow;
+
+    margin-right: 0.3rem;
+    color: var(--es-accent-ink);
+  }
+}
+
+// ---------------------------------------------------------------------------------------------
+// 11. Built by assets/js/ephemeral.js: progress, rail, previews, lightbox, the claims tally, switches
 // ---------------------------------------------------------------------------------------------
 
-// A thin line under the top edge showing how far down the page the reader is.
+// A thin line under the top edge showing how far down the page the reader is. Where the rail shows, the rail
+// already says it, so the line is for narrower screens.
 .es-progress {
   position: fixed;
   top: 0;
@@ -1326,6 +2074,133 @@ footer {
   background: var(--es-accent);
   transform: scaleX(0);
   transform-origin: 0 50%;
+
+  @media (min-width: $es-rail-at) {
+    display: none;
+  }
+}
+
+// Under "In brief": how many of the page's main claims carry each status label, counted from its own table.
+// The theme sets "h2 + p" flush to its heading; the tally needs its own offsets, so it names the heading too.
+.main-content h2#in-brief + p.es-claims-bar {
+  margin-top: 0.4rem;
+
+  @include mq(md) {
+    margin-top: -1.15rem;
+  }
+}
+
+.main-content p.es-claims-bar {
+  @include es-sans;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.75rem;
+  align-items: baseline;
+  max-width: $es-measure;
+  padding: 0;
+  margin: 0.5rem 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--es-text-2);
+
+  // On a wide screen the tally sits on the "In brief" rule itself, at its right end, so it adds no band.
+  @include mq(md) {
+    justify-content: flex-end;
+    padding-left: 6rem;
+  }
+
+  .es-claims-label {
+    @include es-eyebrow;
+
+    color: var(--es-text-3);
+  }
+
+  .es-claims-count {
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+
+  > a {
+    margin-left: auto;
+    font-weight: 600;
+    color: var(--es-text-2);
+    text-decoration: underline dotted;
+
+    @include mq(md) {
+      margin-left: 0.25rem;
+    }
+
+    text-decoration-color: var(--es-text-3);
+    text-underline-offset: 0.18em;
+
+    &:hover {
+      color: var(--es-ink);
+    }
+  }
+}
+
+// A section marked as technical detail carries a small tag in the contents list and in the rail.
+ul#markdown-toc a.es-toc-detail::after,
+.es-rail a.es-toc-detail::after {
+  display: inline-block;
+  padding: 0 0.3rem;
+  margin-left: 0.45rem;
+  font-size: 0.625rem;
+  font-weight: 650;
+  line-height: 1.5;
+  letter-spacing: 0.06em;
+  color: var(--es-text-3);
+  text-transform: uppercase;
+  vertical-align: 0.08em;
+  content: "detail";
+  border: 1px solid var(--es-border-strong);
+  border-radius: 3px;
+}
+
+// The color scheme switch: three choices, in the page header (inside the menu on a narrow screen).
+.es-scheme {
+  @include es-sans;
+
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  align-self: center;
+  padding: 2px;
+  margin: 0 1rem;
+  background-color: var(--es-surface);
+  border: 1px solid var(--es-border);
+  border-radius: 999px;
+
+  button {
+    @include es-sans;
+
+    min-height: 1.75rem;
+    padding: 0 0.7rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--es-text-3);
+    cursor: pointer;
+    background: none;
+    border: 0;
+    border-radius: 999px;
+
+    &:hover {
+      color: var(--es-ink);
+    }
+
+    &[aria-pressed="true"] {
+      color: var(--es-ink);
+      background-color: var(--es-surface-2);
+      box-shadow: inset 0 0 0 1px var(--es-border-strong);
+    }
+  }
+}
+
+// Inside the theme's header the search field takes the free width and the switch sits at the right.
+.main-header .es-scheme {
+  margin-left: auto;
 }
 
 // The "On this page" rail.
@@ -1338,7 +2213,7 @@ footer {
     @include es-sans;
 
     position: fixed;
-    top: 6.25rem;
+    top: 5.9rem;
     bottom: 2rem;
     left: calc((100% - #{$es-trio}) / 2 + #{$nav-width + $content-width + $es-rail-gap});
     display: block;
@@ -1382,6 +2257,15 @@ footer {
         color: var(--es-ink);
         border-left-color: var(--es-accent);
       }
+    }
+
+    // A long heading takes two lines at most; the full heading is on the page.
+    li > a {
+      display: -webkit-box;
+      overflow: hidden;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
     }
   }
 
@@ -1438,6 +2322,29 @@ footer {
   a {
     color: var(--es-link);
   }
+
+  p + p {
+    margin-top: 0.5rem;
+  }
+
+  // A glossary entry's line in plain words, shown before the entry proper.
+  .es-preview-plain {
+    color: var(--es-ink);
+
+    strong:first-child {
+      @include es-eyebrow;
+
+      margin-right: 0.3rem;
+      color: var(--es-accent-ink);
+    }
+  }
+
+  // Shown where a preview was opened by a tap: the way on to the entry itself.
+  .es-preview-go {
+    display: block;
+    margin-top: 0.6rem;
+    font-weight: 600;
+  }
 }
 
 // A figure opened large.
@@ -1464,6 +2371,16 @@ dialog.es-lightbox {
     border-radius: 8px;
   }
 
+  .es-lightbox-caption {
+    @include es-sans;
+
+    max-width: $es-measure;
+    margin: 0.75rem 0.25rem 0.25rem;
+    font-size: 0.875rem;
+    line-height: 1.55;
+    color: var(--es-text-2);
+  }
+
   form {
     position: sticky;
     top: 0;
@@ -1487,9 +2404,32 @@ dialog.es-lightbox {
   }
 }
 
+// On a narrow screen the script folds the page's contents list under a "Contents" line.
+.main-content details.es-toc-fold {
+  max-width: $es-measure;
+  margin: 1.6rem 0 2rem;
+  border-top: 1px solid var(--es-border);
+  border-bottom: 1px solid var(--es-border);
+
+  > summary {
+    @include es-eyebrow;
+
+    min-height: 2.75rem;
+    padding: 0.85rem 0;
+    color: var(--es-text-3);
+  }
+
+  ul#markdown-toc {
+    margin: 0 0 1rem;
+  }
+}
+
 // ---------------------------------------------------------------------------------------------
-// 11. Print and reduced motion
+// 12. Print and reduced motion
 // ---------------------------------------------------------------------------------------------
+//
+// Paper gets the light scheme: _includes/head_custom.html links the light stylesheet for print as well as for
+// readers who prefer light, so the colors below need no restating. This only removes what paper cannot use.
 
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -1505,18 +2445,62 @@ dialog.es-lightbox {
   .es-progress,
   .es-rail,
   .es-preview,
-  .es-actions {
+  .es-actions,
+  .es-scheme,
+  .es-claims-bar > a,
+  .es-figure-tools,
+  .es-skip {
     display: none !important;
+  }
+
+  html,
+  body,
+  .side-bar,
+  .site-header,
+  .main,
+  .main-content-wrap {
+    background: #fff !important;
   }
 
   .main-content {
     font-size: 11pt;
   }
 
+  .main-content blockquote.plain {
+    background: none;
+    border: 1px solid #c9c8c0;
+    border-left: 3px solid #8a5600;
+  }
+
+  // "In brief" stays with its first points; the list itself may run on to the next page, a point at a time.
   .main-content h2#in-brief,
-  .main-content h2#in-brief + ul,
+  .main-content h2#in-brief + ul > li,
+  .main-content h2#in-brief + p.es-claims-bar + ul > li,
   .table-wrapper,
   .main-content blockquote {
     break-inside: avoid;
+  }
+
+  .main-content p.es-claims-bar {
+    break-after: avoid;
+  }
+
+  // A folded contents list is a control, and paper has none.
+  .main-content details.es-toc-fold {
+    display: none;
+  }
+
+  .main-content h2,
+  .main-content h3 {
+    break-after: avoid;
+  }
+
+  // A printed page is narrower than the switch to the stacked drawings, but wide enough for the full ones.
+  .main-content img.es-fig-wide {
+    display: block !important;
+  }
+
+  .main-content img.es-fig-narrow {
+    display: none !important;
   }
 }

@@ -35,17 +35,24 @@ kramdown:
     block:
       line_numbers: false
 
-# Every page uses the theme's default layout unless it says otherwise.
+# Every page uses the theme's default layout unless it says otherwise. The second rule keeps that layout
+# away from the theme's own files under assets/: without it the theme's navigation stylesheet
+# (assets/css/just-the-docs-head-nav.css) is wrapped in a web page and browsers cannot read it.
 defaults:
   - scope:
       path: ""
     values:
       layout: default
+  - scope:
+      path: "assets"
+    values:
+      layout: none
 
 # Theme options
 search_enabled: true
+# Search results point at sections down to level 3, so that a search for a glossary term lands on its entry.
 search:
-  heading_level: 2
+  heading_level: 3
   previews: 3
   preview_words_before: 5
   preview_words_after: 10
@@ -54,15 +61,16 @@ enable_copy_code_button: true
 nav_sort: case_insensitive
 back_to_top: true
 back_to_top_text: "Back to top"
-# The site opens in its own dark color scheme, _sass/color_schemes/ephemeral.scss. For the light one, set this to
-# ephemeral-light, redraw the figures to match with: python3 tools/make_figures.py --theme light  and change the
-# color-scheme and theme-color meta tags in _includes/head_custom.html. The theme's stock "dark" and "light"
-# schemes also work. The site's own styles are in _sass/custom/custom.scss.
+# The site has two color schemes of its own: dark (_sass/color_schemes/ephemeral.scss), which the main stylesheet
+# is compiled with, and light (ephemeral-light.scss), compiled into a second stylesheet. A reader gets the light
+# one when their device asks for light, or when they choose it with the switch in the page header; print is
+# always light; the figures carry both sets of colors and follow. To open dark on every device, whatever it asks
+# for, set color_scheme_follows_device to false: the switch stays. The site's own styles are in
+# _sass/custom/custom.scss.
 color_scheme: ephemeral
+color_scheme_follows_device: true
 
-# Diagrams written as ```mermaid code blocks
-mermaid:
-  version: "10.9.3"
+# Mermaid diagrams are not used on this site, so the theme's Mermaid script is not configured (and not loaded).
 
 # The footer text lives in _includes/footer_custom.html, and the note at the foot of the sidebar in
 # _includes/nav_footer_custom.html, so their links work from every page.

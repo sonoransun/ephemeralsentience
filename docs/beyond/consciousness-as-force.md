@@ -8,9 +8,14 @@ description: "What a force or field of consciousness would have to be, what prec
 # A fundamental force of consciousness?
 {: .no_toc }
 
+> **In plain words**
+>
+> Does the mind act on matter through a force of its own? As far as the evidence goes, the best-designed direct tests of mind acting on random physical events have not confirmed the claimed effects. Precise measurements tightly limit a new force on ordinary matter at everyday distances, and laboratory tests limit it only loosely at the scale of molecules. These measurements do not cover a force that depends on how matter is organized. On this site's reading, matter whose effects only add up lacks interactions whose effects do more than add up, and neurons already supply them.
+{: .plain }
+
 Some answers to the seed question hold that mind acts on matter through a force or field of its own. Taken literally, the idea splits into three proposals that change physics in different ways: a new interaction that pushes on particles, a bias on the outcomes of quantum events, and a law under which conscious states make quantum superpositions collapse. Precision physics bounds the first tightly at everyday ranges and, in laboratory tests, only loosely at molecular ones, and collider data constrain it further if it couples to ordinary particles; a force tied to how matter is organized is not covered by these tests. No-signaling and a negative experimental record weigh against the second, and the third is speculative, though its authors argue it can be tested in principle.
 
-> [Patterns from beyond the physical](platonic-ingression.md) ended on a question its author leaves open: is there a "force" pulling patterns from the Platonic space? This page takes the word literally: what would a force of consciousness have to be for physics to test it?
+> [Patterns from beyond the physical](platonic-ingression.md) passed one question to this page, a question Michael Levin leaves open: is there a "force" pulling patterns from the Platonic space? This page takes the word literally: what would a force of consciousness have to be for physics to test it?
 {: .thread }
 
 ## In brief
@@ -89,6 +94,9 @@ What these experiments test is narrow: forces between neutral bulk bodies that c
 
 ### Energy accounting in living bodies
 
+**Technical detail, in short:** In the historical test of the objection that a mental force would create energy from nothing, the body's total energy intake and output matched to about 1 part in 10,000. Such balances show only a long-run average.
+{: .es-gist }
+
 The traditional objection is that a mental force would create energy from nothing, and the historical test was calorimetry. Atwater and Benedict set out to show "that the law of the conservation of energy obtains in the body". Over 143 days of experiments on four men, energy income was 497,805 kcal and outgo 497,752 kcal, "about 1 in 10,000", though in one subject's early experiments single days differed by as much as 9.1 percent. Any unmeasured energy of mental work, they concluded, "must either have been extremely minute" or of a kind physics had not revealed ([Atwater and Benedict 1903](../appendix/references.md#atwater1903)). Broad noted that such balances "can tell us only what happens on the average over a long time" ([Broad 1925](../appendix/references.md#broad1925)). In a modern whole-room calorimeter, four repeat measurements of one woman's resting expenditure (about 76 W) agreed to within about ±1.2 W, a spread that includes her own variation; acetone-burning checks put the instrument's accuracy at about 3 percent ([Mähler et al. 2023](../appendix/references.md#mahler2023)).
 
 ### What conservation does and does not exclude
@@ -120,6 +128,9 @@ Cortex amplifies small events. One extra spike in one neuron of rat barrel corte
 
 ### The proposals
 
+**Technical detail, in short:** One proposal lets intention change the probabilities quantum theory gives for outcomes (by the Born rule), and another leaves them alone. The first would break that rule, and the second rests on a rule physics does not supply.
+{: .es-gist }
+
 Quantum theory gives only the probabilities of outcomes, by the Born rule, and a mind might act in that gap. In the Beck and Eccles model, vesicle release is triggered by quantum tunneling, and intention acts "by momentary increases of the probability of vesicular emission" ([Beck and Eccles 1992](../appendix/references.md#beck1992)). If intention changes those probabilities, that is a departure from the Born rule. Libet reports that "Eccles admitted that such a process was not testable" ([Libet 2006](../appendix/references.md#libet2006)), and the Stanford Encyclopedia judges that it leaves mental causation "as a mere claim" ([Atmanspacher 2024](../appendix/references.md#atmanspacher2020)).
 
 Stapp's version leaves the probabilities of outcomes alone and lets mental effort "do nothing but control 'attention density'", the rate at which quantum yes-or-no questions are put to the brain. By the quantum Zeno effect (frequent measurement freezes a state) this holds a template for action in place; the authors grant that attention density "is not controlled by any physical rule of orthodox contemporary quantum theory" ([Schwartz et al. 2005](../appendix/references.md#schwartz2005)). Georgiev argues that decoherence defeats the mechanism if the mind acts only locally and obeys the Born rule; his simulations find that the Zeno effect "breaks down for timescales greater than the brain decoherence time" ([Georgiev 2012](../appendix/references.md#georgiev2012); [Georgiev 2015](../appendix/references.md#georgiev2015)). The Stanford Encyclopedia judges that Stapp's approach "still lacks empirical confirmation" ([Atmanspacher 2024](../appendix/references.md#atmanspacher2020)). Both proposals are compared with other quantum theories on [Quantum theories of mind](../consciousness/quantum-mind.md).
@@ -130,7 +141,7 @@ Standard quantum mechanics forbids using [entanglement](../appendix/glossary.md#
 
 **Project inference.** Alice and Bob share entangled pairs whose outcomes are perfectly anticorrelated along one axis; each sees "up" half the time. If Alice's intention raised her chance of "up" to 60%, Bob would see "down" 60% of the time, and by counting he could tell whether Alice was intending, at any distance and with no delay. The general results agree. The linear structure of quantum dynamics follows from the Born rule plus no-signaling ([Simon et al. 2001](../appendix/references.md#simon2001)), and in deterministic hidden-variable theories any departure from Born-rule statistics permits instantaneous signals at the statistical level ([Valentini 2002](../appendix/references.md#valentini2002)). This holds generically, not absolutely: some nonlinear schemes avoid signaling by changing a premise ([Kent 2005](../appendix/references.md#kent2005); [Kaplan and Rajendran 2022](../appendix/references.md#kaplan2022)), though a 2025 analysis finds that the class of nonlinear dynamics it studies permits signaling "in general" ([Bielińska et al. 2025](../appendix/references.md#bielinska2025)). A bias confined to systems with no distant entangled partner would not signal, so a proponent must explain why a mind's bias respects that boundary. The theorem is set out on [Entanglement and entangled ensembles](../physics/entanglement.md).
 
-> **How many pairs would a message take?** Suppose, with the paragraph above, that intention could raise Alice's chance of "up" from 50% to 60%, and that she and Bob share 400 anticorrelated pairs.
+> **How many pairs would a message take?** Suppose, with the paragraph above, that intention could raise Alice's chance of "up" from 50% to 60%, and that she and Bob share 400 anticorrelated pairs. The example assumes that the bias changes Alice's results while the pairs stay perfectly anticorrelated.
 >
 > - If Alice does nothing, Bob expects 200 "down" results, and chance alone moves that count by about √(400 × 0.5 × 0.5) = 10 either way.
 > - If Alice intends "up" throughout, Bob expects 400 × 0.6 = 240 "down" results, give or take about √(400 × 0.6 × 0.4) ≈ 9.8.
@@ -146,6 +157,9 @@ Direct tests of mind on matter are negative where the designs are strongest, and
 - **The double slit.** Radin and colleagues reported that attention reduced an interference measure over 250 sessions, z = −4.36 ([Radin et al. 2012](../appendix/references.md#radin2012)). A commissioned 10,000-trial replication by the same investigator "was unable to confirm the original results", and a sham run with no participants gave a significant false positive ([Walleczek and von Stillfried 2019](../appendix/references.md#walleczek2019)). Radin's group replies that the sham result was one of eight comparisons and vanishes after correction for multiple testing, and cites 11 of 28 related experiments that reached significance ([Radin et al. 2020](../appendix/references.md#radin2020)). An independent re-analysis of the group's online double-slit data found small anomalies in the predicted direction but also smaller ones in the control data, and concluded that the dataset "does not provide strong evidence of mind-matter interaction" ([Tremblay 2019](../appendix/references.md#tremblay2019)).
 
 ## Reading three: a collapse law
+
+**Technical detail, in short:** A proposed law tied to consciousness adds no force but changes the basic quantum equation. Its most careful authors explore it without endorsing it, how testable it is remains disputed, and no experiment has tested their version.
+{: .es-gist }
 
 The third reading adds no force. It changes the rule by which superpositions become definite outcomes, tying [objective reduction](../appendix/glossary.md#objective-reduction) to conscious states.
 
@@ -225,4 +239,4 @@ The seed question asks whether kinetic, linear dynamics can engender consciousne
 
 ---
 
-Previous: [Patterns from beyond the physical](platonic-ingression.md) · Next: [Consciousness as fundamental, without a force](consciousness-as-fundamental.md)
+Previous: [Patterns from beyond the physical](platonic-ingression.md) · Next: [Consciousness as fundamental, without a force](consciousness-as-fundamental.md) · Main line resumes at: [The brain under anesthesia](../evidence/anesthesia-brain.md)

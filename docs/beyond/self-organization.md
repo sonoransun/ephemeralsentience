@@ -8,6 +8,11 @@ description: "Whether nature organizes itself toward life and mind, what self-or
 # Self-organization to realization
 {: .no_toc }
 
+> **In plain words**
+>
+> Matter organizes itself, as living cells and brains do: what does that take, and does anything drive it toward mind? Every established form of self-organization needs energy flowing through it, parts that act on one another, and effects that do more than add up. On this site's reading, the evidence neither requires a separate drive toward mind nor excludes one stated as a principle about the history of the universe as a whole. Where nothing interacts, or where effects only add up, a system with finitely many variables cannot organize itself this way: it can only carry organization made elsewhere.
+{: .plain }
+
 Matter organizes itself: convection cells, chemical stripes, living cells and brains build and keep order that no outside hand imposes. This page asks what that requires of the dynamics, whether any further drive points the process toward mind, and what "realization" could mean. The short answer is that self-organization is real, that it needs what kinetic, linear dynamics lacks, and that none of the modern scientific proposals for a law of increasing complexity names mind as its destination.
 
 > The last two pages weighed a force of consciousness and views that make consciousness fundamental without one. This page takes a third idea, that nature tends toward mind, and tests it against [what kinetic, linear dynamics can and cannot do](../physics/kinetic-and-linear.md).
@@ -76,6 +81,9 @@ Every one of these uses a reservoir designed for the purpose: chosen channels th
 
 ## Proposed laws of increasing complexity
 
+**Technical detail, in short:** In their own terms, none of the modern scientific proposals for a law of increasing complexity adds a new force or names mind as the goal. As laws, these proposals are disputed.
+{: .es-gist }
+
 Several authors propose that evolving systems tend, as a matter of law, toward more complexity or function. In their own terms none adds a force, and none names mind as the goal.
 
 Stuart Kauffman argued that "self-organization plays an important role in the Darwinian process of natural selection" ([Kauffman 1993](../appendix/references.md#kauffman1993)); his candidate "fourth law", that biospheres expand "as fast as is possible while maintaining the rough diversity of what already exists", he calls "My hoped for law" ([Kauffman 2005](../appendix/references.md#kauffman2005)). Wong and colleagues propose that functional information increases "if many different configurations of the system undergo selection for one or more functions" ([Wong et al. 2023](../appendix/references.md#wong2023)). "The transition to consciousness" appears in their paper only as one example of higher information processing, and their reply to critics disclaims any goal: "Information is no more an agent of evolution than mass is an agent of gravity" ([Wong et al. 2024](../appendix/references.md#wong2024reply)). Root-Bernstein writes that "there is no evidence that biotic evolution is progressive or globally directional" ([Root-Bernstein 2024](../appendix/references.md#rootbernstein2024)). Lynch, whose two exemplar targets are the Wong paper and assembly theory, says the indices being promoted are "devoid of meaning", a charge aimed mainly at the assembly measure ([Lynch 2025](../appendix/references.md#lynch2025)). McShea and Brandon's zero-force evolutionary law is a tendency toward more diversity and complexity that "acts whether natural selection is present or not" ([McShea and Brandon 2010](../appendix/references.md#mcshea2010)); it says nothing about mind.
@@ -87,6 +95,9 @@ Physicists offer thermodynamic versions. England derived a lower bound on the he
 These proposals are **Contested** as laws. **Project inference:** all describe driven, open systems, so none operates in the kinetic, linear regime.
 
 ## From self-maintenance to mind
+
+**Technical detail, in short:** On one account that links self-organization to mind through self-maintenance (the free-energy principle), self-organization yields mind only under further conditions. That principle is itself disputed.
+{: .es-gist }
 
 A second family links self-organization to mind through self-maintenance, and the step from "keeps itself going" to "is aware" is where it needs most care.
 
@@ -182,4 +193,4 @@ The seed question asks whether kinetic and linear dynamics can engender consciou
 
 ---
 
-Previous: [Consciousness as fundamental, without a force](consciousness-as-fundamental.md) · Next: [What the Sun supplies](sun.md)
+Previous: [Consciousness as fundamental, without a force](consciousness-as-fundamental.md) · Next: [What the Sun supplies](sun.md) · Main line resumes at: [The brain under anesthesia](../evidence/anesthesia-brain.md)

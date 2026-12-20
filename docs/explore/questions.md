@@ -20,7 +20,7 @@ These questions are for a seminar, a reading group or an argument with yourself.
 
 A plan that has room for disagreement works better than one that aims at a conclusion.
 
-- **Before.** Everyone reads one part, or one of the [reading paths](index.md#reading-paths), and marks one claim labeled Project inference that they doubt.
+- **Before.** Everyone reads one part, or one of the [reading paths](index.md#reading-paths), and marks one claim labeled Project inference (the site's own reasoning, which no published author stands behind in this form) that they doubt.
 - **First half.** Take two or three questions from the part's list. For each, ask first what would count as an answer: an experiment, a proof, a definition, or a decision.
 - **Second half.** Go round the marked claims. For each, find the sentence in the page's claims table, read its stated basis, and decide as a group whether the label is right, one step too strong or one step too weak.
 - **After.** Run one experiment from [Experiments with the toy models](lab.md), or follow one of the [Trails through the sources](trails.md) to a primary source and compare what it says with what the page says it says.
@@ -41,7 +41,7 @@ After [The question](../question/index.md).
 
 After [Physics](../physics/index.md).
 
-- A finite linear system cannot compute exclusive-or, keep a bit or keep time. Rewritten in infinitely many variables, any dynamics is linear. Which fact is the physical one, and what decides which variables are a system's own?
+- A finite linear system cannot compute the exclusive-or of its inputs, store a bit in two stable states or sustain a rhythm of its own. Rewritten in infinitely many variables, any dynamics is linear. Which fact is the physical one, and what decides which variables are a system's own?
 - The billiard-ball computer is universal and hopelessly fragile. Is fragility a practical nuisance or part of what the example teaches about computation in matter?
 - Entanglement that a classical ensemble reproduces exactly is, on this site, still entanglement. Is that the right way to talk? What would be lost by reserving the word for the kind with no classical model?
 - "The interactions that let a system act are the interactions that dilute its entanglement." State the strongest counterexample you can, and say whether it is a counterexample or an exception that the claim already allows.
@@ -88,7 +88,7 @@ After [Synthesis](../synthesis/index.md).
 - The verdict is "open", with a default. Is a default the same as a conclusion? What would the site have to find before it said "closed"?
 - The ephemeral sentience hypothesis is a conditional that the site examines and does not endorse. Is a hypothesis that nobody holds worth stating? What does stating it accomplish?
 - If entanglement in a brain had to be remade continually by classical processes, which would deserve to be called the basis of experience: the entanglement, or the processes that remake it?
-- Two hypotheses in this part were put to the site, and both are judged Speculative. What is the difference between a hypothesis that is unsupported and one that is refuted, and which parts of each fall on which side?
+- Two hypotheses in this part were put to the site by its owner and judged part by part. The constellation hypothesis is called Speculative taken whole. The thread hypothesis is called Speculative only in its third part: its first is rated Supported, with disputes about scope, and its second Established in engineered systems but not shown in tissue. What is the difference between a hypothesis that is unsupported and one that is refuted, and which parts of each fall on which side?
 - A pattern kept only by being remade, and a record that nothing reads back: is either of these the same thing lasting? Does a subject need anything to last?
 - The families give opposite verdicts on the same machines. Suppose you had to set policy this year. Which family's being wrong would you least want to be responsible for?
 - Brevity by itself does not settle the moral weight of a short-lived subject. What else would you need to know?

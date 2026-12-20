@@ -8,6 +8,14 @@ description: "What Gödel, Escher, Bach says about self-reference and the self, 
 # Strange loops: Gödel, Escher, Bach
 {: .no_toc }
 
+> **Not independently reviewed.** This page was added on 6 December 2026, after the rest of the site had been reviewed. Its new sources were checked once, the book it presents was read only in short fragments, and no second reader has checked the page against the research record. [Status and future evaluation](../appendix/status.md#five-pages-added-on-6-december-2026) says what was read and what to check first.
+{: .note }
+
+> **In plain words**
+>
+> Whether Hofstadter's account of the self as a strange loop also shows why a self should feel like anything is disputed, and it cites no experiment. On this site's reasoning, a strange loop needs thresholds, memory and feedback, so matter that only moves, and whose effects only add up, cannot host one. His book Gödel, Escher, Bach answers, on this site's reading, that a self needs nothing quantum: the right organization is enough.
+{: .plain }
+
 In 1979 Douglas Hofstadter's *Gödel, Escher, Bach* proposed that a self arises when a system of symbols becomes rich enough to represent itself, a pattern he called a [strange loop](../appendix/glossary.md#strange-loop). It is the best-known statement of the view that the right organization is enough for a self, with no new physics. This page sets out the book's concepts, states what Gödel's theorems do and do not show, and places the strange loop among this site's regimes: it needs thresholds, memory and feedback, nothing quantum, and it inherits the questions that functionalism faces.
 
 > [Function or substrate](function-or-substrate.md) ended with behavior unable to tell a loop from its loop-free twin. One famous book stakes the self on a loop of a special kind. This page asks what that loop is, and whether it needs anything quantum.
@@ -214,4 +222,4 @@ The book also carries a warning about Gödel. The theorems concern formal system
 
 ---
 
-Previous: [Function or substrate](function-or-substrate.md) · Next: [Quantum theories of mind](quantum-mind.md)
+Previous: [Function or substrate](function-or-substrate.md) · Next: [Quantum theories of mind](quantum-mind.md) · Main line resumes at: [Beyond mechanism](../beyond/index.md)

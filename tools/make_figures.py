@@ -3,16 +3,23 @@
 
 Run from the repository root:
 
-    python3 tools/make_figures.py                  # all figures, dark (the site's default color scheme)
+    python3 tools/make_figures.py                  # all figures, each following the reader's color scheme
     python3 tools/make_figures.py dilution         # only figures whose name contains "dilution"
-    python3 tools/make_figures.py --theme light    # the same figures on a light surface
+    python3 tools/make_figures.py --theme dark     # the same figures on the dark surface only
+    python3 tools/make_figures.py --theme light    # the same figures on the light surface only
     python3 tools/make_figures.py --out DIR        # write them somewhere else (to look before replacing)
+
+By default each figure is one file that carries both sets of colors: it is drawn twice, dark and light, and
+the two drawings (which differ only in their colors) are merged, with the colors as custom properties that a
+prefers-color-scheme query switches. A figure shown through <img> evaluates that query itself, so the figures
+follow the page with no script. The page's own switch can also force one scheme by adding #es-light or
+#es-dark to the figure's address. A renderer that knows none of this shows the dark drawing.
 
 There are three kinds of figure, and the difference matters for trusting them.
 
 1. Charts drawn from a toy model. Each is built from the JSON the model prints with --json, so the picture
    cannot drift from the numbers: kinetic-vs-coupled (m01), beam-splitter (m02), free-fermion-growth (m04),
-   sudden-death, regeneration and hero (m05), linear-limits (m06), bell-correlations (m07), period-doubling
+   sudden-death, regeneration and hero, with hero-narrow, the same picture drawn for phones (m05), linear-limits (m06), bell-correlations (m07), period-doubling
    (m08; its left panel is the logistic map computed here, its marked values are the model's), unfolding (m09,
    from the model's own edge lists), squeezing-bell (m10), dilution and monogamy-random (m11), parahydrogen (m12).
 2. Charts drawn from values typed in below, each with a comment naming the page or the research-record key it
@@ -24,19 +31,22 @@ There are three kinds of figure, and the difference matters for trusting them.
 
 Standard library only; the output is static SVG.
 
-Style: one surface (dark by default, to match the site's dark color scheme; light on request),
+Style: one surface in each scheme (dark and light, matching the site's two color schemes),
 thin 2px lines, hairline grid, a legend whenever there are two or more series, a few direct labels,
 and text in ink colours (never in the series colour). Series colours are the first slots of a
 palette checked for colour-vision-deficiency separation, with a separate step of the same hues for
-each surface; ordered families use a single-hue ramp. In the diagrams the four series colours stand,
-in order, for the four families of answer.
-Every chart has a data table beside it on the site, because a static image
-cannot offer hover read-outs.
+each surface; ordered families use a single-hue ramp. In the family diagrams (ladder, four-families,
+argument-map, six-ways and their kin) the four series colours stand, in order, for the four families
+of answer; unity-argument uses them for status, and the pictorial diagrams use blue for links and
+orange for records. Every chart but two has a data table beside it somewhere on the site, because a
+static image cannot offer hover read-outs; pci has its numbers in the paragraph above it, and the
+hero's arithmetic is on the page it illustrates.
 """
 
 import json
 import math
 import pathlib
+import re
 import subprocess
 import sys
 
@@ -47,19 +57,20 @@ OUT = ROOT / "docs" / "assets" / "figures"
 # Each theme is a complete set of colors. SERIES are categorical slots 1 to 4 in fixed order; RAMP is one hue
 # in four steps for ordered families, running from the step that recedes into the surface (the lowest value)
 # to the step that stands out most. REFERENCE draws reference lines (bounds, thresholds).
-# Both themes were checked with the data-viz palette validator against their own surface.
+# Both themes' series pass every check of the data-viz palette validator against their own surface (contrast of
+# each series with the surface at least 3:1, lightness band, chroma floor, color-vision and normal-vision separation).
 THEMES = {
     "dark": {
-        "SURFACE": "#1a1a19", "INK": "#f0efec", "INK_SECONDARY": "#c3c2b7", "INK_MUTED": "#898781",
+        "SURFACE": "#1a1a19", "INK": "#f0efec", "INK_SECONDARY": "#c3c2b7", "INK_MUTED": "#8f8d86",
         "GRID": "#2c2c2a", "AXIS": "#383835", "BORDER": "#313130", "RAISED": "#232321", "ACCENT": "#e2a93f",
         "SERIES": ["#3987e5", "#d95926", "#199e70", "#c98500"],
-        "RAMP": ["#184f95", "#2a78d6", "#6da7ec", "#b7d3f6"],
+        "RAMP": ["#184f95", "#2874d0", "#6da7ec", "#b7d3f6"],
         "REFERENCE": "#898781",
     },
     "light": {
         "SURFACE": "#fcfcfb", "INK": "#0b0b0b", "INK_SECONDARY": "#52514e", "INK_MUTED": "#6f6d68",
         "GRID": "#e1e0d9", "AXIS": "#c3c2b7", "BORDER": "#e4e3dd", "RAISED": "#f3f2ee", "ACCENT": "#b87400",
-        "SERIES": ["#2a78d6", "#eb6834", "#1baf7a", "#eda100"],
+        "SERIES": ["#2a78d6", "#eb6834", "#199e70", "#c68300"],
         "RAMP": ["#86b6ef", "#3987e5", "#1c5cab", "#0d366b"],
         "REFERENCE": "#898781",
     },
@@ -266,15 +277,28 @@ def decade(exponent):
     return "10" + str(exponent).translate(SUPERSCRIPT)
 
 
-def figure(width, height, title, subtitle, body, description):
-    """Wrap panels in a complete SVG document."""
+TITLE_LEADING = 19
+
+
+def title_lines(title, width):
+    """How many lines a figure's title takes when it is wrapped to the figure's width (narrow drawings only)."""
+    return len(wrap(title, 15, width - 48, bold=True))
+
+
+def figure(width, height, title, subtitle, body, description, wrap_title=False):
+    """Wrap panels in a complete SVG document. A narrow drawing may wrap its title; it then places its own
+    subtitle and body below the title's last line, TITLE_LEADING apart (see title_lines)."""
+    if wrap_title:
+        heading, _ = paragraph(24, 32, title, size=15, max_width=width - 48, fill=INK, weight="600", leading=TITLE_LEADING)
+    else:
+        heading = text(24, 32, title, size=15, fill=INK, weight="600")
     head = [
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" width="%d" height="%d" role="img" '
         'aria-labelledby="fig-title fig-desc" font-family="%s">' % (width, height, width, height, FONT),
         '<title id="fig-title">%s</title>' % esc(title),
         '<desc id="fig-desc">%s</desc>' % esc(description),
         '<rect x="0.5" y="0.5" width="%d" height="%d" rx="8" fill="%s" stroke="%s"/>' % (width - 1, height - 1, SURFACE, BORDER),
-        text(24, 32, title, size=15, fill=INK, weight="600"),
+        heading,
     ]
     if subtitle:
         head.append(text(24, 52, subtitle, size=12, fill=INK_SECONDARY))
@@ -404,14 +428,14 @@ def fig_kinetic_vs_coupled():
     left = Panel(64, 138, 280, 190, (0, 20), (0, 15))
     left.heading("Position width of a free particle", legend_rows=2)
     left.y_axis(ticks=[0, 5, 10, 15])
-    left.x_axis(ticks=[0, 5, 10, 15, 20], title="time")
+    left.x_axis(ticks=[0, 5, 10, 15, 20], title="time (model units)")
     left.line(t, s["width_free"], SERIES[1], "Position width of particle 1 in free flight")
     left.label(20, s["width_free"][-1], "width %.1f" % s["width_free"][-1], dx=-10, dy=-10, anchor="end")
 
     right = Panel(432, 138, 280, 190, (0, 20), (0, 0.3))
     right.heading("Entanglement between the two particles", legend_rows=2)
     right.y_axis(ticks=[0, 0.1, 0.2, 0.3])
-    right.x_axis(ticks=[0, 5, 10, 15, 20], title="time")
+    right.x_axis(ticks=[0, 5, 10, 15, 20], title="time (model units)")
     right.line(t, s["entropy_coupled"], SERIES[0], "Entanglement entropy with linear coupling", end_dot=False)
     zero = [max(a, b) for a, b in zip(s["entropy_free"], s["entropy_traps"])]
     right.line(t, zero, SERIES[1], "Entanglement entropy with kinetic-only dynamics (free flight, separate traps)")
@@ -446,7 +470,7 @@ def fig_free_fermion_growth():
     panel.label(t[-1], numeric[-1], "%.2f" % numeric[-1], dx=10, dy=12)
     panel.label(t[-1], predicted[-1], "%.2f" % predicted[-1], dx=10, dy=-4)
     return figure(width, height,
-                  "Hopping alone carries entanglement between regions",
+                  "Free hopping spreads entanglement between regions, not between particles",
                   "Free fermions on a ring of 96 sites, started with every other site occupied. Entanglement of a 16-site block, in nats.",
                   panel.render(),
                   "Line chart. The Renyi-2 entanglement entropy of a 16-site block rises from 0 almost linearly, at about %.2f nats "
@@ -469,18 +493,19 @@ def fig_sudden_death():
     panel.x_axis(ticks=[0, 0.5, 1, 1.5, 2, 2.5, 3], title="time, in units of the decay time of one qubit")
     entries = []
     for index, (_, key, label) in enumerate(families):
-        color = RAMP[index]
+        color = SERIES[index]
         pairs = [(a, b) for a, b in zip(t, s[key]) if a <= 3.0]
         xs, ys = [a for a, _ in pairs], [b for _, b in pairs]
         panel.line(xs, ys, color, label, end_dot=False)
         entries.append((color, label))
     for index, key in ((2, "death_Gt_formula_a_0.5"), (3, "death_Gt_formula_a_1")):
-        panel.dot(r[key], 0, RAMP[index], "entanglement reaches exactly zero here")
+        panel.dot(r[key], 0, SERIES[index], "entanglement reaches exactly zero here")
     legend_svg, _ = legend(500, 118, entries, stacked=True, row_height=22)
     note = [text(500, 226, "Dots mark where entanglement", size=11.5),
-            text(500, 242, "reaches exactly zero. Each qubit's", size=11.5),
-            text(500, 258, "own coherence is then still %.0f%%" % (100 * r["one_qubit_coherence_at_death_a_1"]), size=11.5),
-            text(500, 274, "(a = 1) of its starting value.", size=11.5)]
+            text(500, 242, "reaches exactly zero. Under the same", size=11.5),
+            text(500, 258, "noise one qubit prepared in a", size=11.5),
+            text(500, 274, "superposition would still keep %.0f%%" % (100 * r["one_qubit_coherence_at_death_a_1"]), size=11.5),
+            text(500, 290, "(a = 1) of its coherence.", size=11.5)]
     body = "\n".join([panel.render(), legend_svg] + note)
     return figure(width, height,
                   "Entanglement can die at a finite time",
@@ -488,7 +513,7 @@ def fig_sudden_death():
                   body,
                   "Line chart of concurrence against time for four initial states labelled by a parameter a. For a = 0 and a = 1/3 "
                   "the concurrence decays smoothly and never reaches zero. For a = 0.5 it reaches exactly zero at time %.2f, and for "
-                  "a = 1 at time %.2f, while each qubit's own coherence is still decaying smoothly."
+                  "a = 1 at time %.2f, while the coherence of a single qubit under the same noise is still decaying smoothly."
                   % (r["death_Gt_formula_a_0.5"], r["death_Gt_formula_a_1"]))
 
 
@@ -594,18 +619,19 @@ def fig_parahydrogen():
     panel.label(20, marked[0][1], "20 K: %.3f" % marked[0][1], dx=10, dy=-9)
     panel.label(77, marked[1][1], "77 K: %.3f" % marked[1][1], dx=10, dy=-8)
     panel.label(300, marked[2][1], "300 K: %.3f" % marked[2][1], dx=0, dy=-12, anchor="middle")
-    note = [text(536, 112, "The two proton spins of H₂ are a", size=11.5),
-            text(536, 128, "singlet-plus-noise mixture. They are", size=11.5),
-            text(536, 144, "entangled when the para (singlet)", size=11.5),
-            text(536, 160, "fraction is above 1/2, which", size=11.5),
-            text(536, 176, "equilibrium reaches below %.0f K." % crossing, size=11.5),
-            text(536, 200, "Without a catalyst the fraction", size=11.5),
-            text(536, 216, "changes over days or longer, so", size=11.5),
-            text(536, 232, "hydrogen made cold stays", size=11.5),
-            text(536, 248, "entangled after warming.", size=11.5)]
+    note = [text(536, 112, "If the three triplet (ortho) states", size=11.5),
+            text(536, 128, "are equally populated, the two", size=11.5),
+            text(536, 144, "proton spins of H₂ are entangled", size=11.5),
+            text(536, 160, "when the para (singlet) fraction is", size=11.5),
+            text(536, 176, "above 1/2 (this site's inference).", size=11.5),
+            text(536, 192, "Equilibrium reaches that below %.0f K." % crossing, size=11.5),
+            text(536, 216, "Without a catalyst the fraction", size=11.5),
+            text(536, 232, "changes over days or longer, so", size=11.5),
+            text(536, 248, "hydrogen made cold would stay", size=11.5),
+            text(536, 264, "above the line after warming.", size=11.5)]
     body = "\n".join([panel.render()] + note)
     return figure(width, height,
-                  "Cold hydrogen is entangled; warm equilibrium hydrogen is not",
+                  "On this site's reading, cold hydrogen is entangled and warm equilibrium hydrogen is not",
                   "Equilibrium para (nuclear singlet) fraction of H₂ against temperature, rigid-rotor levels.",
                   body,
                   "Line chart of the equilibrium para fraction of hydrogen against temperature from 10 to 400 K. It falls "
@@ -667,7 +693,7 @@ TIMESCALES = [
     # fisher2015 (C07): 31P coherence in a Posner molecule, about 10^5 s, about one day
     (2, "Posner ³¹P spins (Fisher's estimate)", 1e5, 1e5, "10⁵ s, about a day", "proposed"),
     # player2018 (C07): upper bound of 37 min on entanglement between Posner molecules
-    (2, "Posner entanglement: calculated upper bound", 37 * 60, 37 * 60, "37 min", "calculated"),
+    (2, "Posner entanglement: critics' upper bound", 37 * 60, 37 * 60, "37 min", "calculated"),
     # tegmark2000 (C04): neuron firing, 10^-4 to 10^-3 s (the dynamical timescale Tegmark uses)
     (3, "Neuron firing", 1e-4, 1e-3, "0.1 to 1 ms", "as given by Tegmark"),
     # herzog2016 (C13): temporal order judgement needs 20 to 50 ms in every modality
@@ -754,7 +780,7 @@ def fig_linear_limits():
     left = Panel(64, 142, 280, 150, (0, 20), (-2.2, 2.2))
     left.heading("Linear, with friction: one end state")
     left.y_axis(ticks=[-2, -1, 0, 1, 2])
-    left.x_axis(ticks=[0, 5, 10, 15, 20], title="time")
+    left.x_axis(ticks=[0, 5, 10, 15, 20], title="time (model units)")
     for start in starts:
         left.line(t, s["memory_linear_loss_start_" + start], SERIES[0], "start %s" % start, end_dot=False)
     left.dot(20, 0, SERIES[0], "every start ends at 0")
@@ -763,7 +789,7 @@ def fig_linear_limits():
     right = Panel(432, 142, 280, 150, (0, 20), (-2.2, 2.2))
     right.heading("One cubic term added: two end states")
     right.y_axis(ticks=[-2, -1, 0, 1, 2])
-    right.x_axis(ticks=[0, 5, 10, 15, 20], title="time")
+    right.x_axis(ticks=[0, 5, 10, 15, 20], title="time (model units)")
     for start in starts:
         right.line(t, s["memory_bistable_start_" + start], SERIES[0], "start %s" % start, end_dot=False)
     right.dot(20, 1, SERIES[0], "positive starts end at +1")
@@ -779,7 +805,7 @@ def fig_linear_limits():
     low.heading("Linear oscillator: amplitude set by the start", legend_rows=1)
     low.legend(entries)
     low.y_axis(ticks=[-4, -2, 0, 2, 4])
-    low.x_axis(ticks=[0, 10, 20, 30, 40], title="time")
+    low.x_axis(ticks=[0, 10, 20, 30, 40], title="time (model units)")
     low.line(rt, s["rhythm_x_harmonic_start_4"], SERIES[1], "start at 4", end_dot=False)
     low.line(rt, s["rhythm_x_harmonic_start_0.1"], SERIES[0], "start at 0.1", end_dot=False)
 
@@ -787,14 +813,14 @@ def fig_linear_limits():
     vdp.heading("Van der Pol oscillator: a rhythm of its own", legend_rows=1)
     vdp.legend(entries)
     vdp.y_axis(ticks=[-4, -2, 0, 2, 4])
-    vdp.x_axis(ticks=[0, 10, 20, 30, 40], title="time")
+    vdp.x_axis(ticks=[0, 10, 20, 30, 40], title="time (model units)")
     vdp.reference_line(amplitude, "both settle at amplitude %.3f" % amplitude, align="end")
     vdp.line(rt, s["rhythm_x_van_der_pol_start_4"], SERIES[1], "start at 4", end_dot=False)
     vdp.line(rt, s["rhythm_x_van_der_pol_start_0.1"], SERIES[0], "start at 0.1", end_dot=False)
 
     body = "\n".join(parts + [left.render(), right.render(), low.render(), vdp.render()])
     return figure(width, height,
-                  "What a linear system cannot do: keep a bit, or keep time",
+                  "What a linear system cannot do: hold one of two stable states, or sustain a rhythm of its own",
                   "Left: strictly linear. Right: the same system with one nonlinear term. Toy model m06.",
                   body,
                   "Four line charts in two rows. Top row, a state against time from six starting values between -2 and 2: "
@@ -857,7 +883,7 @@ def fig_period_doubling():
     right.legend([(SERIES[0], "logistic map"), (SERIES[1], "sine map")], stacked=True)
     right.y_axis(ticks=[4.0, 4.2, 4.4, 4.6, 4.8])
     right.x_axis(ticks=[2, 4, 6, 8, 10], title="doubling number n")
-    right.reference_line(delta, "δ = %.4f" % delta, align="end")
+    right.reference_line(delta, "Feigenbaum's δ = %.4f" % delta, align="end")
     for key, color, name in (("sine_delta", SERIES[1], "sine map"), ("logistic_delta", SERIES[0], "logistic map")):
         pairs = [(n, value) for n, value in zip(s["logistic_n"], s[key]) if value is not None]
         right.line([n for n, _ in pairs], [value for _, value in pairs], color, name)
@@ -934,7 +960,7 @@ def fig_regeneration():
         c.append(value)
     width, height = 760, 432
     left = Panel(64, 122, 400, 180, (0, 6), (0, 0.7))
-    left.heading("Entanglement of a pair re-prepared every two lifetimes")
+    left.heading("Concurrence of a pair re-prepared every two lifetimes")
     left.y_axis(ticks=[0, 0.2, 0.4, 0.6])
     left.x_axis(ticks=[0, 1, 2, 3, 4, 5, 6], title="time, in units of the entanglement's lifetime")
     left.line(t, c, SERIES[0], "Concurrence of the pair", end_dot=False)
@@ -957,7 +983,7 @@ def fig_regeneration():
     right = Panel(552, 122, 176, 180, (0.4, 25), (0, 1), x_log=True)
     right.heading("Share of time entangled")
     right.y_axis(ticks=[0, 0.25, 0.5, 0.75, 1], labels=["0", "25%", "50%", "75%", "100%"])
-    right.x_axis(ticks=[0.5, 1, 2, 5, 20], labels=["½", "1", "2", "5", "20"], title="lifetimes between re-preparations")
+    right.x_axis(ticks=[0.5, 1, 2, 5, 20], labels=["½", "1", "2", "5", "20"], title="interval in lifetimes (log scale)")
     right.line(periods, duty, SERIES[0], "Share of time entangled", end_dot=False)
     for period, share in zip(periods, duty):
         right.dot(period, share, SERIES[0], "every %g lifetimes: entangled %.0f%% of the time" % (period, 100 * share))
@@ -1300,7 +1326,8 @@ def fig_ladder():
                  % (fmt(box_top + 5), fmt(box_bottom - box_top - 2), tinted(SERIES[0], 0.07), SERIES[0]))
     block, bottom = paragraph(24, box_bottom + 26,
                               "Boxed: what “kinetic and linear only” covers. Read strictly it is rung 0; read broadly it adds "
-                              "rung 1. The seed question asks whether these two rungs can do what rung 4 is thought to.",
+                              "rung 1. The seed question asks whether these two rungs can do what rung 4 is thought to. "
+                              "The right-hand column is this site's reading.",
                               size=11.5, max_width=700, fill=INK_SECONDARY)
     parts.append(block)
     height = int(bottom + 6)
@@ -1563,21 +1590,68 @@ def fig_six_requirements():
     parts.append('<path d="M672 %sh10v%sh-10" fill="none" stroke="%s" stroke-width="1.5"/>' % (fmt(y2), fmt(y4 - y2), INK_MUTED))
     parts.append(text(690, (y2 + y4) / 2 - 3, "in", size=11, fill=INK_SECONDARY))
     parts.append(text(690, (y2 + y4) / 2 + 12, "tension", size=11, fill=INK_SECONDARY))
-    block, bottom = paragraph(24, bottom + 24, "E2 and E4 pull against each other: the isolation that protects entanglement "
-                              "also cuts it off from the neurons it would have to act on.", size=11.5, max_width=640,
-                              fill=INK_SECONDARY)
+    block, bottom = paragraph(24, bottom + 24, SIX_REQUIREMENTS_NOTE, size=11.5, max_width=640, fill=INK_SECONDARY)
     parts.append(block)
     height = int(bottom + 4)
-    return figure(width, height,
-                  "Six requirements, and how far any candidate gets",
+    return figure(width, height, SIX_REQUIREMENTS_TITLE,
                   "What a version of the ephemeral sentience hypothesis would have to show.",
-                  "\n".join(parts),
-                  "A table of six requirements with a mark for how far each is met. "
-                  + " ".join("%s, %s: %s. %s (%s)." % (code, name.lower(), demand, status,
-                                                      "met elsewhere or possible in principle" if level else "proposed only")
-                             for code, name, demand, level, status in REQUIREMENTS)
-                  + " None is shown in neural tissue. A bracket joins E2 and E4: isolation protects entanglement and "
-                    "disconnects it from neurons.")
+                  "\n".join(parts), six_requirements_description())
+
+
+SIX_REQUIREMENTS_TITLE = "Six requirements, and how far any candidate gets"
+SIX_REQUIREMENTS_NOTE = ("E2 and E4 pull against each other: the isolation that protects entanglement also cuts it off "
+                         "from the neurons it would have to act on.")
+
+
+def fig_six_requirements_narrow():
+    """The six requirements stacked one card each, for a phone, where the wide table would have to scroll. The
+    bracket that joins E2 and E4 in the wide drawing becomes a line in each of their cards."""
+    width, left, full = 380, 16, 348
+    color = SERIES[2]
+    parts = []
+    below = 52 + TITLE_LEADING * (title_lines(SIX_REQUIREMENTS_TITLE, width) - 1)
+    block, y = paragraph(24, below, "What a version of the ephemeral sentience hypothesis would have to show.", size=12,
+                         max_width=332, fill=INK_SECONDARY)
+    parts.append(block)
+    y += 8
+    for level, label in ((2, "shown in neural tissue: none so far"), (1, "met elsewhere, or possible in principle"), (0, "proposed only")):
+        parts.append(level_mark(31, y - 4, level, color))
+        parts.append(text(44, y, label, size=11.5, fill=INK_SECONDARY))
+        y += 20
+    y += 4
+    tension = {"E2": "In tension with E4", "E4": "In tension with E2"}
+    for code, name, demand, level, status in REQUIREMENTS:
+        inner = []
+        inner.append(text(left + 16, y + 26, code, size=12.5, fill=INK_MUTED, weight="600"))
+        inner.append(text(left + 46, y + 26, name, size=12.5, fill=INK, weight="600"))
+        inner.append(level_mark(left + full - 22, y + 22, level, color))
+        inner.append(text(left + 16, y + 48, "What it demands", size=10.5, fill=INK_MUTED))
+        block, bottom = paragraph(left + 16, y + 64, demand, size=11.5, max_width=full - 32, fill=INK_SECONDARY)
+        inner.append(block)
+        inner.append(text(left + 16, bottom + 6, "Where the evidence stands", size=10.5, fill=INK_MUTED))
+        block, bottom = paragraph(left + 16, bottom + 22, status, size=11.5, max_width=full - 32, fill=INK)
+        inner.append(block)
+        if code in tension:
+            inner.append(text(left + 16, bottom + 6, tension[code], size=11, fill=INK_SECONDARY, weight="600"))
+            bottom += 16
+        h = bottom - y + 2
+        parts.append(card(left, y, full, h))
+        parts += inner
+        y += h + 10
+    block, bottom = paragraph(24, y + 14, SIX_REQUIREMENTS_NOTE, size=11.5, max_width=332, fill=INK_SECONDARY)
+    parts.append(block)
+    height = int(bottom + 6)
+    return figure(width, height, SIX_REQUIREMENTS_TITLE, None, "\n".join(parts), six_requirements_description(),
+                  wrap_title=True)
+
+
+def six_requirements_description():
+    return ("A table of six requirements with a mark for how far each is met. "
+            + " ".join("%s, %s: %s. %s (%s)." % (code, name.lower(), demand, status,
+                                                "met elsewhere or possible in principle" if level else "proposed only")
+                       for code, name, demand, level, status in REQUIREMENTS)
+            + " None is shown in neural tissue. A bracket joins E2 and E4: isolation protects entanglement and "
+              "disconnects it from neurons.")
 
 
 # From beyond/index.md ("Six ways consciousness could be fundamental") and question/answers.md, in order of how
@@ -1730,43 +1804,68 @@ def fig_unfolding():
                      r["sequences_compared"], steps))
 
 
+# The argument map's words, shared by the wide drawing and the stacked one for narrow screens. Wording follows
+# index.md (the turns and the seven findings) and synthesis/verdict.md.
+ARGMAP_SEED = "Can dynamics that are kinetic and linear only engender consciousness, in a way that entanglement alone might support?"
+ARGMAP_READINGS = [
+    ("0", "Read strictly: nothing interacts",
+     "Free motion creates no correlation, no computation and no entanglement between its parts.",
+     "No, on every theory reviewed"),
+    ("1", "Read broadly: effects only add",
+     "Weighted sums only: no exclusive-or, no stored bit, no rhythm of its own. The entanglement it makes from Gaussian "
+     "states, measured in position and momentum, has an exact classical model.",
+     "Not on threshold theories; open on two"),
+]
+ARGMAP_CHOICE = "So the real choice is among three kinds of \u201cmore\u201d"
+ARGMAP_KINDS = [
+    (1, "Classical nonlinear organization",
+     "Has the evidence: consciousness tracks integrated, differentiated, recurrent activity. Whether the right "
+     "organization is enough is open."),
+    (2, "Quantum entanglement",
+     "Not enough by itself, on this site's reasoning. Requiring it is a claim about substrate, sameness of "
+     "computation, or speed. Nothing yet shows it in neural tissue."),
+    (3, "Beyond physical mechanism",
+     "Constrained in proportion to what it adds to physics. A view that adds nothing is safe from physics and "
+     "predicts little."),
+]
+ARGMAP_END = ("If entanglement kept within a system were required, then on this site's reasoning warm matter would make "
+              "it mostly brief and in need of constant renewal by classical, driven processes: the ephemeral sentience "
+              "hypothesis, examined here and not endorsed.")
+ARGMAP_TITLE = "The argument in one picture"
+ARGMAP_SUBTITLE = "From the seed question to the hypothesis the site is named for."
+
+
+def argmap_description():
+    return ("A flow diagram. At the top, the seed question: " + ARGMAP_SEED[0].lower() + ARGMAP_SEED[1:]
+            + " It divides into two readings. "
+            + " ".join("%s. %s Answer: %s." % (heading, note, answer.lower()) for rung, heading, note, answer in ARGMAP_READINGS)
+            + " So the real choice is among three kinds of more. "
+            + " ".join("%s: %s" % (heading, note) for family, heading, note in ARGMAP_KINDS)
+            + " From quantum entanglement an arrow leads to the last box. " + ARGMAP_END)
+
+
 def fig_argument_map():
-    """The site's argument on one page. Wording follows index.md ("The short answer") and synthesis/verdict.md."""
+    """The site's argument on one page, drawn wide."""
     width = 760
     parts = []
     parts.append(card(24, 88, 712, 52, stroke=AXIS))
-    parts.append(text(380, 112, "Can dynamics that are kinetic and linear only engender consciousness,", size=13, fill=INK, anchor="middle", weight="600"))
-    parts.append(text(380, 130, "in a way that entanglement alone might support?", size=13, fill=INK, anchor="middle", weight="600"))
-    readings = [
-        (24, "0", "Read strictly: nothing interacts",
-         "Free motion creates no correlation, no computation and no entanglement between its parts.",
-         "No, on every theory reviewed"),
-        (390, "1", "Read broadly: effects only add",
-         "Weighted sums only: no exclusive-or, no stored bit, no rhythm of its own. Its entanglement, made from Gaussian states, has an exact classical model.",
-         "Not on threshold theories; open on two"),
-    ]
+    first, second = ARGMAP_SEED.split(" in a way")
+    parts.append(text(380, 112, first, size=13, fill=INK, anchor="middle", weight="600"))
+    parts.append(text(380, 130, "in a way" + second, size=13, fill=INK, anchor="middle", weight="600"))
     top = 166
-    for x, rung, heading, note, answer in readings:
+    for x, (rung, heading, note, answer) in zip((24, 390), ARGMAP_READINGS):
         parts.append(arrow(x + 173, 142, x + 173, top - 3, INK_MUTED, 1.5, 6))
-        parts.append(card(x, top, 346, 128))
+        parts.append(card(x, top, 346, 142))
         parts.append(badge(x + 26, top + 26, rung, SERIES[0], radius=12))
         parts.append(text(x + 46, top + 30, heading, size=12.5, fill=INK, weight="600"))
         block, bottom = paragraph(x + 16, top + 54, note, size=11.5, max_width=316, fill=INK_SECONDARY)
         parts.append(block)
-        parts.append(text(x + 16, top + 112, answer, size=11.5, fill=INK, weight="600"))
-    y = top + 128
+        parts.append(text(x + 16, top + 126, answer, size=11.5, fill=INK, weight="600"))
+    y = top + 142
     parts.append(arrow(380, y + 4, 380, y + 30, INK_MUTED, 1.5, 6))
-    parts.append(text(380, y + 50, "So the real choice is among three kinds of “more”", size=12.5, fill=INK, anchor="middle", weight="600"))
-    kinds = [
-        (1, "Classical nonlinear organization",
-         "Has the evidence: consciousness tracks integrated, differentiated, recurrent activity. Whether the right organization is enough is open."),
-        (2, "Quantum entanglement",
-         "Not enough by itself. Requiring it is a claim about substrate, sameness of computation, or speed. Nothing yet shows it in neural tissue."),
-        (3, "Beyond physical mechanism",
-         "Constrained in proportion to what it adds to physics. A view that adds nothing is safe from physics and predicts little."),
-    ]
+    parts.append(text(380, y + 50, ARGMAP_CHOICE, size=12.5, fill=INK, anchor="middle", weight="600"))
     top = y + 66
-    for index, (family, heading, note) in enumerate(kinds):
+    for index, (family, heading, note) in enumerate(ARGMAP_KINDS):
         x = 24 + index * 242
         parts.append(card(x, top, 228, 136))
         parts.append('<rect x="%s" y="%s" width="4" height="22" rx="2" fill="%s"/>' % (fmt(x + 14), fmt(top + 14), SERIES[family]))
@@ -1775,78 +1874,182 @@ def fig_argument_map():
         parts.append(block)
     y = top + 136
     parts.append(arrow(24 + 242 + 114, y + 4, 24 + 242 + 114, y + 26, INK_MUTED, 1.5, 6))
-    parts.append(card(24, y + 30, 712, 62, stroke=AXIS))
-    block, _ = paragraph(380, y + 55, "If entanglement were required, warm matter would make it brief and in need of constant renewal by "
-                         "classical, driven processes: the ephemeral sentience hypothesis, examined here and not endorsed.",
-                         size=12, max_width=660, fill=INK, anchor="middle")
+    parts.append(card(24, y + 30, 712, 78, stroke=AXIS))
+    block, _ = paragraph(380, y + 55, ARGMAP_END, size=12, max_width=660, fill=INK, anchor="middle")
     parts.append(block)
-    height = int(y + 112)
-    return figure(width, height,
-                  "The argument in one picture",
-                  "From the seed question to the hypothesis the site is named for.",
-                  "\n".join(parts),
-                  "A flow diagram. At the top, the seed question: can dynamics that are kinetic and linear only engender "
-                  "consciousness, in a way that entanglement alone might support? It divides into two readings. "
-                  + " ".join("%s. %s Answer: %s." % (heading, note, answer.lower()) for x, rung, heading, note, answer in readings)
-                  + " So the real choice is among three kinds of more. "
-                  + " ".join("%s: %s" % (heading, note) for family, heading, note in kinds)
-                  + " From quantum entanglement an arrow leads to the last box: if entanglement were required, warm matter would "
-                    "make it brief and in need of constant renewal by classical, driven processes, which is the ephemeral "
-                    "sentience hypothesis, examined and not endorsed.")
+    height = int(y + 128)
+    return figure(width, height, ARGMAP_TITLE, ARGMAP_SUBTITLE, "\n".join(parts), argmap_description())
 
 
-def fig_hero():
-    """The picture at the top of the home page: toy model m05's entanglement, dying and re-prepared, at three renewal rates."""
+def fig_argument_map_narrow():
+    """The same argument stacked in one column for a phone, where the wide drawing would have to scroll. A spine on
+    the left shows the seed question dividing into its two readings; a lane on the right carries the arrow from
+    entanglement past the third kind of answer to the hypothesis."""
+    width = 380
+    left, full = 16, 348
+    parts = []
+    block, y = paragraph(24, 52, ARGMAP_SUBTITLE, size=12, max_width=332, fill=INK_SECONDARY)
+    parts.append(block)
+    # The seed question.
+    top = y + 6
+    lines = wrap(ARGMAP_SEED, 13, 312, bold=True)
+    seed_h = 22 + len(lines) * 18
+    parts.append(card(left, top, full, seed_h, stroke=AXIS))
+    block, _ = paragraph(190, top + 25, ARGMAP_SEED, size=13, max_width=312, fill=INK, weight="600", leading=18, anchor="middle")
+    parts.append(block)
+    spine_x, spine_top = 30, top + seed_h
+    # The two readings, each joined to the spine.
+    y = top + seed_h + 18
+    joins = []
+    for rung, heading, note, answer in ARGMAP_READINGS:
+        x, w = 44, 320
+        note_lines = wrap(note, 11.5, w - 32)
+        h = 54 + len(note_lines) * 16.1 + 28
+        parts.append(card(x, y, w, h))
+        parts.append(badge(x + 24, y + 24, rung, SERIES[0], radius=12))
+        parts.append(text(x + 44, y + 28, heading, size=12.5, fill=INK, weight="600"))
+        block, bottom = paragraph(x + 16, y + 52, note, size=11.5, max_width=w - 32, fill=INK_SECONDARY)
+        parts.append(block)
+        parts.append(text(x + 16, bottom + 8, answer, size=11.5, fill=INK, weight="600"))
+        joins.append(y + 24)
+        y += h + 12
+    parts.append(rule(spine_x, spine_top, spine_x, joins[-1], INK_MUTED, 1.5, cap="round"))
+    for join in joins:
+        parts.append(arrow(spine_x, join, 43, join, INK_MUTED, 1.5, 6))
+    # The real choice.
+    parts.append(arrow(190, y - 8, 190, y + 16, INK_MUTED, 1.5, 6))
+    block, y = paragraph(190, y + 36, ARGMAP_CHOICE, size=12.5, max_width=300, fill=INK, weight="600", anchor="middle", leading=17)
+    parts.append(block)
+    y += 2
+    lane_x = 356
+    out = None
+    for family, heading, note in ARGMAP_KINDS:
+        x, w = left, 326
+        note_lines = wrap(note, 11.5, w - 30)
+        h = 50 + len(note_lines) * 16.1 + 6
+        parts.append(card(x, y, w, h))
+        parts.append('<rect x="%s" y="%s" width="4" height="22" rx="2" fill="%s"/>' % (fmt(x + 14), fmt(y + 14), SERIES[family]))
+        parts.append(text(x + 26, y + 30, heading, size=12.5, fill=INK, weight="600"))
+        block, _ = paragraph(x + 14, y + 52, note, size=11.5, max_width=w - 30, fill=INK_SECONDARY)
+        parts.append(block)
+        if family == 2:
+            out = y + 25
+        y += h + 10
+    # From entanglement, along the lane, to the hypothesis.
+    end_top = y + 14
+    parts.append(rule(x + w, out, lane_x, out, INK_MUTED, 1.5, cap="round"))
+    parts.append(arrow(lane_x, out, lane_x, end_top - 2, INK_MUTED, 1.5, 6))
+    end_lines = wrap(ARGMAP_END, 12, 312)
+    end_h = 24 + len(end_lines) * 16.8
+    parts.append(card(left, end_top, full, end_h, stroke=AXIS))
+    block, _ = paragraph(190, end_top + 26, ARGMAP_END, size=12, max_width=312, fill=INK, anchor="middle")
+    parts.append(block)
+    height = int(end_top + end_h + 18)
+    return figure(width, height, ARGMAP_TITLE, None, "\n".join(parts), argmap_description())
+
+
+def fig_hero(narrow=False):
+    """The picture at the top of the home page, from toy model m05: one named cycle of entanglement that is made,
+    fades and is made again, and under it how much of the time a pair is entangled at three renewal rates.
+
+    It is drawn twice: wide for the page, and narrow (hero-narrow) for phones, where the wide drawing's words
+    would be too small to read. Both hold the same curve and the same three shares."""
     data = model("m05")
     s = data["series"]
     lifetime = [(t, c) for t, c in zip(s["sawtooth_t_over_death_time"], s["sawtooth_concurrence"]) if t <= 1.0 + 1e-9]
     peak = lifetime[0][1]
-    width = 1000
-    left, right = 30, 970
-    span = 24.0  # lifetimes shown
-    scale = (right - left) / span
-    rows = [(1, "Re-prepared every lifetime"), (2, "Every two lifetimes"), (5, "Every five lifetimes")]
     shares = dict(zip(s["regeneration_period_over_death_time"], s["regeneration_duty_cycle"]))
-    row_height, top, amplitude = 92, 26, 46
-    height = top + len(rows) * row_height + 48
+    words = {1.0: "all of the time", 0.5: "half of the time", 0.2: "a fifth of the time"}
+    rows = [(1, "Remade at once"), (2, "After a wait of one lifetime"), (5, "After a wait of four lifetimes")]
+    for period, _ in rows:
+        if shares[float(period)] not in words:
+            raise SystemExit("hero: m05 gives a share of %s for period %s, which the labels do not cover"
+                             % (shares[float(period)], period))
+    if narrow:
+        width, left, right = 440, 24, 416
+        shown, base, amplitude, size = 4.0, 196, 124, 15
+        bars_top, bar_step, bar_span = 262, 56, 24.0
+    else:
+        width, left, right = 1000, 150, 960
+        shown, base, amplitude, size = 6.0, 176, 116, 15
+        bars_top, bar_step, bar_span = 246, 38, 24.0
+    unit = (right - left) / shown
+    height = bars_top + 3 * bar_step + (4 if narrow else 6)
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" width="%d" height="%d" role="img" '
              'aria-labelledby="fig-title fig-desc" font-family="%s">' % (width, height, width, height, FONT),
-             '<title id="fig-title">Entanglement that dies and is remade, at three renewal rates</title>',
-             '<desc id="fig-desc">Three rows of pulses from toy model m05. Each pulse is the entanglement of a pair of qubits '
-             'falling to zero under noise; the pair is then re-prepared. Re-prepared every lifetime the pair is entangled all '
-             'of the time, every two lifetimes half the time, and every five lifetimes a fifth of the time.</desc>',
+             '<title id="fig-title">Entanglement that is made, fades and is made again</title>',
+             '<desc id="fig-desc">From toy model m05. Above, the entanglement of a pair of qubits against time: it is made, '
+             'fades as its surroundings disturb it until it is gone (that span is one lifetime), and is made again after a '
+             'wait just as long. Below, three bars show how much of the time such a pair is entangled: all of the time when '
+             'it is remade at once, half of the time when remade after a wait of one lifetime, a fifth of the time when '
+             'remade after a wait of four lifetimes.</desc>',
              '<rect x="0.5" y="0.5" width="%d" height="%d" rx="10" fill="%s" stroke="%s"/>' % (width - 1, height - 1, SURFACE, BORDER)]
+
+    # The named cycle: remade every two lifetimes.
+    parts.append(rule(left, base, right, base, AXIS))
+    line_points, area = [], []
+    start = 0.0
+    while start < shown - 1e-9:
+        pulse = [(left + (start + t) * unit, base - c / peak * amplitude) for t, c in lifetime]
+        if line_points:
+            line_points.append((pulse[0][0], base))
+        line_points.extend(pulse)
+        area.append("M%s %s" % (fmt(pulse[0][0]), fmt(base)) + "".join("L%s %s" % (fmt(x), fmt(y)) for x, y in pulse)
+                    + "L%s %sz" % (fmt(pulse[-1][0]), fmt(base)))
+        line_points.append((left + min(start + 2.0, shown) * unit, base))
+        start += 2.0
+    parts.append('<path d="%s" fill="%s" fill-opacity="0.14"/>' % ("".join(area), ACCENT))
+    parts.append('<polyline points="%s" fill="none" stroke="%s" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>'
+                 % (" ".join("%s,%s" % (fmt(x), fmt(y)) for x, y in line_points), ACCENT))
+    top = base - amplitude
+    if narrow:
+        parts.append(text(left, 40, "Entanglement of a pair", size=13, fill=INK_MUTED))
+    else:
+        parts.append(text(left - 18, top + 6, "entangled", size=14, fill=INK_SECONDARY, anchor="end"))
+        parts.append(text(left - 18, base + 5, "not", size=14, fill=INK_SECONDARY, anchor="end"))
+    parts.append(text(left + 12, top + 10, "made", size=size, fill=INK, weight="600"))
+    fade_x = left + (0.38 if narrow else 0.34) * unit
+    fade = ["fades as its", "surroundings", "disturb it"] if narrow else ["fades as its", "surroundings disturb it"]
+    for index, piece in enumerate(fade):
+        parts.append(text(fade_x, top + (40 if narrow else 42) + index * 18, piece, size=size, fill=INK))
+    parts.append(text(left + 1.5 * unit, base - 10, "gone", size=size, fill=INK, anchor="middle"))
+    parts.append(text(left + 2.0 * unit + 12, top + 10, "made again", size=size, fill=INK, weight="600"))
+    # One lifetime, marked under the first pulse.
+    mark = base + 14
+    parts.append(rule(left, mark, left + unit, mark, INK_MUTED))
+    parts.append(rule(left, mark - 4, left, mark + 4, INK_MUTED))
+    parts.append(rule(left + unit, mark - 4, left + unit, mark + 4, INK_MUTED))
+    parts.append(text(left + unit / 2, mark + 17, "one lifetime", size=12.5, fill=INK_MUTED, anchor="middle"))
+
+    # How much of the time, at three renewal rates: a bar is filled while the pair is entangled.
+    bar_left = left if narrow else 300
+    bar_right = right if narrow else 760
+    bar_unit = (bar_right - bar_left) / bar_span
     for index, (period, label) in enumerate(rows):
-        row_top = top + index * row_height
-        base = row_top + 28 + amplitude
-        parts.append(text(left, row_top + 14, label, size=13.5, fill=INK, weight="600"))
-        parts.append(text(right, row_top + 14, "entangled %.0f%% of the time" % (100 * shares[float(period)]), size=13.5,
-                          fill=INK_SECONDARY, anchor="end"))
-        parts.append(rule(left, base, right, base, GRID))
-        line_points, area = [], []
+        row = bars_top + index * bar_step
+        share = words[shares[float(period)]]
+        if narrow:
+            parts.append(text(left, row, label, size=13.5, fill=INK, weight="600"))
+            parts.append(text(right, row, share, size=13.5, fill=INK_SECONDARY, anchor="end"))
+            bar_y = row + 10
+        else:
+            parts.append(text(30, row + 11, label, size=14, fill=INK, weight="600"))
+            parts.append(text(right, row + 11, share, size=14, fill=INK_SECONDARY, anchor="end"))
+            bar_y = row
+        parts.append('<rect x="%s" y="%s" width="%s" height="12" rx="2" fill="%s"/>'
+                     % (fmt(bar_left), fmt(bar_y), fmt(bar_right - bar_left), GRID))
         start = 0.0
-        while start < span - 1e-9:
-            pulse = [(left + (start + t) * scale, base - c / peak * amplitude) for t, c in lifetime if start + t <= span + 1e-9]
-            if line_points:
-                line_points.append((pulse[0][0], base))
-            line_points.extend(pulse)
-            area.append("M%s %s" % (fmt(pulse[0][0]), fmt(base)) + "".join("L%s %s" % (fmt(x), fmt(y)) for x, y in pulse)
-                        + "L%s %sz" % (fmt(pulse[-1][0]), fmt(base)))
-            end = min(start + period, span)
-            if start + 1.0 < end:
-                line_points.append((left + end * scale, base))
-            start += period
-        parts.append('<path d="%s" fill="%s" fill-opacity="0.14"/>' % ("".join(area), ACCENT))
-        parts.append('<polyline points="%s" fill="none" stroke="%s" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>'
-                     % (" ".join("%s,%s" % (fmt(x), fmt(y)) for x, y in line_points), ACCENT))
-    base = top + len(rows) * row_height + 4
-    for tick in range(0, int(span) + 1, 4):
-        x = left + tick * scale
-        parts.append(rule(x, base - 6, x, base - 1, AXIS))
-        parts.append(text(x, base + 14, str(tick), size=11.5, fill=INK_MUTED,
-                          anchor="start" if tick == 0 else ("end" if tick == span else "middle")))
-    parts.append(text((left + right) / 2, base + 30, "time, in lifetimes of the entanglement", size=11.5, fill=INK_MUTED, anchor="middle"))
+        while start < bar_span - 1e-9:
+            x = bar_left + start * bar_unit
+            run = bar_right - bar_left if period == 1 else bar_unit
+            parts.append('<rect x="%s" y="%s" width="%s" height="12" rx="2" fill="%s"/>'
+                         % (fmt(x), fmt(bar_y), fmt(run), ACCENT))
+            start += bar_span if period == 1 else period
     return "\n".join(parts) + "\n</svg>\n"
+
+
+def fig_hero_narrow():
+    return fig_hero(narrow=True)
 
 
 # From consciousness/unity-argument.md: the premises in the page's words, the status its Assessment gives each
@@ -1905,7 +2108,8 @@ def fig_unity_argument():
             sub, side_y = paragraph(side_x + 14, side_y, section, size=11.5, max_width=238, fill=INK_SECONDARY)
             parts.append(sub)
             side_y += 4
-        parts.append(arrow(card_x + card_w / 2, card_bottom + 3, card_x + card_w / 2, card_bottom + 17, INK_MUTED, 1.5, 6))
+        if number == UNITY_PREMISES[-1][0]:  # the premises together lead to the conclusion; they are not a chain
+            parts.append(arrow(card_x + card_w / 2, card_bottom + 3, card_x + card_w / 2, card_bottom + 17, INK_MUTED, 1.5, 6))
         y = card_bottom + 20
     parts.append(card(24, y, 712, 46, stroke=AXIS))
     parts.append(badge(48, y + 23, "5", INK_MUTED, radius=12, size=12.5))
@@ -1927,14 +2131,81 @@ def fig_unity_argument():
     return figure(width, height,
                   "The unity argument, premise by premise",
                   "The strongest case that only entanglement could support consciousness, and where it can be resisted.",
-                  "\n".join(parts),
-                  "A chain of four premises leading to a conclusion, each premise marked with its status and with the "
-                  "sections of the page that test it. "
-                  + " ".join("Premise %s: %s Status: %s%s. Tested under: %s." % (
-                      number, statement, " and ".join(statuses), (" (" + note + ")") if note else "", "; ".join(sections))
-                      for number, statement, statuses, note, sections in UNITY_PREMISES)
-                  + " Conclusion: " + UNITY_CONCLUSION + " " + UNITY_TACIT
-                  + " Four problems remain even if all four premises are granted: " + "; ".join(UNITY_REMAINING) + ".")
+                  "\n".join(parts), unity_description())
+
+
+def fig_unity_argument_narrow():
+    """The unity argument stacked for a phone: each premise's card carries its status and, under it, the sections of
+    the page that test it, which sit in a side column in the wide drawing."""
+    width, left, full = 380, 16, 348
+    parts = []
+    block, y = paragraph(24, 52, "The strongest case that only entanglement could support consciousness, and where it can be "
+                         "resisted.", size=12, max_width=332, fill=INK_SECONDARY)
+    parts.append(block)
+    y += 10
+    parts.append(dot_legend(24, y, [(SERIES[STATUS_HUES[name]], name) for name in ("Established", "Supported", "Contested")], gap=16))
+    y += 14
+    text_x, text_w = left + 46, full - 62
+    for number, statement, statuses, note, sections in UNITY_PREMISES:
+        inner = []
+        block, bottom = paragraph(text_x, y + 25, statement, size=12, max_width=text_w, fill=INK, leading=16.5)
+        inner.append(block)
+        notes = [piece.strip() for piece in note.split(";")] if note else []
+        status_y = bottom + 6
+        for index, name in enumerate(statuses):
+            label = name
+            if index < len(notes):
+                label += (", " if len(statuses) > 1 else " (") + notes[index] + ("" if len(statuses) > 1 else ")")
+            inner.append(key_dot(text_x + 5, status_y - 4, SERIES[STATUS_HUES[name]]))
+            sub, after = paragraph(text_x + 15, status_y, label, size=11, max_width=text_w - 15, fill=INK_SECONDARY)
+            inner.append(sub)
+            status_y = after + 2
+        inner.append(text(text_x, status_y + 6, "Tested on the page under", size=10.5, fill=INK_MUTED))
+        side_y = status_y + 22
+        for section in sections:
+            inner.append(rule(text_x, side_y - 4, text_x + 7, side_y - 4, AXIS))
+            sub, side_y = paragraph(text_x + 13, side_y, section, size=11.5, max_width=text_w - 13, fill=INK_SECONDARY)
+            inner.append(sub)
+            side_y += 2
+        card_bottom = side_y - 2
+        parts.append(card(left, y, full, card_bottom - y))
+        parts.append(badge(left + 24, y + 26, number, INK_MUTED, radius=12, size=12.5))
+        parts += inner
+        y = card_bottom + 10
+    parts.append(arrow(left + full / 2, y - 7, left + full / 2, y + 9, INK_MUTED, 1.5, 6))
+    y += 14
+    lines = wrap(UNITY_CONCLUSION, 12.5, text_w, bold=True)
+    h = 22 + len(lines) * 17
+    parts.append(card(left, y, full, h, stroke=AXIS))
+    parts.append(badge(left + 24, y + 24, "5", INK_MUTED, radius=12, size=12.5))
+    block, _ = paragraph(text_x, y + 28, UNITY_CONCLUSION, size=12.5, max_width=text_w, fill=INK, weight="600", leading=17)
+    parts.append(block)
+    block, bottom = paragraph(24, y + h + 22, UNITY_TACIT, size=11, max_width=332, fill=INK_MUTED)
+    parts.append(block)
+    block, y = paragraph(24, bottom + 10, "Four problems remain even if all four premises are granted:", size=11.5,
+                         max_width=332, fill=INK_SECONDARY)
+    parts.append(block)
+    y -= 4
+    x = 24
+    for name in UNITY_REMAINING:
+        chip = text_width(name, 11.5) * 0.93 + 24
+        if x + chip > width - 16:
+            x, y = 24, y + 34
+        parts.append(card(x, y, chip, 26, rx=13))
+        parts.append(text(x + 12, y + 17, name, size=11.5, fill=INK))
+        x += chip + 8
+    height = int(y + 26 + 20)
+    return figure(width, height, "The unity argument, premise by premise", None, "\n".join(parts), unity_description())
+
+
+def unity_description():
+    return ("Four premises that together lead to a conclusion, each premise marked with its status and with the "
+            "sections of the page that test it. "
+            + " ".join("Premise %s: %s Status: %s%s. Tested under: %s." % (
+                number, statement, " and ".join(statuses), (" (" + note + ")") if note else "", "; ".join(sections))
+                for number, statement, statuses, note, sections in UNITY_PREMISES)
+            + " Conclusion: " + UNITY_CONCLUSION + " " + UNITY_TACIT
+            + " Four problems remain even if all four premises are granted: " + "; ".join(UNITY_REMAINING) + ".")
 
 
 # The table "The gap between the measurements and a conscious moment" on evidence/microtubules.md, for the
@@ -2100,7 +2371,7 @@ THREAD_PARTS = [
     ("H2  A particular set, held",
      "A chosen pattern of entanglement outlasts the scrambling only if something shields it or keeps "
      "correcting it.",
-     "Engineered systems only"),
+     "Established, engineered only"),
     ("H3  The thread",
      "That held pattern is what ties the experience a life has built up to consciousness now.",
      "Speculative"),
@@ -2139,7 +2410,7 @@ def fig_thread():
                 parts.append('<line x1="%s" y1="%s" x2="%s" y2="%s" stroke="%s" stroke-width="1" stroke-opacity="0.75"/>'
                              % (fmt(cx), fmt(cy), fmt(ex), fmt(ey), link))
                 parts.append(speck(ex, ey))
-            parts.append(body(cx, cy, "S"))
+            parts.append(body(cx, cy, ""))
         elif index == 1:
             # a chosen set with strong links among its members, inside a shield; the surroundings kept out
             half_w, half_h = 52, 44
@@ -2194,7 +2465,7 @@ def fig_thread():
                   "entangled with its surroundings, and what is left looks classical and smooth; supported, as physics. "
                   "Second, four bodies joined to each other by strong links inside a dashed shield that keeps the "
                   "surrounding bodies out: a chosen pattern outlasts the scrambling only if something shields or corrects "
-                  "it; shown in engineered systems only. Third, a single line running through a row of five beads, from "
+                  "it; established in engineered systems only. Third, a single line running through a row of five beads, from "
                   "what was built up over a life to now: that held pattern as the thread; speculative.")
 
 
@@ -2476,12 +2747,16 @@ FIGURES = {
     "create-carry-dilute": fig_create_carry_dilute,
     "gaussian-boundary": fig_gaussian_boundary,
     "six-requirements": fig_six_requirements,
+    "six-requirements-narrow": fig_six_requirements_narrow,
     "six-ways": fig_six_ways,
     "unfolding": fig_unfolding,
     "argument-map": fig_argument_map,
+    "argument-map-narrow": fig_argument_map_narrow,
     "unity-argument": fig_unity_argument,
+    "unity-argument-narrow": fig_unity_argument_narrow,
     "microtubule-gap": fig_microtubule_gap,
     "hero": fig_hero,
+    "hero-narrow": fig_hero_narrow,
     "constellation": fig_constellation,
     "thread": fig_thread,
     "solar-budget": fig_solar_budget,
@@ -2490,9 +2765,57 @@ FIGURES = {
 }
 
 
+COLOR = re.compile(r'#[0-9a-fA-F]{6}\b')
+
+
+def adaptive(dark_svg, light_svg):
+    """Merge the dark and the light drawing of one figure into a file that follows the reader's color scheme.
+
+    The two drawings come from the same code with different color constants, so they are the same text apart
+    from their colors. Each pair of colors (dark, light) that occurs becomes one custom property; the dark
+    values are the defaults, a prefers-color-scheme query swaps in the light ones, and two empty marker
+    elements let an address ending #es-light or #es-dark force either set.
+    """
+    rest_dark, rest_light = COLOR.split(dark_svg), COLOR.split(light_svg)
+    if rest_dark != rest_light:
+        raise ValueError("the dark and light drawings differ in more than their colors")
+    for drawing in (dark_svg, light_svg):
+        if re.search(r'rgba?\(|hsla?\(|#[0-9a-fA-F]{3}\b(?![0-9a-fA-F])', drawing):
+            raise ValueError("a color is written in a form the merge does not handle")
+    names = {}
+    parts = [rest_dark[0]]
+    for dark, light, rest in zip(COLOR.findall(dark_svg), COLOR.findall(light_svg), rest_dark[1:]):
+        pair = (dark.lower(), light.lower())
+        if pair not in names:
+            names[pair] = "--c%d" % len(names)
+        parts.append("var(%s)" % names[pair])
+        parts.append(rest)
+    merged = "".join(parts)
+
+    def declare(index):
+        return ";".join("%s:%s" % (name, pair[index]) for pair, name in names.items())
+
+    style = ("<style>svg{%s}@media (prefers-color-scheme:light){svg{%s}}"
+             "#es-light:target~*{%s}#es-dark:target~*{%s}</style>\n"
+             '<g id="es-dark"/><g id="es-light"/>\n' % (declare(0), declare(1), declare(1), declare(0)))
+    opening = merged.index(">") + 1
+    while merged[opening] == "\n":
+        opening += 1
+    result = merged[:opening] + style + merged[opening:]
+
+    # Putting either set of colors back must give the drawing it came from.
+    for index, original in ((0, dark_svg), (1, light_svg)):
+        restored = result.replace(style, "", 1)
+        for pair, name in sorted(names.items(), key=lambda item: -len(item[1])):
+            restored = restored.replace("var(%s)" % name, pair[index])
+        if restored.lower() != original.lower():
+            raise ValueError("the merged figure does not reproduce the %s drawing" % ("dark", "light")[index])
+    return result
+
+
 def main(argv):
     args = argv[1:]
-    theme = DEFAULT_THEME
+    theme = "both"
     out = OUT
     if "--theme" in args:
         at = args.index("--theme")
@@ -2508,14 +2831,21 @@ def main(argv):
             return 2
         out = pathlib.Path(args[at + 1]).resolve()
         del args[at:at + 2]
-    use_theme(theme)
     wanted = args
     out.mkdir(parents=True, exist_ok=True)
     made = 0
     for name, build in FIGURES.items():
         if wanted and not any(w in name for w in wanted):
             continue
-        svg = build()
+        if theme == "both":
+            use_theme("dark")
+            dark = build()
+            use_theme("light")
+            svg = adaptive(dark, build())
+            use_theme(DEFAULT_THEME)
+        else:
+            use_theme(theme)
+            svg = build()
         path = out / (name + ".svg")
         path.write_text(svg, encoding="utf-8")
         shown = path.relative_to(ROOT) if ROOT in path.parents else path

@@ -8,9 +8,14 @@ description: "Takes the seed sentence apart word by word, separates the senses o
 # Reading the seed question
 {: .no_toc }
 
+> **In plain words**
+>
+> On this site's reading, the question's words for moving and adding up, kinetic and linear, each have several technical meanings, and the answer changes with the meaning. Read strictly, they mean parts that never affect one another, so entanglement between those parts never changes. Physics then answers part of the question about consciousness, but looser readings name no single kind of system. This site argues the real contest is among feedback loops whose effects do more than add up, entanglement that no ordinary model reproduces, and something beyond physical mechanism.
+{: .plain }
+
 The seed sentence asks whether "kinetic and linear only" dynamics can produce consciousness in a way that quantum entanglement might. Its key words each have several technical meanings, and the answer changes with the reading. This page separates the readings, defines each, and says which ones the rest of the site uses.
 
-> The inquiry starts with one sentence. Before physics or philosophy can say anything about it, its words have to mean one thing at a time, and five of them do not. This page does that sorting; every later page relies on it.
+> The inquiry starts with one sentence. Before physics or philosophy can say anything about it, its words have to mean one thing at a time, and several do not: "kinetic" has three senses, "linear" four, and "alone" can be read in two ways. This page does that sorting. What the later pages take from it above all is a pair of readings of "kinetic and linear only": strict, in which the parts never interact, and broad, in which they may also be coupled, but only in ways whose effects add.
 {: .thread }
 
 ## In brief
@@ -165,4 +170,4 @@ On the strict reading, physics answers part of the seed question: parts that nev
 
 ---
 
-Previous: [The question](index.md) · Next: [A ladder of dynamical regimes](regimes.md)
+Previous: [The question](index.md) · Next: [A ladder of dynamical regimes](regimes.md) · Main line, stop 1 of 13. Next stop: [A ladder of dynamical regimes](regimes.md)

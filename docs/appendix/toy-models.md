@@ -8,6 +8,11 @@ description: "Twelve short Python programs that make the site's physics claims c
 # Toy models
 {: .no_toc }
 
+> **In plain words**
+>
+> Twelve short programs each work out one physics result this site's argument relies on, and check their own answers. They illustrate established results and are not new science. In the first, two particles that only move, without acting on one another, never become entangled with each other, but a spring-like link entangles them. Another illustrates that systems whose effects only add up, with finitely many variables, cannot hold a memory in two stable states. It does not show that brains have effects that do more than add up, or that such effects are enough for anything further.
+{: .plain }
+
 A toy model, on this site, is a short program that computes one physics result the argument relies on, in the simplest system that shows it, and checks its own answer against an independent expectation: an exact formula, a conservation law or a second method. There are twelve. They illustrate established results and are not new science, and each one states what it does not show. Every number on this page is printed by the models themselves or follows from their output by arithmetic shown beside it.
 
 ## How to run them
@@ -141,7 +146,7 @@ Fermions hop between neighboring sites of a ring without interacting, starting w
 | Largest entropy without hopping | 0 | `max_entropy_without_hopping` |
 
 ![Line chart. The entanglement entropy of a 16-site block of free fermions rises from 0 almost linearly, then bends over and reaches 9.75 nats at time 12. A prediction from freely moving entangled pairs tracks it closely and reaches 9.90. The maximum possible is 11.09.](../assets/figures/free-fermion-growth.svg)
-*With hopping alone and no interaction, entanglement between a region and the rest grows at a steady rate and then levels off, as if carried by pairs of particles flying apart (toy model m04; Rényi-2 entropy in nats, time in units of 1/J).*
+*With hopping alone and no interaction between particles, entanglement between a region of sites and the rest grows at a steady rate and then levels off, as if carried by pairs of particles flying apart. What grows is entanglement between regions, not between particles (toy model m04; Rényi-2 entropy in nats, time in units of 1/J).*
 
 | Time (1/J) | Exact (nats) | Pair prediction (nats) |
 |--:|--:|--:|
@@ -192,7 +197,7 @@ Values from `series.decay_concurrence_a_*` (first point) and `death_Gt_formula_a
 The re-preparation rows feed the [ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md): once the interval between renewals is longer than the lifetime, the average entanglement falls in inverse proportion to that interval.
 
 ![Two charts. Left: the concurrence of a pair of qubits against time. It starts at 0.667, falls to exactly zero after one lifetime, stays at zero for a second lifetime, and is then re-prepared; the saw-tooth repeats three times, so the pair is entangled half the time. Right: the share of time the pair is entangled against the interval between re-preparations: 100 percent at half a lifetime and at one lifetime, 50 percent at two, 20 percent at five and 5 percent at twenty.](../assets/figures/regeneration.svg)
-*Part (c) of the model: the bookkeeping of renewal for the a = 1 pair. The same data, at three renewal rates, make the picture at the top of the [home page](../index.md) (toy model m05).*
+*Part (c) of the model: the bookkeeping of renewal for the a = 1 pair. "Lifetime" in the figure is the death time in the re-preparation rows above, the time at which the pair's entanglement reaches zero. The same data, at three renewal rates, make the picture at the top of the [home page](../index.md) (toy model m05).*
 
 **What it does not show:** any mechanism that could regenerate entanglement, since re-preparation is assumed ideal and instantaneous; thermal, correlated or memory-bearing noise; more than two qubits; how fast entanglement is lost in any real system, since the rates are set to 1.
 
@@ -370,7 +375,7 @@ Entanglement is monogamous: what one qubit shares with a second limits what it c
 
 The 0.67% for six qubits is 2 entangled pairs among 300 tested (20 states × 15 pairs).
 
-![Two line charts against circuit layer, 1 to 12, for 8 qubits. Left: the number of qubit pairs entangled with each other rises to 7 of 28 after layer 2, then falls to zero from layer 7 on. Right: the entanglement of one qubit with the rest rises from 0.488 to 0.681 nats, close to the maximum ln 2 = 0.693.](../assets/figures/dilution.svg)
+![Two line charts against circuit layer, 1 to 12, for 8 qubits. Left: the number of qubit pairs entangled with each other rises to 7 of 28 after layer 2, then falls to zero from layer 7 on. Right: the mean entanglement of one qubit with the other seven rises from 0.488 to 0.681 nats, close to the maximum ln 2 = 0.693.](../assets/figures/dilution.svg)
 *Random two-qubit interactions first entangle neighbors in pairs; as they continue, every qubit becomes almost maximally entangled with the rest while no two qubits stay entangled with each other (toy model m11).*
 
 | Layer | Entangled pairs (of 28) | One qubit with the rest (nats) |

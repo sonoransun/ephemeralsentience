@@ -8,6 +8,11 @@ description: "What changes across the whole brain when anesthetics remove consci
 # The brain under anesthesia
 {: .no_toc }
 
+> **In plain words**
+>
+> Under anesthesia, unresponsiveness is often not unconsciousness, judging by what people report afterward. No brain signature found so far is specific to consciousness, though the evidence is mixed, and none of the measurements looks for quantum states. The anesthesia findings, on this site's reading, favor ordinary parts whose effects do more than add up over matter whose effects only add up, and leave the quantum question open.
+{: .plain }
+
 When anesthetics remove consciousness, the brain does not switch off. It keeps roughly half or more of its energy use, its neurons keep firing, and its sensory areas keep answering the world. With most agents, what fails is integrated, differentiated, recurrent activity: feedback between areas, the brain-wide echo of a stimulus, and the range of patterns the cortex moves through.
 
 > [What each theory requires](../consciousness/theories.md) set out what the classical theories ask of a brain: ignition, recurrence, integration. This page asks which of these change, across the whole brain, when an anesthetic removes responsiveness and, often, experience with it.
@@ -56,6 +61,9 @@ These are correlates of connectedness, not of consciousness as such: 80% of inte
 
 ### The thalamus: switch or readout
 
+**Technical detail, in short:** Whether one brain structure (the thalamus) switches consciousness or only reads out activity elsewhere is unresolved: stimulating its central part reversed the behavioral signs of anesthesia in monkeys, and timing studies point both ways.
+{: .es-gist }
+
 Alkire and colleagues, who proposed a "thalamocortical switch" in 2000, wrote in 2008 that the thalamic effect "may represent a readout of global cortical activity rather than a consciousness switch" ([Alkire et al. 2008](../appendix/references.md#alkire2008)). Against that, stimulating the central thalamus reversed the signs of anesthesia in macaques in three independent studies ([Redinbaugh et al. 2020](../appendix/references.md#redinbaugh2020); [Bastos et al. 2021](../appendix/references.md#bastos2021); [Tasserie et al. 2022](../appendix/references.md#tasserie2022)), though "awakening" there is scored behaviorally. Timing points both ways: in patients with deep-brain electrodes, cortex changed at loss of consciousness with "little change" subcortically ([Velly et al. 2007](../appendix/references.md#velly2007)), while in rats under propofol the thalamus changed first ([Baker et al. 2014](../appendix/references.md#baker2014)). The question is open.
 
 ## Connectivity and the direction of traffic
@@ -95,6 +103,9 @@ All the human perturbational-complexity data under anesthesia come from one rese
 In mice, light-driven depolarization of the far end of the apical dendrite (the long branch of a large layer 5 pyramidal neuron) made the cell body fire when awake, and failed to under "three different anesthetics" ([Suzuki and Larkum 2020](../appendix/references.md#suzuki2020)). The authors' inference is conditional: if feedback arrives mainly through these dendrites, the decoupling explains why anesthesia blocks feedback. An independent laboratory found that layer 5 pyramidal cells, and no other cortical cell type, become synchronized by anesthetics ([Bharioke et al. 2022](../appendix/references.md#bharioke2022)). The endpoint is the righting reflex, and no direct replication has been reported.
 
 ## Criticality and stability
+
+**Technical detail, in short:** One study of two monkeys and three people places the waking brain's activity between order and chaos (near criticality) and finds that anesthesia pushes it toward instability. The reading is disputed.
+{: .es-gist }
 
 A system near criticality sits between order and chaos, where a small push can spread widely without running away. With tools "that do not assume linearity", [Toker et al. 2022](../appendix/references.md#toker2022) place waking cortex near "the edge-of-chaos critical point" and find that anesthesia pushes it toward instability (two macaques, three humans). Critics note that the power laws taken as signs of criticality also arise away from it ([Touboul and Destexhe 2017](../appendix/references.md#touboul2017)); proponents reply, from 140 datasets on brain function generally, not consciousness, that the dispute reflects "a methodological choice with no bearing on underlying dynamics" ([Hengen and Shew 2025](../appendix/references.md#hengen2025)).
 
@@ -167,7 +178,7 @@ It does not settle the quantum question, because nothing at this level looks for
 ### Try it
 {: .no_toc }
 
-- Run `python3 models/m06_linear_limits.py` and read part (c) of its report. A linear system with loss ends in one state from every start; add one cubic term and it has two. That is the bare mathematics behind the first paragraph of [What the data imply for each family](#what-the-data-imply-for-each-family): no finite linear system has two isolated stable states, so none has the thresholds, the bistability or, beyond the lag of slow responses, the hysteresis reported on this page. The model illustrates a theorem; it is not a model of cortex.
+- Run `python3 models/m06_linear_limits.py` and read part (c) of its report. A linear system with loss ends in one state from every start; add one cubic term and it has two. That is the bare mathematics behind the first paragraph of [What the data imply for each family](#what-the-data-imply-for-each-family): no finite linear system has two isolated stable states, so none has the thresholds, the bistability or, beyond the lag of slow responses, the hysteresis reported on this page. The model illustrates a theorem; it is not a model of cortex. To read the results without running anything, see the model's write-up on [Toy models](../appendix/toy-models.md#m06).
 
 ### Questions to take further
 {: .no_toc }
@@ -196,4 +207,4 @@ It does not settle the quantum question, because nothing at this level looks for
 
 ---
 
-Previous: [What anesthesia shows](anesthesia.md) · Next: [Coherence in neuronal microtubules](microtubules.md)
+Previous: [What anesthesia shows](anesthesia.md) · Next: [Coherence in neuronal microtubules](microtubules.md) · Main line, stop 10 of 13. Next stop: [Experiments that could decide](experiments.md)

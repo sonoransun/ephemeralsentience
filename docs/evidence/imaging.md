@@ -8,9 +8,14 @@ description: "What brain imaging has and has not shown about entanglement, what 
 # MRI, PET and nuclear spins
 {: .no_toc }
 
+> **In plain words**
+>
+> Have brain scans shown entanglement doing anything for experience? One MRI study reported a burst of signal with each heartbeat, which its authors take as evidence of entanglement brought about by brain function. That reading is disputed, and no independent repeat has been reported. PET scans create photon pairs, and the evidence points to most being entangled from birth, but clinical scanners do not use this and no study links it to brain function. On this site's reading, entanglement inside a head says nothing by itself about experience.
+{: .plain }
+
 MRI works by steering the spins of atomic nuclei, and every PET scan creates photon pairs, most of them entangled from birth. This page keeps apart three things often run together: a 2022 claim that MRI may have witnessed entanglement in the living brain, what nuclear spins in warm tissue can hold, and the entanglement that PET produces but does not use. None shows entanglement doing anything for experience.
 
-> [Entanglement and entangled ensembles](../physics/entanglement.md) set the standard of proof: a correlation is not enough, and a witness must beat a bound that every unentangled state obeys. This page applies that standard to MRI, to PET, and to nuclear spins in warm tissue.
+> [Coherence in neuronal microtubules](microtubules.md) found that no experiment has measured a coherence time or entanglement in microtubules, where the best-known quantum theory of consciousness points. [Entanglement and entangled ensembles](../physics/entanglement.md) set the standard of proof: a correlation is not enough, and a witness must beat a bound that every unentangled state obeys. This page applies that standard to MRI, to PET, and to nuclear spins in warm tissue.
 {: .thread }
 
 ## In brief
@@ -52,6 +57,9 @@ Kerskens and López Pérez take the proton spins of brain water as the two quant
 
 ### The objections
 
+**Technical detail, in short:** A critic argues that the signal does not prove entanglement and that nuclear spins settled at body temperature cannot be entangled, and the authors reply. Neither side has published a simulation of the scan in tissue using ordinary (classical) physics.
+{: .es-gist }
+
 The first objection concerns the classical signal. "Intermolecular multiple-quantum coherence" names signals from weak magnetic couplings between distant molecules, and both sides agree they are classical: [Jeener 2000](../appendix/references.md#jeener2000) showed on a simple example that classical and quantum treatments give the same result, and the 2022 paper uses that signal as its classical bound. [Warren 2023](../appendix/references.md#kerskenscritiques), whose group introduced these signals for imaging ([Warren et al. 1998](../appendix/references.md#warren1998)), says they "are absolutely not a witness to entanglement", that the classical maximum for a standard sequence "is 41% of the bulk magnetization", and that "the article provides no evidence to justify this claim." The reply answers that 41% needs an echo time of 806 ms and no relaxation; at their 5 ms the classical maximum is 0.4%, 0.13% with relaxation and below 0.01% under saturation, so the bursts are "at least a thousand times higher than this threshold", and unlike that classical signal they did not depend on the correlation distance set by the gradients. It concedes "It is now clear that we have not measured iZQC", the classical signal first named, and holds the non-classical reading "if our assumptions about the maximal classical signal are right".
 
 Warren offers no classical model of the bursts; tissue is too complex to calculate, he argues, so the lack of one proves nothing. Neither side has published a classical simulation of this sequence in tissue, and a 2026 review judges motion and blood-flow confounds plausible ([Arias-Carrión et al. 2026](../appendix/references.md#ariascarrion2026)).
@@ -67,6 +75,9 @@ No independent replication, positive or negative, has been reported. One 2026 re
 ## Nuclear spins in living tissue
 
 ### Polarization of a few parts per million
+
+**Technical detail, in short:** Water protons behave like tiny magnets: in a 3 tesla scanner at body temperature, about ten more in a million point along the field than against it.
+{: .es-gist }
 
 For spin-½ nuclei the polarization, the fractional excess along the field, is
 
@@ -84,6 +95,9 @@ where ω₀ is 2π times the spins' precession frequency ν, so that ħω₀ = h
 {: .example }
 
 ### Why thermal spin ensembles are not entangled
+
+**Technical detail, in short:** Nuclear spins in tissue that have settled at body temperature (thermal spins) are not entangled. A theorem shows this for the few spins in one molecule but does not alone settle a large sample.
+{: .es-gist }
 
 For bulk water, the equilibrium state in a strong field is a [product state](../appendix/glossary.md#product-state) of single spins, and weak couplings between distant molecules create no significant terms that would break its separability ([Warren 2023](../appendix/references.md#kerskenscritiques)). For the few coupled spins in one molecule, [Braunstein et al. 1999](../appendix/references.md#braunstein1999) proved that any state of N spins within a distance ε of complete disorder is separable if
 
@@ -207,7 +221,7 @@ For the ephemeral sentience hypothesis the spin results cut both ways (**Project
 ### Try it
 {: .no_toc }
 
-- Run `python3 models/m12_spin_ensembles.py`. Part (a) of its report is this page's polarization arithmetic for three nuclei at three fields; part (c) finds the singlet fraction of one half above which a noisy two-spin state is entangled; part (d) gives the parahydrogen fractions of the figure and its table.
+- Run `python3 models/m12_spin_ensembles.py`. Part (a) of its report is this page's polarization arithmetic for three nuclei at three fields; part (c) finds the singlet fraction of one half above which a noisy two-spin state is entangled; part (d) gives the parahydrogen fractions of the figure and its table. To read the main results without running anything, see the model's write-up on [Toy models](../appendix/toy-models.md#m12).
 - In that script, change `PAIR_FIELD = 3.0` to `7.0` and predict part (e) before running it: does a stronger magnet bring two thermal spins closer to entanglement? It takes them further away. The singlet fraction goes from 2.4 × 10⁻¹¹ below one quarter to 1.3 × 10⁻¹⁰ below it, because lining two spins up along the field makes them less of a singlet, not more. All the model's checks still pass.
 
 ### Questions to take further
@@ -237,4 +251,4 @@ For the ephemeral sentience hypothesis the spin results cut both ways (**Project
 
 ---
 
-Previous: [Coherence in neuronal microtubules](microtubules.md) · Next: [Isotopes, spins and radical pairs](isotopes-and-spins.md)
+Previous: [Coherence in neuronal microtubules](microtubules.md) · Next: [Isotopes, spins and radical pairs](isotopes-and-spins.md) · Main line resumes at: [Experiments that could decide](experiments.md)

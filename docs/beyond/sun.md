@@ -8,9 +8,17 @@ description: "A quantified account of the Sun's part in the complexity of the so
 # What the Sun supplies
 {: .no_toc }
 
+> **Not independently reviewed.** This page was added on 6 December 2026, after the rest of the site had been reviewed. Its new sources were checked once, and no second reader has checked the page against the research record. [Status and future evaluation](../appendix/status.md#five-pages-added-on-6-december-2026) says what was read and what to check first.
+{: .note }
+
+> **In plain words**
+>
+> Does the Sun supply entanglement to the things on Earth that build and keep their own order, from a thunderstorm to a brain? Sunlight is nearly all the power reaching Earth's surface, but its photons arrive unentangled with one another. On this site's reading, light absorbed in photosynthesis does create entanglement, one pair at a time, but that entanglement does not last. As far as the evidence goes, no function has been shown to depend on it. If entanglement matters for mind, this site argues, the Sun's part is to pay for making it, again and again.
+{: .plain }
+
 Almost everything on Earth that builds and keeps its own order, from a thunderstorm to a brain, runs on sunlight. This page puts numbers on that role and tests a stronger reading of it: that the Sun provides an entangled basis for complexity and self-organization. The numbers divide cleanly. The Sun supplies a steady flow of [free energy](../appendix/glossary.md#free-energy), about 122,000 terawatts absorbed, which the planet hands back to space at more than twenty times the entropy. It does not supply entanglement that anything on Earth could use: sunlight is thermal light, and the entanglement that light leaves in living matter is made where it is absorbed, one pair at a time, and does not last.
 
-> [Self-organization to realization](self-organization.md) found that order builds itself only where energy flows through interacting, nonlinear matter. This page measures the flow that drives nearly all of it on Earth, and asks whether the Sun supplies entanglement as well.
+> [Self-organization to realization](self-organization.md) found that order builds itself only where energy flows through interacting, nonlinear matter. This page measures the flow that drives nearly all of it on Earth, and asks whether the Sun supplies entanglement as well. It answers a request put to this site: to quantify the Sun's role as an entangled basis of complexity and self-organization.
 {: .thread }
 
 ## In brief
@@ -38,6 +46,9 @@ Gravity can be dealt with at once. The Sun's mass parameter is 1.3271244 × 10²
 
 ## The budget
 
+**Technical detail, in short:** By this site's arithmetic, sunlight is 99.96 percent of the power arriving at Earth's surface, and the rest comes from Earth's interior and the tides.
+{: .es-gist }
+
 The International Astronomical Union fixes nominal values for the Sun: a luminosity of 3.828 × 10²⁶ W and an irradiance of 1361 W per square meter at Earth's distance ([Prša et al. 2016](../appendix/references.md#prsa2016)). They are conversion constants set close to the measurements: the irradiance averaged 1361 ± 0.5 W/m² over a solar cycle and varies by about 0.08%. The supply is steady.
 
 Earth presents a disk of radius 6.3781 × 10⁶ m, so it intercepts 1361 × π × (6.3781 × 10⁶)² = 1.74 × 10¹⁷ W, or 174,000 TW (a terawatt is 10¹² W): one part in 2.2 billion of the Sun's output. With a typical albedo of 0.30 ([Wu and Liu 2010](../appendix/references.md#wu2010)), about 122,000 TW is absorbed.
@@ -45,7 +56,7 @@ Earth presents a disk of radius 6.3781 × 10⁶ m, so it intercepts 1361 × π �
 Heat also flows out of Earth's interior at 47 ± 2 TW ([Davies and Davies 2010](../appendix/references.md#davies2010)). The tides dissipate a few terawatts: 1 TW in the deep ocean is "25-30% of the total" ([Egbert and Ray 2000](../appendix/references.md#egbert2000)), implying 3.3 to 4 TW, and another estimate is "around 5 TW" ([Kleidon 2012](../appendix/references.md#kleidon2012)). Sunlight is therefore 122,000 of roughly 122,050 TW, or 99.96% (this site's arithmetic).
 
 ![Dot chart on a logarithmic power axis from 10¹² to 10¹⁸ watts. Sunlight at Earth: 174,000 TW intercepted, 122,000 TW absorbed. Driven by it: at most about 6,000 TW in heat engines of air and sea, 1,000 TW in winds, 560 TW lifting water, 215 TW in photosynthesis. For scale: human activity about 47 TW, Earth's interior heat 47 TW, tides 3 to 5 TW.](../assets/figures/solar-budget.svg)
-*Power at Earth's surface, on a scale where each step is a factor of ten. Sunlight exceeds every other source by more than three such steps. The middle group is one author's estimates, the first of them an upper limit.*
+*Power at Earth's surface, on a scale where each step is a factor of ten. Sunlight exceeds every other source by more than three such steps. The middle group, the figure for human activity and the upper figure for the tides are one author's estimates, the first of the middle group an upper limit.*
 
 | Flow | Power | Basis | Source |
 |:--|:--|:--|:--|
@@ -71,7 +82,7 @@ What the Sun supplies is the difference between two kinds of light. Arriving pho
 >
 > - Arriving photons, emitted at 5,772 K, have a mean energy of 2.70 kT = 2.15 × 10⁻¹⁹ J. The absorbed power is 5.7 × 10³⁵ of them per second.
 > - Departing photons, emitted at 255 K, have a mean energy of 9.5 × 10⁻²¹ J. The same power is 1.3 × 10³⁷ of them per second.
-> - The ratio is 5,772 ÷ 255 = 22.7.
+> - The ratio is 5,772 ÷ 255 = 22.6.
 >
 > Radiation carries entropy equal to four thirds of its energy divided by its temperature. In: (4/3) × 1.22 × 10¹⁷ W ÷ 5,772 K = 2.8 × 10¹³ W/K. Out: (4/3) × 1.22 × 10¹⁷ W ÷ 255 K = 6.4 × 10¹⁴ W/K. The net export is 6.1 × 10¹⁴ W/K. Divided by Boltzmann's constant times ln 2, 9.57 × 10⁻²⁴ J/K, that is 6.4 × 10³⁷ bits per second. A fuller accounting, which counts the entropy gained by reflected sunlight, gives 6.48 to 6.55 × 10¹⁴ W/K ([Wu and Liu 2010](../appendix/references.md#wu2010)). The four-thirds rule and the mean photon energy follow the appendix of [Lineweaver and Egan 2008](../appendix/references.md#lineweaver2008); the arithmetic is this site's.
 {: .example }
@@ -196,4 +207,4 @@ The seed question sets kinetic, linear dynamics against entanglement. The Sun an
 
 ---
 
-Previous: [Self-organization to realization](self-organization.md) · Next: [The dancing Wu Li masters](wu-li.md)
+Previous: [Self-organization to realization](self-organization.md) · Next: [The dancing Wu Li masters](wu-li.md) · Main line resumes at: [The brain under anesthesia](../evidence/anesthesia-brain.md)

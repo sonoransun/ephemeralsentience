@@ -8,6 +8,11 @@ description: "What has been measured in microtubules, how it bears on Orch OR, a
 # Coherence in neuronal microtubules
 {: .no_toc }
 
+> **In plain words**
+>
+> Has anyone measured the quantum states that Orch OR, the best-known quantum theory of consciousness, places in the protein tubes that shape neurons (microtubules)? As far as the evidence goes, no experiment has measured how long such a state lasts (its coherence time), or entanglement there. One effect in purified protein, energy traveling farther than standard hopping theory predicts, has no established mechanism, quantum or ordinary, and no independent repeat. Another, a modestly brighter glow under weak ultraviolet light, is on this site's reading evidence neither for entanglement nor against accounts where matter only moves and effects only add up.
+{: .plain }
+
 Microtubules are protein tubes that shape neurons and carry cargo along them. Orch OR, the best-known quantum theory of consciousness, makes them the site of superpositions whose collapse is experience. What has been measured is an ultraviolet excitation that migrates a few nanometers in purified protein, a modestly brighter ultraviolet glow, electrical resonances reported by one laboratory, and small, conflicting effects of microtubule drugs on anesthesia. None of these measures a coherence time or entanglement, and the optical effects lie many orders of magnitude from a conscious moment in a living brain.
 
 > [The brain under anesthesia](anesthesia-brain.md) found that nothing at the whole-brain level looks for quantum states. The best-known proposal for where to look is [Orch OR](../consciousness/quantum-mind.md), and it points at microtubules. This page asks what has been measured there.
@@ -116,6 +121,9 @@ The design limits the rat result: drug sessions always followed control sessions
 
 ## The claim that the substrate is experimentally supported
 
+**Technical detail, in short:** Proponents call a quantum state in the protein tubes experimentally supported. One such claim cites papers that did not measure how long it lasts, and the energy-migration experiment's senior author writes that the hypothesis awaits experimental verification.
+{: .es-gist }
+
 The strongest proponent statement is a 2025 review titled "A quantum microtubule substrate of consciousness is experimentally supported" ([Wiest 2025](../appendix/references.md#wiest2025)). It argues that only an entangled state can be an objective whole, and that "experiments have now demonstrated nontrivial quantum effects in MTs at room temperature". Its evidence of entanglement in the brain is an MRI study that, a published comment says, "provides no evidence to justify this claim" ([Warren 2023](../appendix/references.md#warren2023); see [MRI, PET and nuclear spins](imaging.md)); on its unity argument see [The unity argument for entanglement](../consciousness/unity-argument.md). The rat paper says room-temperature coherence in microtubules "has now been experimentally verified", citing superradiance and resonance papers that measured no coherence time, and that Orch OR produced "the only confirmatory evidence among theories tested" in a Templeton-funded program, a passage its review record shows a referee proposed; a referee also proposed the abstract's sentences tying the result to a quantum state ([Khan et al. 2024](../appendix/references.md#khan2024)).
 
 Others state less. The foundation's record shows one pre-registered project on one theory (230,000 US dollars, 2021), not described as a contest between theories; its one listed paper is the energy-migration study ([Templeton World Charity Foundation 2021](../appendix/references.md#twcf2021)). Scholes, its senior author, wrote that the microtubule hypothesis "awaits experimental verification" and that a living system "would likely mimic a quantum system rather than incorporate a genuine quantum system" ([Scholes and Fleming 2026](../appendix/references.md#scholes2026)). A sympathetic synthesis concludes: "These observations do not establish that sustained quantum coherence exists in microtubules, let alone that it causes consciousness" ([Echternach 2026](../appendix/references.md#echternach2026)).
@@ -129,7 +137,7 @@ The feasibility critics target the qubit. Reimers and colleagues found the coher
 ## The gap between the measurements and a conscious moment
 
 ![Range chart on a logarithmic time axis from 10⁻¹⁶ seconds to 1 second. Modeled tubulin dipole oscillations, 1.4 to 2.1 femtoseconds per cycle. Electronic decoherence observed in molecules, 10 femtoseconds to 30 picoseconds. Microtubule kink decoherence calculated by Tegmark, about 10⁻¹³ seconds. Tryptophan fluorescence in the migration experiment, nanoseconds. Decoherence with Orch OR inputs calculated by proponents, 10⁻⁵ to 10⁻⁴ seconds. One Orch OR conscious event, 25 milliseconds. A bracket marks the gap between the proponents' longest calculated time and the 25 millisecond event: a factor of 250.](../assets/figures/microtubule-gap.svg)
-*The table below on a logarithmic scale. Every measured, modeled or calculated time lies to the left of the event the theory needs; the fluorescence row, given in the table only as "nanoseconds", is drawn at one nanosecond.*
+*The table below on a logarithmic scale. Every measured, modeled or calculated time lies to the left of the event the theory needs; the fluorescence row, given in the table only as "nanoseconds", is drawn at one nanosecond. The bracket marks the smallest gap drawn, 250 times, from the upper end of the proponents' calculated range to the event; from the nearest measured time, the fluorescence, the gap is about 2.5 × 10⁷ (this site's arithmetic, below).*
 
 | Quantity | Time | Basis | Source |
 |:--|:--|:--|:--|
@@ -180,8 +188,8 @@ The seed question asks whether kinetic, linear dynamics could do what entangleme
 ### Try it
 {: .no_toc }
 
-- Run `python3 models/m11_monogamy_dilution.py` and read part (a) of its report. Its W state is the ideal case this page mentions: one excitation shared evenly among three two-level systems, with every pair entangled (concurrence 0.6667). The model has no surroundings and no emitted light, so it shows what such a shared excitation is, not whether tubulin holds one.
-- Run `python3 models/m05_ephemeral_entanglement.py` and read part (b). For some starting states the entanglement between two qubits reaches exactly zero at a finite time while each qubit's own coherence is still decaying smoothly. It shows why a coherence time, the second grade of evidence above, would still not be a measurement of entanglement, the third.
+- Run `python3 models/m11_monogamy_dilution.py` and read part (a) of its report. Its W state is the ideal case this page mentions: one excitation shared evenly among three two-level systems, with every pair entangled (concurrence 0.6667). The model has no surroundings and no emitted light, so it shows what such a shared excitation is, not whether tubulin holds one. To read the results without running anything, see the model's write-up on [Toy models](../appendix/toy-models.md#m11).
+- Run `python3 models/m05_ephemeral_entanglement.py` and read part (b). For some starting states the entanglement between two qubits reaches exactly zero at a finite time while each qubit's own coherence is still decaying smoothly. It shows why a coherence time, the second grade of evidence above, would still not be a measurement of entanglement, the third. To read the results without running anything, see the model's write-up on [Toy models](../appendix/toy-models.md#m05).
 
 ### Questions to take further
 {: .no_toc }
@@ -205,9 +213,10 @@ The seed question asks whether kinetic, linear dynamics could do what entangleme
 
 - Orch OR as a whole, with the tests of its collapse: [Quantum theories of mind](../consciousness/quantum-mind.md).
 - The decoherence dispute in full, and the lifetimes of other carriers: [Decoherence and ephemerality](../physics/ephemerality.md).
+- The next page in reading order, on what MRI and PET measure and what nuclear spins could carry: [MRI, PET and nuclear spins](imaging.md).
 - The experiments that would close the gap, set beside those for the other proposals: [Experiments that could decide](experiments.md).
 - What news would change this page: the watch list on [Status and future evaluation](../appendix/status.md#watch-list).
 
 ---
 
-Previous: [The brain under anesthesia](anesthesia-brain.md) · Next: [MRI, PET and nuclear spins](imaging.md)
+Previous: [The brain under anesthesia](anesthesia-brain.md) · Next: [MRI, PET and nuclear spins](imaging.md) · Main line resumes at: [Experiments that could decide](experiments.md)

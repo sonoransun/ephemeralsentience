@@ -1,6 +1,6 @@
-// EphemeralSentience, light. Use with: color_scheme: ephemeral-light in _config.yml, the color-scheme
-// meta tag in _includes/head_custom.html set to "light", and figures redrawn with
-//   python3 tools/make_figures.py --theme light
+// EphemeralSentience, light. Compiled into a stylesheet of its own by assets/css/just-the-docs-ephemeral-light.scss
+// and linked from _includes/head_custom.html: readers get it when their device asks for light, when they choose
+// it with the switch in the page header, and in print. The figures carry both sets of colors and follow.
 // The figures' light surface is #fcfcfb; the page is a slightly warmer paper so they read as cards.
 
 $color-scheme: light;
@@ -44,5 +44,6 @@ $es-violet-ink: #4c33b8;
 $es-amber: #eda100;
 $es-amber-ink: #7a5300;
 $es-tint: 0.12;
+$es-link-rule: 0.66;
 
 @import "./vendor/accessible-pygments/github-light";

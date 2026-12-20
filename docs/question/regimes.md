@@ -8,6 +8,11 @@ description: "Seven rungs of physical dynamics, from free motion to proposals be
 # A ladder of dynamical regimes
 {: .no_toc }
 
+> **In plain words**
+>
+> Physical systems can be ranked on a ladder by what their parts can do to one another, and the question's strict and broad readings are its bottom two rungs. On the lowest, nothing interacts. On the next, effects only add up, and a system with finitely many variables cannot keep several separate memories or sustain a self-regulating rhythm. On this site's reading, two theories of consciousness, as stated, ask only for feedback loops, which such systems can have, and the rest disagree about which higher rung is needed.
+{: .plain }
+
 Physical systems can be ranked on a ladder of seven rungs by what their dynamics lets the parts do to one another. Nonlinearity marks the key boundary twice, among classical systems and among quantum ones.
 
 > [Reading the seed question](readings.md) left "kinetic and linear only" with a strict reading and a broad one. This page gives the two readings an address, the bottom two rungs of a ladder, so that every later claim can say which rung it is about.
@@ -32,7 +37,7 @@ Physical systems can be ranked on a ladder of seven rungs by what their dynamics
 Each rung adds one ingredient to those below.
 
 ![A ladder of seven rungs, drawn from the top down. Rung 6, beyond physical mechanism, adds non-physical causes or principles. Rung 5, beyond unitary quantum mechanics, adds objective collapse. Rung 4, non-classical quantum, adds Bell-nonlocal correlations, contextuality and quantum computational advantage. Rung 3, nonlinear, closed-loop and driven, adds feedback, attractors, rhythms and self-organized patterns. Rung 2, nonlinear and open-loop, adds thresholds, collisions and logic gates in a chain. Rung 1, linear coupling, adds interaction whose effects add. Rung 0, free motion: nothing interacts. A line between rungs 1 and 2 marks nonlinearity, the classical dividing line; a line between rungs 3 and 4 marks a non-Gaussian ingredient, the quantum dividing line. Rungs 0 and 1 are boxed as what "kinetic and linear only" covers. A last column names the theories whose essential ingredient can first exist at each rung.](../assets/figures/ladder.svg)
-*The ladder, with the two dividing lines and the seed question's own regime boxed. The right-hand column is this site's reading of the lowest rung at which each theory's essential ingredient can exist; the table at the end of this page gives the detail.*
+*The ladder, with the two dividing lines and the seed question's own regime boxed. The right-hand column is this site's reading of the lowest rung at which each theory's essential ingredient can exist; the table under [Which theories need which rung](#which-theories-need-which-rung) gives the detail.*
 
 | Rung | Name | What it adds |
 |:--|:--|:--|
@@ -53,7 +58,9 @@ The seed question asks whether rungs 0 and 1 can do what rung 4 is hypothesized 
 > 3. Does any output come back as an input, with energy flowing through to keep it going? If not, rung 2: a row of dominoes, a calculation run once through a chain of gates.
 > 4. Does describing what it does need quantum states that no classical model reproduces? If not, rung 3: a pendulum clock, a living cell, a brain as neuroscience models it.
 >
-> A pendulum clock answers yes, yes, yes, no: its escapement is a switch, the swing regulates the escapement that drives it, and a falling weight supplies the energy. So it sits on rung 3, which is why it settles into the same swing from many different pushes. A laser beam crossing an empty room answers no at the first question. The procedure is this site's summary of the rungs, not a classification found in the literature (**Project inference**).
+> A pendulum clock answers yes, yes, yes, no: its escapement is a switch, the swing regulates the escapement that drives it, and a falling weight supplies the energy. So it sits on rung 3, which is why it settles into the same swing from many different pushes. A laser beam crossing an empty room answers no at the first question. So do two entangled photons in flight: they do not act on one another, and free motion only carries the entanglement already between them. What puts a Bell experiment on rung 4 lies in the source that made the pair and the measurements that test it.
+>
+> A system that gets as far as question 3 and has loops but no supply of energy also stops there. So it lands on rung 2, although that rung is named open-loop: rung 3 needs both the loops and a flow of energy that keeps the system away from equilibrium. The procedure is this site's summary of the rungs, not a classification found in the literature (**Project inference**).
 {: .example }
 
 ## The seven rungs
@@ -181,4 +188,4 @@ Except on integrated information theory, which accepts a loop of simple units, a
 
 ---
 
-Previous: [Reading the seed question](readings.md) · Next: [Four families of answer](answers.md)
+Previous: [Reading the seed question](readings.md) · Next: [Four families of answer](answers.md) · Main line, stop 2 of 13. Next stop: [What kinetic, linear dynamics can and cannot do](../physics/kinetic-and-linear.md)

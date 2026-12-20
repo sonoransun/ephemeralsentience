@@ -1,12 +1,19 @@
 #!/usr/bin/env python3
-"""Rewrite the Previous/Next line at the foot of every page from the reading order listed below.
+"""Rewrite the reading-order line at the foot of every page from the two lists below.
 
 Run from the repository root after adding, removing or moving a page:  python3 tools/reading_order.py
+
+ORDER is every page in reading order: the line's "Previous" and "Next". MAIN_LINE is the shorter path through
+the argument, thirteen pages of the fifty-three, for a reader who wants the case without the side rooms; the
+line's third part says where that path goes from the page in hand: its next stop, where it starts, or where it
+resumes. The same thirteen carry a mark in the site's navigation (the list in docs/_sass/custom/custom.scss,
+section 3, must match MAIN_LINE) and are set out on the Explore page.
 """
 import pathlib, re
 DOCS = pathlib.Path(__file__).resolve().parent.parent / "docs"
 ORDER = [
- ("index.md", "Home"), ("question/index.md", "The question"), ("question/readings.md", "Reading the seed question"),
+ ("index.md", "Home"), ("in-plain-words.md", "In plain words"),
+ ("question/index.md", "The question"), ("question/readings.md", "Reading the seed question"),
  ("question/regimes.md", "A ladder of dynamical regimes"), ("question/answers.md", "Four families of answer"),
  ("physics/index.md", "Physics"), ("physics/kinetic-and-linear.md", "What kinetic, linear dynamics can and cannot do"),
  ("physics/entanglement.md", "Entanglement and entangled ensembles"),
@@ -41,11 +48,38 @@ NAV = {"consciousness/strange-loops.md": 4, "consciousness/quantum-mind.md": 5,
        "explore/lab.md": 1, "explore/trails.md": 2, "explore/questions.md": 3,
        "appendix/methodology.md": 1, "appendix/toy-models.md": 2, "appendix/objections.md": 3, "appendix/status.md": 4,
        "appendix/glossary.md": 5, "appendix/references.md": 6}
+MAIN_LINE = [
+ "question/readings.md", "question/regimes.md", "physics/kinetic-and-linear.md", "physics/linear-equivalence.md",
+ "physics/ephemerality.md", "consciousness/theories.md", "consciousness/unity-argument.md",
+ "consciousness/function-or-substrate.md", "beyond/index.md", "evidence/anesthesia-brain.md",
+ "evidence/experiments.md", "synthesis/verdict.md", "synthesis/ephemeral-sentience.md",
+]
+MAIN_LINE_ENDS = "synthesis/open-questions.md"   # where the argument closes, after the last stop
 import os
 def relpath(src, dst):
     return os.path.relpath(DOCS / dst, (DOCS / src).parent).replace(os.sep, "/")
+def main_line(path, position, titles, places):
+    """The third part of the line: where the main line goes from this page, or None after it has ended."""
+    if path in MAIN_LINE:
+        stop = MAIN_LINE.index(path) + 1
+        if stop < len(MAIN_LINE):
+            target, lead = MAIN_LINE[stop], "Main line, stop %d of %d. Next stop:" % (stop, len(MAIN_LINE))
+        else:
+            target, lead = MAIN_LINE_ENDS, "Main line, stop %d of %d. The argument closes at:" % (stop, len(MAIN_LINE))
+    else:
+        ahead = [stop for stop in MAIN_LINE if places[stop] > position]
+        if not ahead:
+            return None
+        target = ahead[0]
+        lead = "Main line starts at:" if target == MAIN_LINE[0] else "Main line resumes at:"
+    return "%s [%s](%s)" % (lead, titles[target], relpath(path, target))
 def main():
     changed = 0
+    titles = dict(ORDER)
+    places = {path: i for i, (path, title) in enumerate(ORDER)}
+    missing = [stop for stop in MAIN_LINE + [MAIN_LINE_ENDS] if stop not in places]
+    if missing:
+        raise SystemExit("MAIN_LINE names pages that are not in ORDER: %s" % ", ".join(missing))
     for i, (path, title) in enumerate(ORDER):
         f = DOCS / path
         if not f.exists():
@@ -55,6 +89,9 @@ def main():
             parts.append("Previous: [%s](%s)" % (ORDER[i-1][1], relpath(path, ORDER[i-1][0])))
         if i + 1 < len(ORDER):
             parts.append("Next: [%s](%s)" % (ORDER[i+1][1], relpath(path, ORDER[i+1][0])))
+        onward = main_line(path, i, titles, places)
+        if onward:
+            parts.append(onward)
         line = " · ".join(parts)
         text = f.read_text(encoding="utf-8")
         lines = text.rstrip("\n").split("\n")

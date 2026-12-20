@@ -8,6 +8,14 @@ description: "The hypothesis that most entanglement only makes the world classic
 # A thread held against chaos?
 {: .no_toc }
 
+> **Not independently reviewed.** This page was added on 6 December 2026, after the rest of the site had been reviewed. It examines a hypothesis put to the site by its owner. Its new sources were checked once, and no second reader has checked the page against the research record. [Status and future evaluation](../appendix/status.md#five-pages-added-on-6-december-2026) says what was read and what to check first.
+{: .note }
+
+> **In plain words**
+>
+> Could a particular pattern of entanglement, maintained against chaos, be a thread linking consciousness to experience built up and tended over a life? Physics shows a chosen pattern held against chaos only in engineered devices, each cold, isolated, steered from outside or small. No measurement shows such a pattern in neural tissue, and the thread remains a proposal with no direct evidence so far. None of this rules a thread out. On this site's reading, a thread would need interaction, feedback and a flow of energy, the marks of ordinary organization whose effects do more than add up.
+{: .plain }
+
 This page examines a second hypothesis about entanglement and experience, the counterpart of the one this site is named for. It holds that entanglement comes in two kinds. Entanglement in general, the kind every system has with its surroundings, yields the smooth classical world. A particular, specific set of entanglements, maintained against chaos, is the thread that links nurtured experience, experience built up and tended over a life, to consciousness. Physics supports much of the first claim, shows the second only in engineered devices, and offers no evidence for the third. This site examines the hypothesis and does not endorse it.
 
 > [The ephemeral sentience hypothesis](ephemeral-sentience.md) held that entanglement in a brain would be brief and have to be remade. This page takes the opposite proposal: that one particular pattern of entanglement is kept, and that it ties a life's experience to consciousness.
@@ -41,7 +49,7 @@ The hypothesis was put to this site in one sentence. This site reads it as three
 | H2 | A particular, specific set of entanglements can be maintained against chaos | Some means of protection that works in the system at hand | **Established** in engineered systems; not shown in tissue |
 | H3 | That maintained set is the thread that links nurtured experience to consciousness | Entanglement in a brain that is specific, lasting, shaped by a life and tied to experience | **Speculative** |
 
-![Three panels. First, one system joined by thin links to many small bodies around it: generic entanglement with the surroundings, which leaves a smooth classical world. Second, four bodies joined by strong links inside a dashed shield that keeps the surrounding bodies out: a chosen pattern, held only if something shields or corrects it. Third, one line running through a row of five beads, from what was built up over a life to now: the thread. Their standing is, in order, supported as physics, shown in engineered systems only, and speculative.](../assets/figures/thread.svg)
+![Three panels. First, one system joined by thin links to many small bodies around it: generic entanglement with the surroundings, which leaves a smooth classical world. Second, four bodies joined by strong links inside a dashed shield that keeps the surrounding bodies out: a chosen pattern, held only if something shields or corrects it. Third, one line running through a row of five beads, from what was built up over a life to now: the thread. Their standing is, in order, supported as physics, established in engineered systems only, and speculative.](../assets/figures/thread.svg)
 *The hypothesis in three steps, with where each stands. The pictures restate the table and carry no data.*
 
 **The hypothesis at its strongest.** It does not say that entanglement is rare, and that is its strength. The [Verdict](verdict.md) rejects the idea that entanglement suffices for experience, because entanglement is everywhere. This hypothesis agrees, gives the common kind a job of its own, making the world classical, and puts the difference between a stone and a subject in which entanglement is kept. That is this site's distinction between cheap entanglement and the private, structured, long-lived kind ([Entanglement and entangled ensembles](../physics/entanglement.md#cheap-and-expensive-entanglement)), turned into a proposal about minds. It also names something every account must explain: what a person experiences now is tied to what that person has learned and lived through, across years in which each moment of experience has come and gone. The hypothesis says the tie is a physical pattern, kept in repair as a fire is kept, and made of entanglement.
@@ -49,6 +57,9 @@ The hypothesis was put to this site in one sentence. This site reads it as three
 It is not [Orch OR](../appendix/glossary.md#orch-or), in which the conscious event is a collapse, and it is not the claim that the thread lies outside the brain, the subject of [the next page](constellation.md).
 
 ## Smoothness from entanglement
+
+**Technical detail, in short:** As far as the evidence goes, entanglement with the surroundings washes out the fine quantum structure that chaotic motion creates and yields the smooth, ordinary world. Experts disagree about how much this explains.
+{: .es-gist }
 
 The first part restates the central result of decoherence theory. When a system interacts with its surroundings in a way that depends on its state, the two become entangled, and the system taken alone loses its interference ([Decoherence and ephemerality](../physics/ephemerality.md#decoherence-is-entanglement-with-the-environment)). In the standard review, the environment "monitors certain observables of the system, destroying interference between the pointer states corresponding to their eigenvalues", and the process "enforces classicality by imposing an effective ban on the vast majority of the Hilbert space" ([Zurek 2003](../appendix/references.md#zurek2003)).
 
@@ -74,10 +85,13 @@ The hypothesis sets its thread against chaos, and the word has to be translated 
 > - the thermal time, ℏ divided by that energy: 1.055 × 10⁻³⁴ J s ÷ 4.28 × 10⁻²¹ J = 2.5 × 10⁻¹⁴ s, or 25 fs;
 > - the shortest growth time the bound allows, the thermal time divided by 2π: 3.9 fs.
 >
-> The electronic coherence measured in a photosynthetic protein at 296 K lasts 60 fs ([Duan et al. 2017](../appendix/references.md#duan2017)), about fifteen of those shortest times. A thread that held for one second would have to outlast 1 s ÷ 3.9 fs = 2.6 × 10¹⁴ of them. The bound is a ceiling, not a measured rate, and it was argued for large thermal systems, not for tissue; most systems scramble more slowly. Using it as a yardstick here is **Project inference**.
+> The electronic coherence measured in a photosynthetic protein at 296 K lasts 60 fs ([Duan et al. 2017](../appendix/references.md#duan2017)), about fifteen of those shortest times. That figure is a dephasing time, how long that coherence takes to decay, not a measure of how fast chaos scrambles, and it is set beside the bound only for scale. A thread that held for one second would have to outlast 1 s ÷ 3.9 fs = 2.6 × 10¹⁴ of them. The bound is a ceiling, not a measured rate, and it was argued for large thermal systems, not for tissue; most systems scramble more slowly. Using it as a yardstick here is **Project inference**.
 {: .example }
 
 ## What holds a particular pattern
+
+**Technical detail, in short:** In engineered systems, a particular pattern of entanglement can be held against chaos in several ways, but every case shown is cold, isolated, steered from outside or small. None is shown in tissue.
+{: .es-gist }
 
 Physics knows several ways to hold chosen entanglement against scrambling, and each has been demonstrated.
 
@@ -123,7 +137,7 @@ Whatever held a thread in a synapse would itself be replaced while the thread wa
 > - after 30 days, six half-lives, the share of the original molecules left is (1/2)⁶ = 1.6%;
 > - after a year, 73 half-lives, it is (1/2)⁷³, about 10⁻²², which for any real synapse means none.
 >
-> A memory kept for a year is kept by synapses in which, on these figures, no original protein molecule remains. What persists is a pattern that new molecules are fitted into. The figures come from cells in a dish, not a living brain, and from proteins, not every atom of a synapse; applying them to the thread is **Project inference**.
+> A memory kept for a year is kept by synapses in which, on these figures, no original protein molecule remains. What persists, on this site's reading, is a pattern that new molecules are fitted into; turnover rates alone do not show how a memory survives the replacement. The figures come from cells in a dish, not a living brain, and from proteins, not every atom of a synapse; applying them to the thread is **Project inference**.
 {: .example }
 
 A classical pattern survives this because it can be copied: new molecules are made to the old specification. A quantum state cannot be handed on that way. An unknown quantum state cannot be copied at all, since "the linearity of quantum mechanics forbids such replication" ([Wootters and Zurek 1982](../appendix/references.md#wootters1982)); it can only be moved from the old carrier to the new by an interaction, or made again from nothing. Atomic nuclei do outlast their molecules, and nuclear spin order can pass through a chemical reaction, as when a reaction of parahydrogen left its two protons entangled in the product ([Anwar et al. 2004](../appendix/references.md#anwar2004)). That is why the [nuclear-spin proposals](../physics/ephemerality.md#nuclear-spins) are the only ones in which a carrier might persist. But a nucleus that leaves a synapse takes its spin state with it (**Project inference**).

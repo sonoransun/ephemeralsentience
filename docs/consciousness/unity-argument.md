@@ -8,6 +8,11 @@ description: "The strongest case that only entanglement could carry a unified ex
 # The unity argument for entanglement
 {: .no_toc }
 
+> **In plain words**
+>
+> The strongest case that consciousness needs quantum entanglement argues from the claim that experience comes whole. On this site's reading, with an unstated step spelled out, its conclusion would follow if its four premises were true, but three are disputed. A rival theory, itself disputed, offers an account of the same wholeness without entanglement. So, on this site's reasoning, the argument does not show that consciousness needs entanglement, which remains one disputed option.
+{: .plain }
+
 Experience comes whole: you see a red ball rolling, not a list of redness, roundness and motion. The best argument that consciousness needs quantum entanglement starts there: a unified experience needs a physical basis that is one thing, classical systems are collections of parts, and entangled systems are not. This page states it in four premises and a conclusion, names who has made it, and tests each premise. With one tacit step made explicit the argument is valid, but three of its premises are contested, and a classical theory offers a rival account of the same unity.
 
 > [What each theory requires](theories.md) found that every requirement the theories' main proponents state is classical. A case for entanglement must show that those theories leave something out. This page tests the strongest candidate for what that is: the unity of experience.
@@ -50,6 +55,9 @@ An example shows what premise 4 means. Put a coin in each of two boxes, one head
 
 ### Who has argued this
 
+**Technical detail, in short:** As far as the evidence goes, the complete argument is rare: a self-published essay and a few peer-reviewed papers come close to it, and the mainstream literature on the unity of consciousness makes no quantum argument.
+{: .es-gist }
+
 The complete argument is rare; its closest statements are a self-published essay by David Pearce, "Without the superposition principle, no phenomenally-bound classical world-simulations could exist and nor could minds" ([Pearce 2014](../appendix/references.md#pearce2014)), and two papers in philosophy journals by the physicists Gambini and Pullin, for whom the combination problems rest on classical assumptions "inappropriate at the quantum level" ([Gambini and Pullin 2024](../appendix/references.md#gambini2024); [Gambini and Pullin 2025](../appendix/references.md#gambini2025)). Wiest, an Orch OR proponent, argues that classical dynamics reduce to "local interactions among infinitesimal parts" while an entangled state "is an objective whole", though he ties experience to its collapse ([Wiest 2025](../appendix/references.md#wiest2025)).
 
 Neven, Koch and colleagues assert in a peer-reviewed conjecture that "quantum entanglement naturally solves the binding problem, ensuring the unity of phenomenal experience" ([Neven et al. 2024](../appendix/references.md#neven2024)); it gives no separate argument for premise 3. Arkhipov holds that non-separability "is necessary and sufficient for consciousness" but that "The hypothesis applies to both classical and quantum cases", which rejects premise 3 ([Arkhipov 2022](../appendix/references.md#arkhipov2022)).
@@ -57,6 +65,9 @@ Neven, Koch and colleagues assert in a peer-reviewed conjecture that "quantum en
 In the panpsychism literature the nearest relative is quantum holism, which Seager floated in the 1990s ([Seager 2010](../appendix/references.md#seager2010)). Chalmers calls it "perhaps the most important version of identity panpsychism", deserving "close examination" despite three worries given below ([Chalmers 2016](../appendix/references.md#chalmers2016)). The literature on the unity of consciousness has no quantum argument: the current Stanford review does not contain the word "quantum" ([Masrour et al. 2025](../appendix/references.md#brook2021)).
 
 ## Quantum holism in the philosophy of physics
+
+**Technical detail, in short:** That an entangled state is not built from states of its parts is close to common ground across interpretations of quantum mechanics. Whether that makes the whole one thing is disputed.
+{: .es-gist }
 
 Premise 4's mathematics is common ground; its metaphysics is not.
 
@@ -66,8 +77,8 @@ Schaffer goes furthest: "there is good evidence that the cosmos forms an entangl
 
 ## Testing the premises
 
-![A chain of four premises leading to a conclusion, each premise marked with its status and with the sections of this page that test it. Premise 1, experience is unified: supported, though disorders of unity are open. Premise 2, a unified experience needs a physical basis that is one thing in its own right: contested. Premise 3, classical systems are aggregates: established in its first half, for classical particle states, and contested in its second. Premise 4, entangled systems are not aggregates: established as mathematics and contested as metaphysics. Conclusion: only entangled systems can be the physical basis of a unified experience. A tacit step makes the argument valid. Four problems remain even if all four premises are granted: where one subject ends, entanglement is everywhere, entanglement in warm tissue is short-lived, and which kind of entanglement.](../assets/figures/unity-argument.svg)
-*The argument and this section's route through it. The status beside each premise is the one the [Assessment](#assessment) below arrives at; the sections named on the right are where each is tested.*
+![Four premises that together lead to a conclusion, each premise marked with its status and with the sections of this page that test it. Premise 1, experience is unified: supported, though disorders of unity are open. Premise 2, a unified experience needs a physical basis that is one thing in its own right: contested. Premise 3, classical systems are aggregates: established in its first half, for classical particle states, and contested in its second. Premise 4, entangled systems are not aggregates: established as mathematics and contested as metaphysics. Conclusion: only entangled systems can be the physical basis of a unified experience. A tacit step makes the argument valid. Four problems remain even if all four premises are granted: where one subject ends, entanglement is everywhere, entanglement in warm tissue is short-lived, and which kind of entanglement.](../assets/figures/unity-argument.svg){: .es-fig-wide }![Four premises that together lead to a conclusion, each premise marked with its status and with the sections of this page that test it. Premise 1, experience is unified: supported, though disorders of unity are open. Premise 2, a unified experience needs a physical basis that is one thing in its own right: contested. Premise 3, classical systems are aggregates: established in its first half, for classical particle states, and contested in its second. Premise 4, entangled systems are not aggregates: established as mathematics and contested as metaphysics. Conclusion: only entangled systems can be the physical basis of a unified experience. A tacit step makes the argument valid. Four problems remain even if all four premises are granted: where one subject ends, entanglement is everywhere, entanglement in warm tissue is short-lived, and which kind of entanglement.](../assets/figures/unity-argument-narrow.svg){: .es-fig-narrow }
+*The argument and this section's route through it. The status beside each premise is the one the [Assessment](#assessment) below arrives at; the sections named with each premise are where it is tested.*
 
 ### Unity of content need not be unity of vehicle
 
@@ -185,4 +196,4 @@ The argument does not show that entanglement is necessary: classical recurrent o
 
 ---
 
-Previous: [What each theory requires](theories.md) · Next: [Function or substrate](function-or-substrate.md)
+Previous: [What each theory requires](theories.md) · Next: [Function or substrate](function-or-substrate.md) · Main line, stop 7 of 13. Next stop: [Function or substrate](function-or-substrate.md)

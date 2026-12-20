@@ -8,6 +8,11 @@ description: "What quantum biology has established, what it revised, what is sti
 # Quantum effects in living matter
 {: .no_toc }
 
+> **In plain words**
+>
+> Where do living things put quantum effects to work, and does any need entanglement? In some enzymes, hydrogen crosses an energy barrier it lacks the energy to climb (tunneling). Whether photosynthesis and birds' magnetic compass use brief quantum effects is disputed. Each case so far stays within one molecule or a pair, and none has been shown to need entanglement, which is not proof of absence in brains. On this site's reading, views that minds need entanglement get a proof of principle that warm chemistry creates entangled pairs, and nothing yet for lifetime or scale in brains.
+{: .plain }
+
 All chemistry is quantum mechanical, so the useful question is narrower: where in living things does coherence, tunneling or entanglement do work that classical chemistry could not? This page reviews the cases studied hardest (photosynthesis, the bird compass, enzyme tunneling and the vibrational theory of smell). It finds real but brief quantum effects inside single molecules, one famous claim revised by re-measurement, and no case in which entanglement has been shown to be needed.
 
 > [Decoherence and ephemerality](../physics/ephemerality.md) argued that entanglement kept within a system is mostly short-lived in warm, wet matter. Before turning to brains, this page asks what living matter has actually been shown to do with coherence, tunneling or entanglement.
@@ -36,6 +41,9 @@ Every chemical bond is a quantum effect, so the field defines itself more narrow
 An oscillation alone proves none of these, since some coherence effects "are described correctly by classical mechanics" ([Miller 2012](../appendix/references.md#miller2012)). Two of the field's leading researchers wrote in 2026 that a compelling example of function "that would not normally be found in a classical system" has "remained tantalizingly out of reach" ([Scholes and Fleming 2026](../appendix/references.md#scholes2026)). The latest survey names two cases as the most mature: tunneling in some enzymatic hydrogen-transfer reactions, and radical-pair spin chemistry as "a viable framework for magnetoreception" ([Gassab et al. 2026](../appendix/references.md#gassab2026c)).
 
 ## Photosynthesis, a claim and its revision
+
+**Technical detail, in short:** The best-known claim, that a long-lived quantum effect (electronic coherence) could explain the efficiency of photosynthesis, did not survive re-measurement, and entanglement there is known only from models. A subtler role for coherence is still disputed.
+{: .es-gist }
 
 The best-known claim, long-lived electronic coherence aiding energy transfer, did not survive re-measurement, though some proponents still see a subtle role for coherence.
 
@@ -152,7 +160,7 @@ Quantum biology tests whether warm, wet matter can put non-classical dynamics to
 ### Try it
 {: .no_toc }
 
-- Run `python3 models/m05_ephemeral_entanglement.py` and read part (c) of its report. It does the bookkeeping for a pair whose entanglement ends at a finite time and is then prepared again: prepared again every five lifetimes, the pair is entangled a fifth of the time. The last **Project inference** under [Lessons for brains](#lessons-for-brains) reads the radical pair against that pattern: a pair entangled at birth that reacts and ends within about a microsecond. The model is arithmetic on a decay curve, not a model of a radical pair.
+- Run `python3 models/m05_ephemeral_entanglement.py` and read part (c) of its report. It does the bookkeeping for a pair whose entanglement ends at a finite time and is then prepared again: prepared again every five lifetimes, the pair is entangled a fifth of the time. The last **Project inference** under [Lessons for brains](#lessons-for-brains) reads the radical pair against that pattern: a pair entangled at birth that reacts and ends within about a microsecond. The model is arithmetic on a decay curve, not a model of a radical pair. To read the results without running anything, see the model's write-up on [Toy models](../appendix/toy-models.md#m05).
 
 ### Questions to take further
 {: .no_toc }
@@ -174,6 +182,7 @@ Quantum biology tests whether warm, wet matter can put non-classical dynamics to
 ### Where this continues
 {: .no_toc }
 
+- Next in this part, what anesthetics act on at the molecular level, on a page that is still incomplete: [What anesthesia shows](anesthesia.md).
 - The same lifetimes set beside those of neurons and of experience: [Decoherence and ephemerality](../physics/ephemerality.md).
 - The optical experiments on purified microtubules, claim by claim: [Coherence in neuronal microtubules](microtubules.md).
 - Radical pairs measured against six requirements: [The ephemeral sentience hypothesis](../synthesis/ephemeral-sentience.md).
@@ -182,4 +191,4 @@ Quantum biology tests whether warm, wet matter can put non-classical dynamics to
 
 ---
 
-Previous: [Evidence](index.md) · Next: [What anesthesia shows](anesthesia.md)
+Previous: [Evidence](index.md) · Next: [What anesthesia shows](anesthesia.md) · Main line resumes at: [The brain under anesthesia](anesthesia-brain.md)

@@ -8,6 +8,11 @@ description: "The strongest objections to this site's conclusions, from four dir
 # Objections and replies
 {: .no_toc }
 
+> **In plain words**
+>
+> What are the strongest objections to this site's conclusions, and what do they get right? They would come from those who tie experience to entanglement, from the mainstream, from those who look beyond physical mechanism, and from critics of this site's method. Some objections win a point, and several replies leave a dispute open. In places the replies rest on this site's own reasoning, which it marks as such. This site agrees with mainstream critics that nothing found so far requires a quantum mechanism, but holds that calling quantum theories of mind refuted goes too far.
+{: .plain }
+
 This page sets out the strongest objections to the site's conclusions, grouped by who would raise them. Each reply first says what the objection gets right, then answers it and links to the page that carries the full argument. Where an objection wins a point, the reply says so.
 
 ## Contents

@@ -8,6 +8,11 @@ description: "The site's name as a precise hypothesis, tested against six requir
 # The ephemeral sentience hypothesis
 {: .no_toc }
 
+> **In plain words**
+>
+> What if consciousness required quantum entanglement in the brain? If it did, this site argues, warm, wet tissue would make that entanglement short-lived, and experience would come in brief episodes that ordinary driven processes must keep remaking. This site takes its name from that hypothesis, a proposal with no direct evidence so far, which it examines and does not endorse. The hypothesis suggests, on this site's reading, that even if entanglement were necessary, it would still not be enough by itself.
+{: .plain }
+
 This site is named for a hypothesis that it examines and does not endorse. If consciousness required entanglement in the brain, then in warm, wet tissue that entanglement would be short-lived, and [sentience](../appendix/glossary.md#sentience) would come in brief episodes that classical, nonlinear, driven processes must keep remaking. This page states the hypothesis exactly, sets out six requirements any concrete version must meet, scores the candidate carriers against them, and asks what the hypothesis would predict.
 
 > The [Verdict](verdict.md) left entanglement necessity open: not supported, not excluded. This page asks what would follow if it were true. The answer is the conditional the site takes its name from.
@@ -45,7 +50,7 @@ Entanglement is made by an interaction, a term in the dynamics that couples subs
 So isolation protects and disconnects. Photons sent from a satellite kept their entanglement across 1,203 km ([Yin et al. 2017](../appendix/references.md#yin2017)) because they touched almost nothing on the way, and for the same reason they did nothing on the way. A coupling strong enough to let entangled degrees of freedom change a neuron's firing also lets the tissue register their state (**Project inference**). Proponents state the constraint from their side: Orch OR must "avoid premature entanglement with the random environment" ([Hameroff and Penrose 2014](../appendix/references.md#hameroff2014)). If entanglement mattered in warm matter, then while it was acting on anything it could not be kept, only remade. How short "short-lived" is depends on the carrier.
 
 ![Range chart on a logarithmic time axis from 10⁻²¹ seconds to 10⁶ seconds, in four groups: calculated decoherence times of charge superpositions in the brain (10⁻²⁰ to 10⁻⁴ s); measured lifetimes in warm matter and laboratory ensembles (60 femtoseconds to 300 minutes); lifetimes proposed by quantum theories of mind (25 milliseconds to about a day); and timescales of the brain and of experience (0.1 milliseconds to 3 seconds).](../assets/figures/timescales.svg)
-*"Short-lived" depends on what carries the quantum order: published lifetimes near body temperature span more than twenty orders of magnitude. Spin relaxation times and nuclear singlet order measure spin order, the 7 ps diamond value a phonon's coherence, and the boron nitride value one electron spin's coherence under control pulses; none of these is a lifetime of entanglement. The value for nuclear spins in diamond is one, as its abstract reports it. Hydrogen's para fraction is entangled spin order only while it stays above one half. Calculated and proposed values are labeled as such.*
+*"Short-lived" depends on what carries the quantum order: published lifetimes near body temperature span more than twenty orders of magnitude. Spin relaxation times and nuclear singlet order measure spin order, the 7 ps diamond value a phonon's coherence, and the boron nitride value one electron spin's coherence under control pulses; none of these is a lifetime of entanglement. The value for nuclear spins in diamond is a lifetime of entanglement, as its abstract reports it. Hydrogen's para fraction passes the entanglement threshold of one half for a singlet mixed with noise only when prepared cold; reading it as entangled assumes the three triplet states are equally populated (this site's reading), and the abstract of the one report of such entanglement gives no lifetime for it. Calculated and proposed values are labeled as such.*
 
 | Group | Item | Value | Basis | Source |
 |:--|:--|:--|:--|:--|
@@ -76,8 +81,8 @@ Read against the hypothesis, the table makes one point (**Project inference**). 
 
 Any concrete version of the hypothesis must say how it meets six requirements. The tension between the second and the fourth is the heart of it.
 
-![A table of six requirements with a mark for how far each is met. E1, creation: an interaction that makes the entanglement at a known rate; met in chemistry by radical pairs, with no entangling step observed in neural tissue. E2, protection: it lasts long enough to matter or is remade often enough; possible in principle only for nuclear spins prepared far from equilibrium. E3, scale: it spans enough of the system to account for unity; proposals only. E4, coupling: a physical path from the entangled parts to neuronal firing; proposed for several candidates, shown for none. E5, specificity: it differs between conscious and unconscious states; the leads are behavioral, unreplicated or mixed in sign. E6, individuation: something marks which entangled system is one subject; answered only by postulate. None is shown in neural tissue. A bracket joins E2 and E4, which are in tension.](../assets/figures/six-requirements.svg)
-*The six requirements and where each stands, as the sections below and the Assessment argue. Two are met somewhere outside neural tissue or possible in principle; four rest on proposals alone; none has been shown in a brain.*
+![A table of six requirements with a mark for how far each is met. E1, creation: an interaction that makes the entanglement at a known rate; met in chemistry by radical pairs, with no entangling step observed in neural tissue. E2, protection: it lasts long enough to matter or is remade often enough; possible in principle only for nuclear spins prepared far from equilibrium. E3, scale: it spans enough of the system to account for unity; proposals only. E4, coupling: a physical path from the entangled parts to neuronal firing; proposed for several candidates, shown for none. E5, specificity: it differs between conscious and unconscious states; the leads are behavioral, unreplicated or mixed in sign. E6, individuation: something marks which entangled system is one subject; answered only by postulate. None is shown in neural tissue. A bracket joins E2 and E4, which are in tension.](../assets/figures/six-requirements.svg){: .es-fig-wide }![A table of six requirements with a mark for how far each is met. E1, creation: an interaction that makes the entanglement at a known rate; met in chemistry by radical pairs, with no entangling step observed in neural tissue. E2, protection: it lasts long enough to matter or is remade often enough; possible in principle only for nuclear spins prepared far from equilibrium. E3, scale: it spans enough of the system to account for unity; proposals only. E4, coupling: a physical path from the entangled parts to neuronal firing; proposed for several candidates, shown for none. E5, specificity: it differs between conscious and unconscious states; the leads are behavioral, unreplicated or mixed in sign. E6, individuation: something marks which entangled system is one subject; answered only by postulate. None is shown in neural tissue. A bracket joins E2 and E4, which are in tension.](../assets/figures/six-requirements-narrow.svg){: .es-fig-narrow }
+*The six requirements and where each stands, as the sections below and the Assessment argue. Two are met somewhere outside neural tissue or possible in principle. Four rest on proposals alone, and for three of these, scale, specificity and individuation, the Assessment finds that no candidate meets them even in part. None has been shown in a brain.*
 
 ### E1, creation
 
@@ -104,6 +109,9 @@ Any concrete version of the hypothesis must say how it meets six requirements. T
 **Demands:** something that marks which entangled system is one subject. **Known:** whether a state is entangled depends on how the system is divided into parts, and that division, the [tensor product structure](../appendix/glossary.md#tensor-product-structure), is "relative and observable-induced" ([Zanardi et al. 2004](../appendix/references.md#zanardi2004)). D'Ariano and Faggin answer by postulate: "two entangled systems cannot separately be conscious entities", and a conscious entity's interactions with its environment "can only be classical, otherwise a larger entity would be created" ([D'Ariano and Faggin 2022](../appendix/references.md#dariano2022)). On that view the subject's boundary must be defended by the same isolation that E2 needs and E4 works against (**Project inference**). Chalmers puts the difficulty in one line: it is "not easy to see how quantum entanglement can stably remain somewhere around the person level rather than spreading to the cosmic level" ([Chalmers 2020](../appendix/references.md#chalmers2020)). The [decombination problem](../appendix/glossary.md#decombination-problem) and its physical twin, the factorization problem, are set out on [How self-aware entities arise](../beyond/selves.md).
 
 ## The candidates scored
+
+**Technical detail, in short:** As far as the evidence goes, none of the things proposed to carry the entanglement has shown any in brain tissue, and their lifetimes are calculated, proposed or measured only in purified protein or solution.
+{: .es-gist }
 
 Five carriers have been proposed. The table scores each from the evidence pages and their sources, keeping apart what was measured, calculated and proposed. "Lifetime" is the best published figure for the quantum order the proposal needs.
 
@@ -139,6 +147,9 @@ What renewal buys can be counted. [Toy model m05](../appendix/toy-models.md#m05)
 Concurrence runs from 0 (no entanglement) to 1. Once the interval is longer than the lifetime, the share of time entangled is the lifetime divided by the interval, and the mean falls with it. Applied to a real carrier, this is **Project inference** and arithmetic only: a pair whose entanglement lasted 1 µs would need renewing every 2 µs, 500,000 times a second, to be entangled half the time. The model says nothing about what does the renewing, what it costs, or how fast any real system loses entanglement. On this site's reading, whatever did it would be a driven, dissipative, nonlinear process, so the classical organization would be keeping the quantum ingredient alive.
 
 ## The ancestry of the idea
+
+**Technical detail, in short:** The thought that a self lasts a moment and is then followed by another is old. As far as the evidence goes, there is no single measured duration of a moment of experience for an entanglement lifetime to match.
+{: .es-gist }
 
 The thought that a subject lasts a moment and is then succeeded is old, and [How self-aware entities arise](../beyond/selves.md) gives its history. James wrote that "The passing Thought then seems to be the Thinker" ([James 1890](../appendix/references.md#james1890)). Buddhist scholastics built a doctrine of momentariness, with Sarvāstivāda texts putting a moment "between 0.13 and 13 milliseconds in modern terms", without consensus ([Ronkin 2026](../appendix/references.md#ronkin2026)). Whitehead called the final real things, actual occasions, "drops of experience" and wrote "no subject experiences twice" ([Whitehead 1929](../appendix/references.md#whitehead1929)). Strawson's Pearl view gives a series of short-lived selves, each lasting "a few seconds at the most, a fraction of a second at the least" ([Strawson 1997](../appendix/references.md#strawson1997)). And Orch OR makes each collapse "a discrete conscious 'now' event", about 25 ms long ([Hameroff 1998](../appendix/references.md#hameroff1998b)).
 
@@ -181,7 +192,7 @@ That hybrid is coherent, and nothing in physics forbids it. But no carrier has b
 {: .no_toc }
 
 - Run `python3 models/m05_ephemeral_entanglement.py` and read part (c), the renewal bookkeeping behind the table and the figure above.
-- In that script, add `10.0` to `PERIODS_OVER_DEATH_TIME`. Predict the share of time entangled and the mean concurrence from the rows for five and twenty lifetimes, then run it.
+- In that script, add `10.0` to `PERIODS_OVER_DEATH_TIME`. Predict the share of time entangled and the mean concurrence from the rows for five and twenty death times, then run it.
 - Do the arithmetic of the Regeneration section for a carrier of your choice from the table of candidates: pick a lifetime, decide what share of the time the carrier should be entangled, and work out how many renewals a second that takes. Then ask what in a cell could do the renewing at that rate.
 
 ### Questions to take further
@@ -205,12 +216,12 @@ That hybrid is coherent, and nothing in physics forbids it. But no carrier has b
 ### Where this continues
 {: .no_toc }
 
+- Next in the reading order, two further hypotheses: [A thread held against chaos?](thread.md), which applies the six requirements one by one, and [A lasting constellation of knowledge?](constellation.md), whose anchor reading inherits them.
+- After those two pages, what brief subjects would mean in practice: [Implications for machines, transient observers and ethics](implications.md).
 - The lifetimes, carrier by carrier: [Decoherence and ephemerality](../physics/ephemerality.md).
 - The tests that could confirm or refute each prediction: [Experiments that could decide](../evidence/experiments.md).
 - Momentary selves, the philosophical ancestry of the idea: [How self-aware entities arise](../beyond/selves.md).
-- What brief subjects would mean in practice: [Implications for machines, transient observers and ethics](implications.md).
-- Two further hypotheses, measured against the same six requirements: [A thread held against chaos?](thread.md) and [A lasting constellation of knowledge?](constellation.md).
 
 ---
 
-Previous: [Verdict](verdict.md) · Next: [A thread held against chaos?](thread.md)
+Previous: [Verdict](verdict.md) · Next: [A thread held against chaos?](thread.md) · Main line, stop 13 of 13. The argument closes at: [Open questions](open-questions.md)

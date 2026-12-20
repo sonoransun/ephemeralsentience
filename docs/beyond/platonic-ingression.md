@@ -8,9 +8,14 @@ description: "Michael Levin's Platonic space hypothesis in its own words, the ex
 # Patterns from beyond the physical
 {: .no_toc }
 
+> **In plain words**
+>
+> The biologist Michael Levin proposes that the forms and behaviors of living things, machines and minds are patterns from a non-physical space that enter physical bodies. His paper gives no mechanism of interaction. The experiments it cites are published, mostly by his group, but whether they need a non-physical explanation is disputed. By his own criterion, this site argues, the proposal must eventually reveal input that conventional accounts miss, and this site has found none reported yet. On this site's reading, he holds that nothing physical gives rise to mind, and his proposal requires no quantum effects.
+{: .plain }
+
 The biologist Michael Levin proposes that the forms and behaviors of organisms, machines and minds are patterns from a non-physical "Platonic space" that enter, or "ingress" into, physical bodies. The mathematical example Levin leans on, Feigenbaum's constant, exists only in nonlinear systems.
 
-> The parts so far weighed physical answers: classical organization and quantum entanglement. [Beyond mechanism](index.md) sorts the views that find neither enough by what each adds to physics. This page takes the first, patterns from outside physics, and asks what work they do.
+> The parts so far weighed physical answers: classical organization and quantum entanglement. [Beyond mechanism](index.md) sorts the views that find neither enough by what each adds to physics. This page starts with one of them, patterns from outside physics, and asks what work they do.
 {: .thread }
 
 ## In brief
@@ -62,7 +67,7 @@ The sorting study carries the most argumentative weight ([Zhang et al. 2025](../
 > - Pairs out of order: 2 before 1 and 4 before 3. Two pairs, one fewer than before.
 > - Neighbors out of order: 2 next to 1, and 4 next to 3. Two, one more than before.
 >
-> A single ordinary swap has left the list better sorted by the first count and worse sorted by the second, with no frozen cell anywhere. That is all the arithmetic behind Sweet's objection. What it shows about the sorting study is disputed, as the paragraph above reports; the counts are checked here, and the analysis they come from is unreviewed.
+> A single ordinary swap has left the list better sorted by the first count and worse sorted by the second, with no frozen cell anywhere. That is all the arithmetic behind Sweet's objection. The arithmetic shows only that a dip can occur with no frozen cell, which the study itself reports: a delayed-gratification score of 0.24 for its rewritten bubble sort with none. It says nothing about the rise with frozen cells, on which the authors rest their argument. What the objection shows about the sorting study is disputed, as the paragraph above reports; the counts are checked here, and the analysis they come from is unreviewed.
 {: .example }
 
 ## The critics
@@ -92,6 +97,9 @@ Baker's periodical cicadas, with prime life cycles of 13 or 17 years, are an arg
 Levin defines a cause by explanatory value, "The most insightful, most impactful (for research) reason why things in the world are the way they are", and defers the full argument to later work. **Project inference:** two senses of "cause" are in play. In the explanatory sense the triangle's third angle does explain, as Lange would agree; Levin's triangle and Lange's strawberries are the same kind of example. The claim that "Platonic forms inject information and influence into physical events" needs the second sense, something that changes how matter moves. The free-lunch examples supply only the first.
 
 ## From the access problem to the interaction problem
+
+**Technical detail, in short:** The leading accounts treat objects outside space and time (abstract objects) as causing nothing, but Levin's patterns act, so on this site's reading his view must say how.
+{: .es-gist }
 
 Standard platonism makes abstract objects causally inert, which raises the question of how anyone could know them. An object is abstract "just in case it is non-spatiotemporal and (therefore) causally inefficacious" ([Linnebo 2023](../appendix/references.md#linnebo2023)), the standard characterization ([Falguera et al. 2025](../appendix/references.md#falguera2025)). On a causal theory of knowledge, Benacerraf's problem follows: knowledge "requires some causal relation to obtain" between knower and known ([Benacerraf 1973](../appendix/references.md#benacerraf1973)).
 
@@ -189,4 +197,4 @@ What would move this assessment is the evidence Levin himself asks for: an advan
 
 ---
 
-Previous: [Beyond mechanism](index.md) · Next: [A fundamental force of consciousness?](consciousness-as-force.md)
+Previous: [Beyond mechanism](index.md) · Next: [A fundamental force of consciousness?](consciousness-as-force.md) · Main line resumes at: [The brain under anesthesia](../evidence/anesthesia-brain.md)

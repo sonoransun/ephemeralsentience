@@ -8,6 +8,11 @@ description: "What cosmology says about entanglement since the Big Bang, and wha
 # Entanglement from the beginning
 {: .no_toc }
 
+> **In plain words**
+>
+> Has everything been entangled since the Big Bang, with a cosmic consciousness behind it? The universe as a whole may well be entangled, but if its state is typical, which is inferred, not observed, almost no two things are entangled. Within standard quantum theory, such entanglement cannot carry signals. A cosmic consciousness can be added without contradiction, but cosmology does not require it, and it must still explain how separate minds arise. This site's reasoning points away from an inheritance from the beginning: in warm matter, entanglement, if it matters at all, would have to be made again and again.
+{: .plain }
+
 A widely shared picture holds that everything came from one primordial unity, that everything is still entangled because of it, and that a universal consciousness behind that unity gives rise to individual minds as its parts. Against cosmology and quantum theory it fares unevenly. The universe as a whole may well be entangled, but if its state is typical almost no two things in it are entangled with each other, and the entanglement that standard inflationary theory says inflation left behind has an exact classical model for position and momentum measurements. None of it offers a channel through which a cosmic mind could act, and universal entanglement does not by itself mark out individual minds; proposals that draw a subject's boundary with entanglement, discussed below, add postulates of their own.
 
 > [The dancing Wu Li masters](wu-li.md) traced the picture of one connected whole to its best-known source and found the experiment behind it sound. [Self-organization to realization](self-organization.md) left one opening, a principle about the universe's history as a whole. This page tests the picture against cosmology.
@@ -50,6 +55,9 @@ Entanglement across space does not need the Big Bang. In free relativistic quant
 
 ## Inflation's squeezed pairs
 
+**Technical detail, in short:** In standard inflationary theory, pairs of opposite waves end in an entangled state whose position and momentum statistics an ordinary (classical) model reproduces exactly. What this means is disputed, and no observation has shown that it was quantum.
+{: .es-gist }
+
 The best-studied primordial entanglement comes from inflation. Picture the fluctuating field as a sum of waves, each with a wave vector k giving its direction and wavelength. Each pair of opposite waves, k and −k, starts in its lowest-energy state and evolves, under a Hamiltonian quadratic in the field, into a two-mode [squeezed state](../appendix/glossary.md#squeezed-state) ([Martin and Vennin 2016](../appendix/references.md#martin2016)):
 
 $$ \frac{1}{\cosh r} \sum_{n=0}^{\infty} (-1)^n e^{2 i n \varphi} \tanh^n r \; \lvert n_{k}, n_{-k} \rangle $$
@@ -79,7 +87,7 @@ The careful version of "everything is entangled since the Big Bang" is Buniy and
 The pairwise half reflects [monogamy](../appendix/glossary.md#monogamy-of-entanglement): for qubits, measured by squared concurrence, entanglement with one partner limits entanglement with others ([Coffman et al. 2000](../appendix/references.md#coffman2000); [Osborne and Verstraete 2006](../appendix/references.md#osborne2006)). For random states of many qubits, "Above six qubits very few states have any pairwise entanglement" ([Kendon et al. 2002](../appendix/references.md#kendon2002b)). In [toy model m11](../appendix/toy-models.md#m11) the share of qubit pairs entangled with each other in random states falls from 77.5% with 4 qubits to 0.67% with 6 and 0% with 8 or 10, while each qubit's entanglement with the rest reaches 0.6918 nats against a maximum of 0.6931.
 
 ![Two charts against the number of qubits, 3 to 10. Left: the share of qubit pairs entangled with each other falls from 100 percent for 3 qubits to 77.5 percent for 4, 18 percent for 5, under 1 percent for 6 and none for 8 and 10. Right: the mean entanglement of one qubit with all the rest rises from 0.504 to 0.692 nats, approaching the maximum ln 2 = 0.693.](../assets/figures/monogamy-random.svg)
-*Random pure states, standing in for a typical state. As parts are added, the pairs that are entangled with each other vanish, while each part's entanglement with all the rest approaches the most it can hold (toy model m11; 20 random states of each size).*
+*Random pure states, standing in for a typical state. As parts are added, the pairs that are entangled with each other vanish, while each part's entanglement with all the rest approaches the most it can hold (toy model m11; 20 random states of each size). A pair counts as entangled when the partial-transpose test gives a negative value, a test that is exact for two qubits.*
 
 | Qubits | Pairs entangled with each other | One qubit with the rest (nats) | Model keys |
 |--:|--:|--:|:--|
@@ -94,8 +102,8 @@ Maximum for one qubit: ln 2 = 0.6931. Each size uses 20 random states, so the pa
 
 How a set of parts gets that way can be watched step by step. The same model starts eight qubits with no entanglement at all and lets random interactions act on neighbors, layer after layer.
 
-![Two line charts against circuit layer, 1 to 12, for 8 qubits. Left: the number of qubit pairs entangled with each other rises to 7 of 28 after layer 2, then falls to zero from layer 7 on. Right: the entanglement of one qubit with the rest rises from 0.488 to 0.681 nats, close to the maximum ln 2 = 0.693.](../assets/figures/dilution.svg)
-*Random two-qubit interactions first entangle neighbors in pairs; as they continue, every qubit becomes almost maximally entangled with the rest while no two qubits stay entangled with each other (toy model m11).*
+![Two line charts against circuit layer, 1 to 12, for 8 qubits. Left: the number of qubit pairs entangled with each other rises to 7 of 28 after layer 2, then falls to zero from layer 7 on. Right: the mean entanglement of one qubit with the other seven rises from 0.488 to 0.681 nats, close to the maximum ln 2 = 0.693.](../assets/figures/dilution.svg)
+*Random two-qubit interactions first entangle neighbors in pairs; as they continue, every qubit becomes almost maximally entangled with the rest while no two qubits stay entangled with each other (toy model m11). Pairs are counted by the same partial-transpose test.*
 
 | Layer | Entangled pairs (of 28) | One qubit with the rest (nats) |
 |--:|--:|--:|
@@ -191,7 +199,7 @@ The seed question asks whether kinetic, linear dynamics can do what entanglement
 ### Questions to take further
 {: .no_toc }
 
-- No observation has shown that the primordial fluctuations were quantum, and their large-scale two-point statistics have a classical model. What measurement on the sky could show it, and are the obstacles to a Bell test there matters of principle or of practice?
+- No observation has shown that the primordial fluctuations were quantum, and their large-scale two-point statistics have a classical model. What measurement on the sky could show it, and are the obstacles to a Bell test there matters of principle or of practice? (One proposed answer is given on [Open questions](../synthesis/open-questions.md#can-the-quantum-origin-of-primordial-fluctuations-be-demonstrated).)
 - Entanglement is defined only relative to a division into parts, and the universal state does not come labeled with one. What picks out the division in which observers appear, or is the question badly posed?
 - If a real collapse made the primordial fluctuations definite, what brought it about before there were observers? This page lists a physical law, proto-mental events, or a mind that structure did not produce. Is there a fourth option?
 - Typicality is inferred from equilibrium, not observed, and the inflationary fluctuations are not typical. How much of "true globally and false pairwise" survives if the cosmic state is far from typical?
@@ -216,4 +224,4 @@ The seed question asks whether kinetic, linear dynamics can do what entanglement
 
 ---
 
-Previous: [The dancing Wu Li masters](wu-li.md) · Next: [How self-aware entities arise](selves.md)
+Previous: [The dancing Wu Li masters](wu-li.md) · Next: [How self-aware entities arise](selves.md) · Main line resumes at: [The brain under anesthesia](../evidence/anesthesia-brain.md)

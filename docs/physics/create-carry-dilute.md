@@ -8,6 +8,11 @@ description: "Why motion alone never entangles separate systems, how interaction
 # Interactions create, kinetics carries, environments dilute
 {: .no_toc }
 
+> **In plain words**
+>
+> Where does entanglement come from, how does it travel, and where does it go? It must be made by an interaction somewhere. Motion alone can carry it and redistribute it among regions of space, but cannot create it between distinguishable bodies that do not act on one another. On this site's reasoning, entanglement spanning a brain would need carriers other than nerve impulses, though no study has directly observed the required entanglement in the best-known proposed carrier. The surroundings dilute entanglement, and on this site's reading the interactions that let a system act are the ones that dilute its entanglement.
+{: .plain }
+
 This page is the quantum half of the site's claim about "kinetic and linear only" dynamics. Motion alone, however far it spreads a wave packet, never entangles distinguishable systems that do not interact. Entanglement is made by interactions, carried best by free motion, and diluted by the surroundings through the same kind of coupling that lets a system act.
 
 > [The last page](entanglement.md) said what entanglement is. This one follows a single piece of it through its life: where it comes from, how it travels, and where it goes. The answers decide what "kinetic only" can and cannot contribute.
@@ -75,12 +80,15 @@ A typical PET scan involves about 10¹² annihilations. Compton-scattering measu
 
 ## Passive linear coupling converts, it does not create
 
+**Technical detail, in short:** A half-silvered mirror cannot entangle ordinary (classical) light, such as laser light, and converts into entanglement only light that is already not ordinary.
+{: .es-gist }
+
 A beam splitter, such as a half-silvered mirror, couples two light beams passively: it conserves photon number and only mixes the beams. **Established:** "If the input state is a classical state, the output state of a beam splitter must be a separable state" ([Wang 2002](../appendix/references.md#wang2002)), where "classical" covers laser light, thermal light and their mixtures.
 
 [Toy model m02](../appendix/toy-models.md#m02) shows what gets through, in Rényi-2 entanglement entropy. Laser-like inputs give zero to rounding. One photon in one port gives ln 2 = 0.6931 nats. A [squeezed state](../appendix/glossary.md#squeezed-state), light whose noise is pushed below the vacuum level in one variable, gives 0.4338 nats at squeezing r = 1, while laser light of the same brightness gives zero. The device turns nonclassicality already present in one beam into entanglement between two.
 
 ![Horizontal bar chart of the entanglement between the two output beams of a beam splitter for six inputs. Classical inputs give zero: laser light with nothing in the other port, and two laser beams. Nonclassical inputs give more: squeezed light and nothing, 0.434 nats; one photon and nothing, 0.693 nats; one photon in each port, 0.693 nats; two photons in one port, 0.981 nats.](../assets/figures/beam-splitter.svg)
-*A passive linear device gives back, as entanglement, only the nonclassicality it was fed. Brightness does not help: the two laser inputs are the brightest here and yield nothing (toy model m02).*
+*A passive linear device gives back, as entanglement, only the nonclassicality it was fed. Brightness does not help: the brightest input here is laser light in one port, and it yields nothing (toy model m02).*
 
 | Input to the beam splitter | Entanglement of the outputs (nats) | Model key |
 |:--|--:|:--|
@@ -102,7 +110,7 @@ The best-known proposal for carrying entanglement between neurons uses molecules
 The subtle case is free identical particles. In [toy model m04](../appendix/toy-models.md#m04), fermions hop between neighboring sites of a 96-site ring without interacting, starting with every second site filled. The entanglement between a 16-site block and the rest grows at 1.763 nats per unit time, against 1.765 predicted by pairs of particles flying apart; without hopping it stays exactly zero.
 
 ![Line chart. The entanglement entropy of a 16-site block of free fermions rises from 0 almost linearly, then bends over and reaches 9.75 nats at time 12. A prediction from freely moving entangled pairs tracks it closely and reaches 9.90. The maximum possible is 11.09.](../assets/figures/free-fermion-growth.svg)
-*With hopping alone and no interaction, entanglement between a region and the rest grows at a steady rate and then levels off, as if carried by pairs of particles flying apart (toy model m04; Rényi-2 entropy in nats, time in units of 1/J).*
+*With hopping alone and no interaction between particles, entanglement between a region of sites and the rest grows at a steady rate and then levels off, as if carried by pairs of particles flying apart. What grows is entanglement between regions, not between particles (toy model m04; Rényi-2 entropy in nats, time in units of 1/J).*
 
 | Time (1/J) | Exact (nats) | Pair prediction (nats) |
 |--:|--:|--:|
@@ -203,4 +211,4 @@ The question becomes one of rates and lifetimes. If the answer is "briefly, over
 
 ---
 
-Previous: [Entanglement and entangled ensembles](entanglement.md) · Next: [When entanglement has a classical model](linear-equivalence.md)
+Previous: [Entanglement and entangled ensembles](entanglement.md) · Next: [When entanglement has a classical model](linear-equivalence.md) · Main line resumes at: [When entanglement has a classical model](linear-equivalence.md)

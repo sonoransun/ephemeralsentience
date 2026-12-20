@@ -8,9 +8,14 @@ description: "Gaussian entanglement, made by linear dynamics and measured in pos
 # When entanglement has a classical model
 {: .no_toc }
 
+> **In plain words**
+>
+> Can entanglement made by effects that only add up do anything that ordinary (classical) particles cannot? When it is made from ordinary states (physicists call them Gaussian) and measured in position and momentum, such particles, plus a limit on what observers may know, reproduce every prediction. That match does not prove that nothing quantum is there. On this site's reasoning, anything more that entanglement does requires another kind of state, measurement or interaction, which by itself is not enough.
+{: .plain }
+
 Linear dynamics can make as much entanglement as anyone likes. Entanglement made that way from Gaussian starting states, and measured in positions and momenta, has an exact classical model: a cloud of points moving like ordinary particles, plus a limit on what an observer may know, reproduces every prediction about it. That answers the seed question in its most literal form and places whatever is distinctive about entanglement outside the Gaussian regime: it needs a non-Gaussian state, measurement or interaction, even if the dynamics stay linear.
 
-> [The last page](create-carry-dilute.md) showed that a linear coupling, unlike free motion, can entangle. That gives the seed question its sharpest form: can entanglement made by linear dynamics do anything that a classical ensemble of moving points cannot?
+> [Interactions create, kinetics carries, environments dilute](create-carry-dilute.md) showed that a linear coupling, unlike free motion, can entangle. That gives the seed question its sharpest form: can entanglement made by linear dynamics do anything that a classical ensemble of moving points cannot?
 {: .thread }
 
 ## In brief
@@ -36,6 +41,9 @@ Linear dynamics does create entanglement; the question is whether that entanglem
 
 ## Phase space and the Wigner function
 
+**Technical detail, in short:** When effects only add up, the quantum description (the Wigner function) moves exactly as a cloud of ordinary (classical) particles would. A fully ordinary account also needs a starting description that does not dip below zero, and ordinary measurements.
+{: .es-gist }
+
 Under quadratic Hamiltonians the quantum description moves exactly like a classical one. A classical particle's state is a point in phase space, a plane with position q on one axis and momentum p on the other. An uncertain state is a probability distribution over that plane, which the Liouville equation moves by carrying each point along its trajectory. The quantum counterpart, the [Wigner function](../appendix/glossary.md#wigner-function), lives on the same plane and gives the predictions for position and momentum, but it may dip below zero, so it is called a quasi-probability. For a particle of mass m in a potential V it obeys
 
 $$ \frac{\partial W}{\partial t} = -\frac{p}{m}\,\frac{\partial W}{\partial q} + V'(q)\,\frac{\partial W}{\partial p} + (\text{terms in } \hbar^2 V''' , \ \hbar^4 V^{(5)} , \dots) $$
@@ -52,7 +60,7 @@ The standard entangled example is the two-mode squeezed state, made from two emp
 
 Yet the state's Wigner function is positive everywhere ([Martin 2019](../appendix/references.md#martin2019)). In m10, 200,000 classical points moved by the same linear map reproduce its covariances to within 0.0074 and give a Duan sum of 0.2712. **Project inference**: classical points can pass the test because its bound of 2 assumes that each subsystem obeys the quantum uncertainty principle. The witness shows the state is not a mixture of quantum product states; it does not exclude a classical model.
 
-> **Reading the entanglement test.** The Duan sum adds two spreads: that of the difference of the two positions and that of the sum of the two momenta. Any state that is a mixture of quantum product states gives at least 2. For the squeezed pair each spread is e^(−2r), in units where an empty mode has spread ½, so the sum is 2e^(−2r):
+> **Reading the entanglement test.** The Duan sum adds two variances (a variance is a spread squared): that of the difference of the two positions and that of the sum of the two momenta. Any state that is a mixture of quantum product states gives at least 2. For the squeezed pair each variance is e<sup>−2r</sup>, in units where an empty mode, the vacuum, has variance ½ in position and in momentum, so the sum is 2e<sup>−2r</sup>:
 >
 > - r = 0, no squeezing: 2 × 1 = 2.000, exactly on the boundary;
 > - r = 0.5: 2 × 0.3679 = 0.7358;
@@ -77,8 +85,8 @@ Whether a classical model exists depends on the measurement as well as the state
 
 Change the measurement and the same state violates the inequality. Measuring displaced photon-number parity (whether a mode holds an even or odd number of photons) gives about 2.19 in the limit of infinite squeezing, without optimization, and Banaszek and Wódkiewicz conclude that Wigner positivity "has a rather weak relation to the locality or the nonlocality of quantum correlations" ([Banaszek and Wódkiewicz 1998](../appendix/references.md#banaszek1998)). Parity is not a Gaussian measurement; that Gaussian measurements cannot violate follows from Bell's argument with the reconstruction.
 
-![Two charts against the squeezing parameter r. Left: the entanglement entropy of a squeezed pair rises from 0 to 5.61 nats at r = 3, almost linearly, and is 199.6 nats at r = 100. Right: the largest CHSH value reachable with quadrature measurements is 1.448, 1.910, 1.998 and 2 minus 10⁻⁸ at r = 0.5, 1, 2 and 5, approaching the local bound of 2 from below, far from the quantum maximum of 2.83.](../assets/figures/squeezing-bell.svg)
-*A linear, pair-creating Hamiltonian makes as much entanglement as you like, yet measured in position and momentum the pair never beats the bound that any classical, local model obeys, because an ordinary classical ensemble reproduces those statistics exactly (toy model m10; the right panel shows the four computed values, joined by straight lines).*
+![Two charts against the squeezing parameter r. Left: the entanglement entropy of a squeezed pair rises from 0 to 5.61 nats at r = 3, almost linearly, and is 199.6 nats at r = 100. Right: the largest CHSH value found with quadrature measurements, in which each side records the sign of a rotated position-momentum combination and the angles are scanned in steps of π/12, is 1.448, 1.910, 1.998 and 2 minus 10⁻⁸ at r = 0.5, 1, 2 and 5, approaching the local bound of 2 from below, far from the quantum maximum of 2.83.](../assets/figures/squeezing-bell.svg)
+*A linear, pair-creating Hamiltonian makes as much entanglement as you like, yet measured in position and momentum the pair never beats the bound that any classical, local model obeys, because an ordinary classical ensemble reproduces those statistics exactly (toy model m10; the Bell test records the sign of a rotated position-momentum combination on each side, with angles in steps of π/12; the right panel shows the four computed values, joined by straight lines).*
 
 | r | Entanglement entropy (nats) | Largest CHSH, quadratures |
 |--:|--:|--:|
@@ -93,6 +101,9 @@ Local bound 2; quantum maximum 2√2 = 2.828. The classical ensemble of m10 give
 One case is disputed. For a proposed Bell test with Gaussian light and quadrature measurements, critics offered "a local hidden variable model which reproduces all the expectation values predicted" ([Banaszek et al. 2000](../appendix/references.md#banaszek2000)); the proposers called this "a blatant misreading" ([Ralph and Munro 2001](../appendix/references.md#ralph2001)), in an exchange of preprints. The experiment reported 2.31 ± 0.02 assuming Gaussian statistics and trusted detectors; its authors write that it "fails to address any loopholes" ([Thearle et al. 2018](../appendix/references.md#thearle2018)).
 
 ## Efficient simulation
+
+**Technical detail, in short:** When a process starts from ordinary states (physicists call them Gaussian), has effects that only add up, and is measured in position or momentum, an ordinary computer can simulate it cheaply however entangled it becomes.
+{: .es-gist }
 
 The classical model is also cheap. A continuous-variable process is efficiently simulable if it starts from Gaussian states and uses quadratic Hamiltonians, position or momentum measurements with finite losses, and operations conditioned on their outcomes ([Bartlett et al. 2002](../appendix/references.md#bartlett2002)). Entangling operations are inside these sufficient conditions: such processes "do not provide any speedup over a classical process". The simulation tracks 4n² real numbers for n oscillators, so 100 modes need 4 × 100² = 40,000 numbers however entangled they become. Outside the class lie Hamiltonians of cubic or higher order and "measurement-induced nonlinearity (using ideal photodetection)". The result extends to all circuits with positive Wigner functions ([Mari and Eisert 2012](../appendix/references.md#mari2012)).
 
@@ -174,6 +185,7 @@ The largest case is cosmological. Inflation leaves pairs of field modes in Gauss
 ### Where this continues
 {: .no_toc }
 
+- How long entanglement kept within a system lasts in warm matter, and what is exempt: [Decoherence and ephemerality](ephemerality.md).
 - Which kind of entanglement the unity argument needs: [The unity argument for entanglement](../consciousness/unity-argument.md).
 - The largest Gaussian entangled state on record, in theory: [Entanglement from the beginning](../beyond/cosmic-entanglement.md).
 - What quantum theories of mind invoke instead of Gaussian modes: [Quantum theories of mind](../consciousness/quantum-mind.md).
@@ -181,4 +193,4 @@ The largest case is cosmological. Inflation leaves pairs of field modes in Gauss
 
 ---
 
-Previous: [Interactions create, kinetics carries, environments dilute](create-carry-dilute.md) · Next: [Decoherence and ephemerality](ephemerality.md)
+Previous: [Interactions create, kinetics carries, environments dilute](create-carry-dilute.md) · Next: [Decoherence and ephemerality](ephemerality.md) · Main line, stop 4 of 13. Next stop: [Decoherence and ephemerality](ephemerality.md)

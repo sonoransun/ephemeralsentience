@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 434" width="440" height="434" role="img" aria-labelledby="fig-title fig-desc" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<style>svg{--c0:#1a1a19;--c1:#313130;--c2:#383835;--c3:#e2a93f;--c4:#8f8d86;--c5:#f0efec;--c6:#c3c2b7;--c7:#2c2c2a}@media (prefers-color-scheme:light){svg{--c0:#fcfcfb;--c1:#e4e3dd;--c2:#c3c2b7;--c3:#b87400;--c4:#6f6d68;--c5:#0b0b0b;--c6:#52514e;--c7:#e1e0d9}}#es-light:target~*{--c0:#fcfcfb;--c1:#e4e3dd;--c2:#c3c2b7;--c3:#b87400;--c4:#6f6d68;--c5:#0b0b0b;--c6:#52514e;--c7:#e1e0d9}#es-dark:target~*{--c0:#1a1a19;--c1:#313130;--c2:#383835;--c3:#e2a93f;--c4:#8f8d86;--c5:#f0efec;--c6:#c3c2b7;--c7:#2c2c2a}</style>
+<g id="es-dark"/><g id="es-light"/>
+<title id="fig-title">Entanglement that is made, fades and is made again</title>
+<desc id="fig-desc">From toy model m05. Above, the entanglement of a pair of qubits against time: it is made, fades as its surroundings disturb it until it is gone (that span is one lifetime), and is made again after a wait just as long. Below, three bars show how much of the time such a pair is entangled: all of the time when it is remade at once, half of the time when remade after a wait of one lifetime, a fifth of the time when remade after a wait of four lifetimes.</desc>
+<rect x="0.5" y="0.5" width="439" height="433" rx="10" fill="var(--c0)" stroke="var(--c1)"/>
+<line x1="24" y1="196" x2="416" y2="196" stroke="var(--c2)" stroke-width="1" stroke-linecap="butt"/>
+<path d="M24 196L24 72L28.9 103.19L33.8 116.88L38.7 127.35L43.6 136.02L48.5 143.46L53.4 149.98L58.3 155.76L63.2 160.94L68.1 165.6L73 169.82L77.9 173.64L82.8 177.12L87.7 180.29L92.6 183.19L97.5 185.83L102.4 188.24L107.3 190.45L112.2 192.47L117.1 194.32L122 196L122 196zM220 196L220 72L224.9 103.19L229.8 116.88L234.7 127.35L239.6 136.02L244.5 143.46L249.4 149.98L254.3 155.76L259.2 160.94L264.1 165.6L269 169.82L273.9 173.64L278.8 177.12L283.7 180.29L288.6 183.19L293.5 185.83L298.4 188.24L303.3 190.45L308.2 192.47L313.1 194.32L318 196L318 196z" fill="var(--c3)" fill-opacity="0.14"/>
+<polyline points="24,72 28.9,103.19 33.8,116.88 38.7,127.35 43.6,136.02 48.5,143.46 53.4,149.98 58.3,155.76 63.2,160.94 68.1,165.6 73,169.82 77.9,173.64 82.8,177.12 87.7,180.29 92.6,183.19 97.5,185.83 102.4,188.24 107.3,190.45 112.2,192.47 117.1,194.32 122,196 220,196 220,196 220,72 224.9,103.19 229.8,116.88 234.7,127.35 239.6,136.02 244.5,143.46 249.4,149.98 254.3,155.76 259.2,160.94 264.1,165.6 269,169.82 273.9,173.64 278.8,177.12 283.7,180.29 288.6,183.19 293.5,185.83 298.4,188.24 303.3,190.45 308.2,192.47 313.1,194.32 318,196 416,196" fill="none" stroke="var(--c3)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="24" y="40" font-size="13" fill="var(--c4)" text-anchor="start" font-weight="400">Entanglement of a pair</text>
+<text x="36" y="82" font-size="15" fill="var(--c5)" text-anchor="start" font-weight="600">made</text>
+<text x="61.24" y="112" font-size="15" fill="var(--c5)" text-anchor="start" font-weight="400">fades as its</text>
+<text x="61.24" y="130" font-size="15" fill="var(--c5)" text-anchor="start" font-weight="400">surroundings</text>
+<text x="61.24" y="148" font-size="15" fill="var(--c5)" text-anchor="start" font-weight="400">disturb it</text>
+<text x="171" y="186" font-size="15" fill="var(--c5)" text-anchor="middle" font-weight="400">gone</text>
+<text x="232" y="82" font-size="15" fill="var(--c5)" text-anchor="start" font-weight="600">made again</text>
+<line x1="24" y1="210" x2="122" y2="210" stroke="var(--c4)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="24" y1="206" x2="24" y2="214" stroke="var(--c4)" stroke-width="1" stroke-linecap="butt"/>
+<line x1="122" y1="206" x2="122" y2="214" stroke="var(--c4)" stroke-width="1" stroke-linecap="butt"/>
+<text x="73" y="227" font-size="12.5" fill="var(--c4)" text-anchor="middle" font-weight="400">one lifetime</text>
+<text x="24" y="262" font-size="13.5" fill="var(--c5)" text-anchor="start" font-weight="600">Remade at once</text>
+<text x="416" y="262" font-size="13.5" fill="var(--c6)" text-anchor="end" font-weight="400">all of the time</text>
+<rect x="24" y="272" width="392" height="12" rx="2" fill="var(--c7)"/>
+<rect x="24" y="272" width="392" height="12" rx="2" fill="var(--c3)"/>
+<text x="24" y="318" font-size="13.5" fill="var(--c5)" text-anchor="start" font-weight="600">After a wait of one lifetime</text>
+<text x="416" y="318" font-size="13.5" fill="var(--c6)" text-anchor="end" font-weight="400">half of the time</text>
+<rect x="24" y="328" width="392" height="12" rx="2" fill="var(--c7)"/>
+<rect x="24" y="328" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="56.67" y="328" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="89.33" y="328" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="122" y="328" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="154.67" y="328" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="187.33" y="328" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="220" y="328" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="252.67" y="328" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="285.33" y="328" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="318" y="328" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="350.67" y="328" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="383.33" y="328" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<text x="24" y="374" font-size="13.5" fill="var(--c5)" text-anchor="start" font-weight="600">After a wait of four lifetimes</text>
+<text x="416" y="374" font-size="13.5" fill="var(--c6)" text-anchor="end" font-weight="400">a fifth of the time</text>
+<rect x="24" y="384" width="392" height="12" rx="2" fill="var(--c7)"/>
+<rect x="24" y="384" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="105.67" y="384" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="187.33" y="384" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="269" y="384" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+<rect x="350.67" y="384" width="16.33" height="12" rx="2" fill="var(--c3)"/>
+</svg>
